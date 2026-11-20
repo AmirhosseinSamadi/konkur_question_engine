@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "immutable_file_hashes_checked": 188,
+  "prior_approved_records_preserved": 6,
+  "prior_review_events_preserved": 11,
+  "prior_content_states_preserved": 10,
+  "prior_content_events_preserved": 11,
+  "new_draft_reviews": 25,
+  "new_asset_events": 20,
+  "new_assets": 20,
+  "all_package_images": 21,
+  "all115_official_answers_preserved": true,
+  "prior_passages_and_q69_unchanged": true,
+  "idempotent_repeat_has_no_new_drafts": true,
+  "quality_summary": {
+    "content-complete": 69,
+    "human-review-required": 45,
+    "content-incomplete": 1
+  },
+  "reviewed_export_blocked": "Reviewed export requires complete source content",
+  "package_path": "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T163120Z-da95a32ef2e1.zip",
+  "package_sha256": "f6fa41f7d471bcc64efbfeccd491d0822e3f83b173614cdc5bf9574814e06fe7",
+  "human_review_tasks": 46
+}

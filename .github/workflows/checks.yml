@@ -1,0 +1,29 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17.6-bookworm
+        env:
+          POSTGRES_USER: konkur
+          POSTGRES_PASSWORD: konkur_local
+          POSTGRES_DB: konkur_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U konkur -d konkur_test"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.9.7"
+      - run: uv sync --locked
+      - run: uv run --locked ruff check .
+      - run: uv run --locked ruff format --check .
+      - run: uv run --locked python scripts/export_contracts.py --check
+      - run: uv run --locked pytest -q
+      - run: uv run --locked pytest -q
+        env:
+          TEST_DATABASE_URL: postgresql+psycopg://konkur:konkur_local@localhost:5432/konkur_test

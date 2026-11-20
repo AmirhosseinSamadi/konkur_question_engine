@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "run_id": "ca581377-d9a8-4650-9382-5dd280648297",
+  "status": "failed",
+  "input_path": "D:\\Test Engine\\unused.pdf",
+  "metadata_path": "D:\\Test Engine\\unused.json",
+  "finished_at": "2026-11-11T07:08:07.217723+00:00",
+  "diagnostics": [
+    {
+      "code": "request_rejected",
+      "stage": "cli",
+      "severity": "error",
+      "message": "ValidationError: 1 validation error for Settings\npreview_dpi\n  Input should be greater than or equal to 36 [type=greater_than_equal, input_value='0', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.12/v/greater_than_equal"
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_invalid_settings_are_jour0\\invalid-config\\rejected\\ca581377-d9a8-4650-9382-5dd280648297.json"
+}

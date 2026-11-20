@@ -1,0 +1,14 @@
+{
+  "schema_version": "segmentation-reference/1",
+  "source_sha256": "8c66486698d94bff28ed7039985cb1da2c489825855758ba3e2c127a8218a0bd",
+  "verified": false,
+  "independent_of_ocr": false,
+  "reviewer": null,
+  "verified_at": null,
+  "scope": "complete_selected_pages",
+  "pages": [
+    1
+  ],
+  "questions": [],
+  "notes": "Blind source annotation; draft until independently reviewed."
+}

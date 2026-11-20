@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "run_id": "0d5cd3c2-c11a-4ad4-808f-fe42e5507e73",
+  "source_document_id": "5763411f-d5a7-44ce-a361-3612f94d5a29",
+  "sha256": "b8db4adebe06a90fe57809fa97cc7881ebbc2071594d1da3e85bdc914c83c8f0",
+  "status": "completed_with_errors",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\synthetic.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 72,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:16.993821+00:00",
+  "finished_at": "2026-11-11T07:08:17.138750+00:00",
+  "expected_page_count": 3,
+  "pages": [
+    {
+      "extraction_page_id": "ff86c7cc-3ebd-4891-b6b3-04a951eb5f28",
+      "page_number": 1,
+      "source_document_id": "5763411f-d5a7-44ce-a361-3612f94d5a29",
+      "run_id": "0d5cd3c2-c11a-4ad4-808f-fe42e5507e73",
+      "sha256": "b8db4adebe06a90fe57809fa97cc7881ebbc2071594d1da3e85bdc914c83c8f0",
+      "status": "failed",
+      "diagnostics": [
+        {
+          "code": "database_unsupported_text",
+          "stage": "persistence",
+          "severity": "error",
+          "message": "NUL characters cannot be represented safely in PostgreSQL text/JSON operations. Original values remain in the page artifact; database fields omitted: raw_text, text_blocks."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\page-0001.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\page-0001.png",
+      "text_character_count": 55,
+      "text_block_count": 1,
+      "image_count": 0
+    },
+    {
+      "extraction_page_id": "381592e2-d8ba-4857-9288-a62102cb17ae",
+      "page_number": 2,
+      "source_document_id": "5763411f-d5a7-44ce-a361-3612f94d5a29",
+      "run_id": "0d5cd3c2-c11a-4ad4-808f-fe42e5507e73",
+      "sha256": "b8db4adebe06a90fe57809fa97cc7881ebbc2071594d1da3e85bdc914c83c8f0",
+      "status": "successful",
+      "diagnostics": [],
+      "artifact_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\page-0002.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\page-0002.png",
+      "text_character_count": 53,
+      "text_block_count": 1,
+      "image_count": 0
+    },
+    {
+      "extraction_page_id": "ffba2a9c-8b05-4933-8c7f-b39972f9a6ea",
+      "page_number": 3,
+      "source_document_id": "5763411f-d5a7-44ce-a361-3612f94d5a29",
+      "run_id": "0d5cd3c2-c11a-4ad4-808f-fe42e5507e73",
+      "sha256": "b8db4adebe06a90fe57809fa97cc7881ebbc2071594d1da3e85bdc914c83c8f0",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\page-0003.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\page-0003.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    }
+  ],
+  "counts": {
+    "successful": 1,
+    "review_required": 1,
+    "failed": 1,
+    "pending": 0
+  },
+  "diagnostics": [],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_nul_text_keeps_raw_artifa0\\storage\\runs\\0d5cd3c2-c11a-4ad4-808f-fe42e5507e73\\report.json",
+  "publication_status": "unreviewed",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "Synthetic fixture",
+    "author": "Konkur tests",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  }
+}

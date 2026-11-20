@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "D:\\Test Engine\\.runtime\\cpython-3.12.12-windows-x86_64-none\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "scripts/evaluate_spatial_annotations.py",
+    "--annotations",
+    "data/evaluations/1405-annotations-20261111/original-annotations.json",
+    "--attestation",
+    "data/evaluations/1405-annotations-20261111/user-attestation.json",
+    "--baseline",
+    "data/evaluations/1405-annotations-20261111/baseline-replay/candidates.json",
+    "--improved",
+    "data/evaluations/1405-annotations-20261111/improved-replay/candidates.json",
+    "--pdf",
+    "data/raw/1405/exam.pdf",
+    "--output",
+    "data/evaluations/1405-annotations-20261111/results"
+  ],
+  "cwd": "D:\\Test Engine",
+  "input_hashes": {
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\original-annotations.json": "cdd5aa6139cc7995f4a83cb722ea37eb69f5ab0e5f33b900d084b4ce7370fe1c",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\baseline-replay\\candidates.json": "3f8a32ab79387c32621fb958d48efbe1d213ef119c2a1e4e1511c87681488f7e",
+    "D:\\Test Engine\\data\\raw\\1405\\exam.pdf": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\improved-replay\\candidates.json": "3929a608ccc41873ac3101adf0dd615b648a00d014ec1da7a2144355b03aadfc",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\user-attestation.json": "425852fe2a8746a1e32ca22a573453391c50a52319f07ff5c98df41f1ca8e0dc"
+  },
+  "evaluator_sha256": "898e8f268879692f7d6e11fb507564593351051012b62e18af734e77a5aa7df6",
+  "script_sha256": "3521caecaaad07039d9de7a007b12c64f2559cbba0b50a2ebf3e4ba23e8deaa5",
+  "extraction_performed": false
+}

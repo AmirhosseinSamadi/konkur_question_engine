@@ -1,0 +1,54 @@
+{
+  "verified_at": "2026-11-08T12:26:57.174982+00:00",
+  "decision": "PASS: Phase 2B software; dataset remains draft and needs content review",
+  "live_url": "http://127.0.0.1:8765",
+  "historical_questions": 115,
+  "stable_ids_preserved": true,
+  "all_authored_false": true,
+  "original_handoff_files_unchanged": 184,
+  "protected_phase1_production_files_unchanged": 23,
+  "prior_review_history_rows_preserved": true,
+  "authorized_additions": "One Q69 draft with source crop placeholder; one unverified canonical Reading 1 draft",
+  "new_content_audit_events": 2,
+  "auto_approved_questions": 0,
+  "standard_sha256": "62bca75d44953e8b05062c26450c7fce5423ed7dc0719d3c260e8589ac4ad293",
+  "official_contract_modified": false,
+  "authored_id_extension": "pending receiving-developer approval, not implemented",
+  "pytest": {
+    "tests": 93,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "passed": 90
+  },
+  "handoff_unittest_passed": 11,
+  "browser_checks": {
+    "browser-final": 8,
+    "studio-regression-final": 13,
+    "render-regression-final": 27
+  },
+  "browser_checks_total": 48,
+  "ruff": "PASS",
+  "python_format": "PASS (60 files)",
+  "existing_contracts": "current",
+  "current_standard_package": "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T121643Z-eef8cc303bc6.zip",
+  "package_sha256": "e5ba705958cea4974c0b7d7d9c9aa1c506a1b72f4811c806980c0f1dd840f2b8",
+  "package_count": 115,
+  "d12_draft_records": 115,
+  "publication_performed": false,
+  "validation_warning_counts": {
+    "Shared passage missing or still an unverified transcription": 18,
+    "Known source flags remain; no automatic content approval": 18,
+    "Essential figure/table needs a crop or HTML transcription": 22
+  },
+  "local_document_links_verified": 19,
+  "remaining_content_work": [
+    "Independently review Reading 1 and crop boundaries",
+    "Transcribe Reading 2/3",
+    "Create remaining figure crops or HTML tables",
+    "Review Q31/Q79/Q112",
+    "Assign course/chapter and write explanations when available"
+  ],
+  "receiving_platform_importer": "NOT TESTED; no receiving code/database modified",
+  "postgresql": "NOT RERUN: 3 existing PostgreSQL-only tests explicitly skipped"
+}

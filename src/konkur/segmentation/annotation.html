@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Independent source annotation</title>
+<style>
+body{font:16px system-ui;margin:20px;color:#182236;background:#f4f6fa}h1{font-size:24px}
+.notice{padding:12px;border:1px solid #ba871d;background:#fff5d9;margin:12px 0}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px;background:white}
+input,select,button{font:inherit;padding:7px}input[type=number]{width:90px}
+canvas{display:block;max-width:100%;height:auto;background:white;cursor:crosshair;touch-action:none}
+.sheet{max-height:68vh;overflow:auto;border:1px solid #9aa7bb;margin-top:12px;background:white}
+textarea{width:100%;min-height:160px;box-sizing:border-box}#list{white-space:pre-wrap}
+</style>
+<h1>Independent question and option boundaries</h1>
+<p>Annotate the original page. No OCR text, machine boundaries or answer records are shown.</p>
+<div class="notice">Draft by default. Geometry and review assertions here never approve canonical questions.
+Verification requires independent checking of every question and all four options on every declared page.
+Include continuation spans. Preserve ambiguity in notes; do not guess unreadable content.</div>
+<div class="controls">
+<label>Page <select id="page"></select></label>
+<label>Question number <input id="number" type="number" min="1"></label>
+<label>Region <select id="role"><option value="question">Whole question</option><option value="1">Option 1</option><option value="2">Option 2</option><option value="3">Option 3</option><option value="4">Option 4</option></select></label>
+<button id="undo">Undo last rectangle</button>
+</div>
+<div class="sheet"><canvas id="canvas"></canvas></div>
+<p id="status" role="status">Choose a question number and draw a rectangle.</p>
+<div class="controls">
+<label>Reviewer <input id="reviewer"></label>
+<label><input id="independent" type="checkbox"> I annotated independently from source, without copying predictions.</label>
+<label><input id="complete" type="checkbox"> I checked all questions, options and continuation spans on all listed pages.</label>
+</div>
+<label>Notes / unreadable areas <textarea id="notes" style="min-height:70px"></textarea></label>
+<p><button id="export">Prepare JSON</button> <button id="download">Download prepared JSON</button></p>
+<p><label>Resume saved draft <input id="resume" type="file" accept="application/json,.json"></label></p>
+<textarea id="json" aria-label="Prepared reference JSON" readonly></textarea>
+<details><summary>Drawn spans</summary><div id="list"></div></details>
+<script>
+"use strict";
+const data=__SOURCE_DATA__;
+const $=id=>document.getElementById(id), canvas=$('canvas'), ctx=canvas.getContext('2d');
+const image=new Image(), marks=[]; let start=null, current=data.pages[0], prepared=null;
+for(const p of data.pages){const o=document.createElement('option');o.value=p.page;o.textContent=p.page;$('page').append(o);}
+function redraw(drag){ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0);
+  ctx.lineWidth=Math.max(2,canvas.width/700);ctx.font=`${Math.max(18,canvas.width/90)}px system-ui`;
+  for(const m of marks.filter(m=>m.page===current.page)){
+    ctx.strokeStyle=m.role==='question'?'#075dc5':'#b3261e';const b=m.pixels;
+    ctx.strokeRect(b[0],b[1],b[2]-b[0],b[3]-b[1]);ctx.fillText(`${m.number}/${m.role}`,b[0],Math.max(24,b[1]-4));}
+  if(drag){ctx.strokeStyle='#076c43';ctx.strokeRect(drag[0],drag[1],drag[2]-drag[0],drag[3]-drag[1]);}}
+function load(){current=data.pages.find(p=>p.page===Number($('page').value));image.src=current.image;}
+image.onload=()=>{canvas.width=image.width;canvas.height=image.height;redraw();};
+$('page').onchange=load;
+function point(e){const b=canvas.getBoundingClientRect();return [(e.clientX-b.left)*canvas.width/b.width,(e.clientY-b.top)*canvas.height/b.height];}
+function rect(a,b){return [Math.max(0,Math.min(a[0],b[0])),Math.max(0,Math.min(a[1],b[1])),Math.min(canvas.width,Math.max(a[0],b[0])),Math.min(canvas.height,Math.max(a[1],b[1]))];}
+function points(box){const [a,b,c,d,e,f]=current.pixel_to_points;
+ const corners=[[box[0],box[1]],[box[2],box[1]],[box[2],box[3]],[box[0],box[3]]].map(([x,y])=>[a*x+c*y+e,b*x+d*y+f]);
+ return [Math.min(...corners.map(p=>p[0])),Math.min(...corners.map(p=>p[1])),Math.max(...corners.map(p=>p[0])),Math.max(...corners.map(p=>p[1]))].map(v=>Math.round(v*1000)/1000);}
+function invalidate(){prepared=null;$('json').value='';}
+canvas.onpointerdown=e=>{if(!Number.isInteger(Number($('number').value))||Number($('number').value)<1){$('status').textContent='Enter a printed question number first.';return;}start=point(e);canvas.setPointerCapture(e.pointerId);};
+canvas.onpointermove=e=>{if(start)redraw(rect(start,point(e)));};
+canvas.onpointerup=e=>{if(!start)return;const box=rect(start,point(e));start=null;
+ if(box[2]-box[0]>3&&box[3]-box[1]>3){marks.push({page:current.page,number:Number($('number').value),role:$('role').value,pixels:box,bbox_points:points(box)});invalidate();}
+ $('status').textContent=`${marks.length} spans drawn. Still a draft.`;$('list').textContent=JSON.stringify(marks,null,2);redraw();};
+$('undo').onclick=()=>{marks.pop();invalidate();redraw();$('list').textContent=JSON.stringify(marks,null,2);};
+for(const id of ['reviewer','independent','complete','notes'])$(id).oninput=invalidate;
+$('export').onclick=()=>{const questions=[];
+ for(const n of [...new Set(marks.map(m=>m.number))].sort((a,b)=>a-b)){
+   const spans=role=>marks.filter(m=>m.number===n&&m.role===role).map(m=>({page:m.page,bbox_points:m.bbox_points}));
+   questions.push({number:n,spans:spans('question'),options:[1,2,3,4].map(position=>({position,spans:spans(String(position))}))});}
+ const verified=$('independent').checked&&$('complete').checked&&$('reviewer').value.trim().length>0;
+ if(verified&&(!questions.length||questions.some(q=>!q.spans.length||q.options.some(o=>!o.spans.length))||data.reference.pages.some(p=>!questions.some(q=>q.spans.some(s=>s.page===p))))){
+   $('status').textContent='Verification refused: all pages, whole questions and all four option spans must be covered.';return;}
+ if(verified&&questions.some(q=>q.options.some(o=>o.spans.some(s=>!q.spans.some(p=>p.page===s.page&&s.bbox_points[0]>=p.bbox_points[0]&&s.bbox_points[1]>=p.bbox_points[1]&&s.bbox_points[2]<=p.bbox_points[2]&&s.bbox_points[3]<=p.bbox_points[3]))))){
+   $('status').textContent='Verification refused: option spans must lie inside their question spans.';return;}
+ prepared={...data.reference,questions,reviewer:$('reviewer').value.trim()||null,
+   verified,independent_of_ocr:$('independent').checked,verified_at:verified?new Date().toISOString():null,notes:$('notes').value};
+ $('json').value=JSON.stringify(prepared,null,2);$('status').textContent=verified?'Reviewer-attested reference prepared. No canonical approval performed.':'Unverified draft prepared; accuracy scoring remains blocked.';};
+$('download').onclick=()=>{if(!prepared){$('status').textContent='Prepare JSON first.';return;}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(prepared,null,2)],{type:'application/json'}));a.download=prepared.verified?'independent-reference.json':'reference.draft.json';a.click();URL.revokeObjectURL(a.href);};
+$('resume').onchange=async()=>{try{const ref=JSON.parse(await $('resume').files[0].text());
+ if(ref.source_sha256!==data.reference.source_sha256)throw Error('Source checksum mismatch');const restored=[];
+ for(const q of ref.questions){if(!Number.isInteger(q.number)||q.number<1)throw Error('Invalid question number');
+ for(const [role,spans] of [['question',q.spans],...(q.options||[]).map(o=>[String(o.position),o.spans])]){
+ if(!['question','1','2','3','4'].includes(role))throw Error('Invalid option');
+ for(const span of spans){const p=data.pages.find(p=>p.page===span.page),b=span.bbox_points;
+ if(!p||!Array.isArray(b)||b.length!==4||!b.every(Number.isFinite)||b[0]>=b[2]||b[1]>=b[3])throw Error('Invalid source span');
+ const [a,c1,c,d,e,f]=p.pixel_to_points,det=a*d-c1*c;
+ const transform=([x,y])=>[(d*(x-e)-c*(y-f))/det,(-c1*(x-e)+a*(y-f))/det];
+ const pts=[[b[0],b[1]],[b[2],b[1]],[b[2],b[3]],[b[0],b[3]]].map(transform);
+ const pixels=[Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))];
+ if(pixels[0]<-1||pixels[1]<-1||pixels[2]>p.width+1||pixels[3]>p.height+1)throw Error('Span outside page');
+ restored.push({page:p.page,number:q.number,role,pixels,bbox_points:b});}}}
+ marks.splice(0,marks.length,...restored);$('reviewer').value=ref.reviewer||'';$('notes').value=ref.notes||'';
+ $('independent').checked=false;$('complete').checked=false;invalidate();redraw();$('list').textContent=JSON.stringify(marks,null,2);
+ $('status').textContent='Draft resumed. Verification assertions cleared for explicit review.';
+ }catch(error){$('status').textContent=`Draft refused: ${error.message}`;}};
+load();
+</script></html>

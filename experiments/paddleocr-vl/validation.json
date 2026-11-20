@@ -1,0 +1,21 @@
+{
+  "repeat_identical_tokens_and_source_verified": {
+    "q028-option1": true,
+    "q028": true,
+    "q037-only": true,
+    "q055": true,
+    "q076": true,
+    "q037-piecewise": true,
+    "q055-integral": true,
+    "q076-table": true
+  },
+  "missing_report_targets": [],
+  "formula_svgs": 17,
+  "render_errors": [],
+  "all_report_images_loaded": true,
+  "image_count": 13,
+  "pdf_unchanged": true,
+  "post_cleanup_free_bytes": 284891725824,
+  "model_manifest_verified": true,
+  "isolated_runtime_wheel_publisher_sha256": "f2f1c68c7957ed8b6b56fc450482eb3fa53947fb74838b03834a1760451cf60f"
+}

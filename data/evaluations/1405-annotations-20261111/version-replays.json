@@ -1,0 +1,54 @@
+[
+  {
+    "version": "baseline",
+    "argv": [
+      "D:\\Test Engine\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "konkur.segmentation",
+      "--summary",
+      "data/benchmarks/1405-phase3a-20261110/attempt-02/paddle-300/summary.json",
+      "--pdf",
+      "data/raw/1405/exam.pdf",
+      "--pages",
+      "2-26",
+      "--expected-numbers",
+      "1-115",
+      "--output",
+      "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\baseline-replay"
+    ],
+    "PYTHONPATH": "D:\\Test Engine\\data\\benchmarks\\1405-phase3b2-20261111\\baseline-code",
+    "exit_code": 0,
+    "wall_seconds": 4.738778500119224,
+    "byte_identical_to_existing_candidates": true,
+    "annotations_used_as_input": false
+  },
+  {
+    "version": "improved",
+    "argv": [
+      "D:\\Test Engine\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-B",
+      "-m",
+      "konkur.segmentation",
+      "--summary",
+      "data/benchmarks/1405-phase3a-20261110/attempt-02/paddle-300/summary.json",
+      "--pdf",
+      "data/raw/1405/exam.pdf",
+      "--pages",
+      "2-26",
+      "--expected-numbers",
+      "1-115",
+      "--output",
+      "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\improved-replay"
+    ],
+    "PYTHONPATH": null,
+    "exit_code": 0,
+    "wall_seconds": 4.559701299993321,
+    "byte_identical_to_existing_candidates": true,
+    "annotations_used_as_input": false
+  }
+]

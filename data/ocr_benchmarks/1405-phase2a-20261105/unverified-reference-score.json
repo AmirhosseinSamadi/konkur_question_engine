@@ -1,0 +1,13 @@
+{
+  "cer": null,
+  "wer": null,
+  "math_exact_match": null,
+  "answer_cell_exact_match": null,
+  "scored_regions": 0,
+  "regions": [],
+  "normalization": "NFC and CRLF->LF only; WER uses whitespace tokenization",
+  "matching": "OCR region center inside reference bbox; original engine reading order",
+  "scope": "verified annotated regions only; no whole-exam inference",
+  "status": "not_scored",
+  "reason": "no independently verified regions"
+}

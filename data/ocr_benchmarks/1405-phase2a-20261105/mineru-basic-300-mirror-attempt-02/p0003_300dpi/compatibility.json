@@ -1,0 +1,6 @@
+{
+  "requested_language": "fa",
+  "explicit_language_parameter": false,
+  "basic_recognizer_arabic_script_characters": 0,
+  "note": "Default Basic pipeline diagnostic; not a configured Persian recognizer when explicit language selection is unavailable."
+}

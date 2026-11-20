@@ -1,0 +1,146 @@
+[
+  {
+    "page": 2,
+    "version": "baseline",
+    "path": "overlays\\page-02-baseline.png",
+    "sha256": "a750f2e740e2be5aa5be4e1a90a07b5e128b3c51b16c793929dbf541ad8019b4",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 2,
+    "version": "improved",
+    "path": "overlays\\page-02-improved.png",
+    "sha256": "a335e921e042a39e450b8f030605179549d1fff07670cc2afbbbf3e892dd0d6a",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 6,
+    "version": "baseline",
+    "path": "overlays\\page-06-baseline.png",
+    "sha256": "79b10c976e5b796df3c55317c4bfa7dc87b2d46e4645a6d5f67b6147cafaedc6",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 6,
+    "version": "improved",
+    "path": "overlays\\page-06-improved.png",
+    "sha256": "712cb3642be9cf9a849eeffeb59313237309968b4b0a85ed50a922184f1354bb",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 11,
+    "version": "baseline",
+    "path": "overlays\\page-11-baseline.png",
+    "sha256": "862d0e27c9b6f9c46c779bacbffa6997bb639ee82e79fb87cc4b3b7ec69a1ac7",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 11,
+    "version": "improved",
+    "path": "overlays\\page-11-improved.png",
+    "sha256": "bc54475ae186754af064cb5c8f468d15606032729cc93b9bc810b40b49786717",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 12,
+    "version": "baseline",
+    "path": "overlays\\page-12-baseline.png",
+    "sha256": "692597a507e4180f2e7529afb38645b46745dea777d5e4b48eebefecd7366eaa",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 12,
+    "version": "improved",
+    "path": "overlays\\page-12-improved.png",
+    "sha256": "a45593c1b5dcfd299276bb91cbe1c06e8b61d0b9020271ea1136bf0b77f92b32",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 16,
+    "version": "baseline",
+    "path": "overlays\\page-16-baseline.png",
+    "sha256": "0ad58f747788ab32fc6243ca0c2847eea7249c60c8c27e36d867baa43350df3e",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 16,
+    "version": "improved",
+    "path": "overlays\\page-16-improved.png",
+    "sha256": "2cac4618e80367115a6ab0a7ca92657b2685d37b6a797a04fa174410d61fbf8b",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 20,
+    "version": "baseline",
+    "path": "overlays\\page-20-baseline.png",
+    "sha256": "433a75e0dbd58c8a362ce2ad307c3c0f37d2881dea221c8848b871e678809b9a",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 20,
+    "version": "improved",
+    "path": "overlays\\page-20-improved.png",
+    "sha256": "27e4cdae1f713d2c7aacd1a274343f97e89fb2f5244cad265e646094b6b4c217",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 23,
+    "version": "baseline",
+    "path": "overlays\\page-23-baseline.png",
+    "sha256": "0392bd7d985d66d2cf28311b6a3cf1bd321a5e5a6d62efd2ebd95649e5ca0656",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 23,
+    "version": "improved",
+    "path": "overlays\\page-23-improved.png",
+    "sha256": "89788072a28d091849b8d61116249d57ee5a9fcaf4c32b3b32a356eb76c38485",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 26,
+    "version": "baseline",
+    "path": "overlays\\page-26-baseline.png",
+    "sha256": "6f3224d21089afbfe452c88a29edc38f769ce3b3db181fd354a2713983f5d105",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  },
+  {
+    "page": 26,
+    "version": "improved",
+    "path": "overlays\\page-26-improved.png",
+    "sha256": "313b93a618f5cb81fba33aaa5907b56ba8b366115569fed9e5ec2edfe906ea5f",
+    "dpi": 144,
+    "pixel_scale": 2,
+    "annotation_ids_are_not_printed_numbers": true
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "recorded_at": "2026-11-05T05:39:35.664009+00:00",
+  "database": {
+    "identity": {
+      "database": "konkur",
+      "username": "konkur",
+      "server_version": "17.6 (Debian 17.6-2.pgdg12+1)",
+      "encoding": "UTF8"
+    },
+    "tables": {
+      "public.alembic_version": {
+        "row_count": 1,
+        "sha256": "3a85c6b7d0140ad3296e9e0c7a2388ec9d737c264155d453491fbe08f5b94041"
+      },
+      "public.exams": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.exam_booklets": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.subjects": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.topics": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.source_documents": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.extraction_runs": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.extraction_pages": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.questions": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.answer_keys": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_assets": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_options": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_topics": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.review_records": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "files": {
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/input.pdf": {
+      "size": 8042,
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0001.json": {
+      "size": 3262,
+      "sha256": "8346890d2861b4436e152c7c23d087fda274feb1037a63efd78c852ab9b95979"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0001.png": {
+      "size": 10983,
+      "sha256": "4b9209c31dc43062d6b79868298eb2e715ffbede5dc4edc5615c3f68dd5a61be"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0002.json": {
+      "size": 3266,
+      "sha256": "d976fcf7e430aabfa06c1f81bbc9d991df0a21d6183b901f1f8a1c8ff2c5aef3"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0002.png": {
+      "size": 13108,
+      "sha256": "fea4c3f510f51814f95bc23c2ab7f7f08a5d8a6405a2a64dcafb068ee15bed6d"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0003.json": {
+      "size": 1947,
+      "sha256": "0a48ad3601ca9d7d491b3f036bf2d1e8a562e5fc4973dd098268e8ecd7d9aa0f"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0003.png": {
+      "size": 4234,
+      "sha256": "4207b14600bb5e04b61f628967f9a9654e96266e0fb4777fc7f8ba3007c77d5a"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/report.json": {
+      "size": 4266,
+      "sha256": "97c64d94504171623d31062e7f9a09b7eaece74420b2b5d015ea6cdb131ec7d1"
+    },
+    "data/demo/runs/f3f39893-64e5-4e57-ae27-9454ae6971f9/input.pdf": {
+      "size": 8042,
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84"
+    },
+    "data/demo/runs/f3f39893-64e5-4e57-ae27-9454ae6971f9/report.json": {
+      "size": 1946,
+      "sha256": "e49403a4a4b46af4daa851f4c2a9ff9287679250401c8ba915c3676f35aa53f4"
+    },
+    "data/demo-duplicate.json": {
+      "size": 2006,
+      "sha256": "2069fa8aadf7937c08f3681a42802f757d77ef702a31a6490dc9b98af11d6e24"
+    },
+    "data/demo-first.json": {
+      "size": 4383,
+      "sha256": "79991ffa61635187ff2405352a0e09973ce2b5d1f5c86c6008b849a181866f16"
+    },
+    "data/demo.db": {
+      "size": 249856,
+      "sha256": "fbbb85ff14f2ea558a7e258a7afaff19fda7374a11e67dfc93cba205f70ef011"
+    },
+    "data/raw/1405/exam.pdf": {
+      "size": 27543523,
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c"
+    }
+  },
+  "source_mtime_ns": 1793818750339663100
+}

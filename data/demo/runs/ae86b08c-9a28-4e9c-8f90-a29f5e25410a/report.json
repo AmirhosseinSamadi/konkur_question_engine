@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "run_id": "ae86b08c-9a28-4e9c-8f90-a29f5e25410a",
+  "source_document_id": "d0c0db13-ac0a-4dac-a3a1-ec689fbbee7d",
+  "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84",
+  "status": "completed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\examples\\sample.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 100,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-04T15:22:34.251922+00:00",
+  "finished_at": "2026-11-04T15:22:34.412686+00:00",
+  "expected_page_count": 3,
+  "pages": [
+    {
+      "extraction_page_id": "4ce8daed-24a6-461b-a13b-f669242f4248",
+      "page_number": 1,
+      "source_document_id": "d0c0db13-ac0a-4dac-a3a1-ec689fbbee7d",
+      "run_id": "ae86b08c-9a28-4e9c-8f90-a29f5e25410a",
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84",
+      "status": "successful",
+      "diagnostics": [],
+      "artifact_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0001.json",
+      "preview_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0001.png",
+      "text_character_count": 94,
+      "text_block_count": 2,
+      "image_count": 0
+    },
+    {
+      "extraction_page_id": "a62a3537-6982-4a1c-8ded-d5f126fec02a",
+      "page_number": 2,
+      "source_document_id": "d0c0db13-ac0a-4dac-a3a1-ec689fbbee7d",
+      "run_id": "ae86b08c-9a28-4e9c-8f90-a29f5e25410a",
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84",
+      "status": "successful",
+      "diagnostics": [],
+      "artifact_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0002.json",
+      "preview_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0002.png",
+      "text_character_count": 94,
+      "text_block_count": 2,
+      "image_count": 0
+    },
+    {
+      "extraction_page_id": "cacafa17-42e0-442a-8c7b-56c1a77f5ad5",
+      "page_number": 3,
+      "source_document_id": "d0c0db13-ac0a-4dac-a3a1-ec689fbbee7d",
+      "run_id": "ae86b08c-9a28-4e9c-8f90-a29f5e25410a",
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0003.json",
+      "preview_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0003.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    }
+  ],
+  "counts": {
+    "successful": 2,
+    "review_required": 1,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [],
+  "report_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\report.json",
+  "publication_status": "unreviewed",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "Synthetic Konkur ingestion sample",
+    "author": "Konkur",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "health": {
+    "status": "ok",
+    "questions": 115,
+    "workspace": "D:\\Test Engine\\data\\review-studio\\1404"
+  },
+  "counts": {
+    "unreviewed": 115,
+    "draft": 0,
+    "needs_review": 0,
+    "verified": 0
+  },
+  "total": 115,
+  "default_workspace_has_no_automated_approvals": true,
+  "screenshot": "live-review-studio-final.png",
+  "read_only_smoke_check": true
+}

@@ -1,0 +1,927 @@
+{
+  "pdf_sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "expected_count": 115,
+  "basis": "Cover page 1 specifies 1–115. Printed marker centers visually inspected on original pages 2–26. Approximate unrotated PDF points. Number/location only; no content or key approval.",
+  "markers": [
+    {
+      "number": 1,
+      "page": 2,
+      "point": [
+        60,
+        309
+      ]
+    },
+    {
+      "number": 2,
+      "page": 2,
+      "point": [
+        60,
+        335
+      ]
+    },
+    {
+      "number": 3,
+      "page": 2,
+      "point": [
+        60,
+        374
+      ]
+    },
+    {
+      "number": 4,
+      "page": 2,
+      "point": [
+        60,
+        413
+      ]
+    },
+    {
+      "number": 5,
+      "page": 2,
+      "point": [
+        60,
+        451
+      ]
+    },
+    {
+      "number": 6,
+      "page": 2,
+      "point": [
+        60,
+        490
+      ]
+    },
+    {
+      "number": 7,
+      "page": 2,
+      "point": [
+        60,
+        528
+      ]
+    },
+    {
+      "number": 8,
+      "page": 2,
+      "point": [
+        60,
+        737
+      ]
+    },
+    {
+      "number": 9,
+      "page": 2,
+      "point": [
+        60,
+        751
+      ]
+    },
+    {
+      "number": 10,
+      "page": 2,
+      "point": [
+        60,
+        764
+      ]
+    },
+    {
+      "number": 11,
+      "page": 3,
+      "point": [
+        60,
+        414
+      ]
+    },
+    {
+      "number": 12,
+      "page": 3,
+      "point": [
+        60,
+        444
+      ]
+    },
+    {
+      "number": 13,
+      "page": 3,
+      "point": [
+        60,
+        473
+      ]
+    },
+    {
+      "number": 14,
+      "page": 3,
+      "point": [
+        60,
+        516
+      ]
+    },
+    {
+      "number": 15,
+      "page": 3,
+      "point": [
+        60,
+        546
+      ]
+    },
+    {
+      "number": 16,
+      "page": 4,
+      "point": [
+        60,
+        288
+      ]
+    },
+    {
+      "number": 17,
+      "page": 4,
+      "point": [
+        60,
+        317
+      ]
+    },
+    {
+      "number": 18,
+      "page": 4,
+      "point": [
+        60,
+        423
+      ]
+    },
+    {
+      "number": 19,
+      "page": 4,
+      "point": [
+        60,
+        466
+      ]
+    },
+    {
+      "number": 20,
+      "page": 4,
+      "point": [
+        60,
+        552
+      ]
+    },
+    {
+      "number": 21,
+      "page": 5,
+      "point": [
+        60,
+        287
+      ]
+    },
+    {
+      "number": 22,
+      "page": 5,
+      "point": [
+        60,
+        345
+      ]
+    },
+    {
+      "number": 23,
+      "page": 5,
+      "point": [
+        60,
+        448
+      ]
+    },
+    {
+      "number": 24,
+      "page": 5,
+      "point": [
+        60,
+        522
+      ]
+    },
+    {
+      "number": 25,
+      "page": 5,
+      "point": [
+        60,
+        672
+      ]
+    },
+    {
+      "number": 26,
+      "page": 6,
+      "point": [
+        534,
+        130
+      ]
+    },
+    {
+      "number": 27,
+      "page": 6,
+      "point": [
+        534,
+        233
+      ]
+    },
+    {
+      "number": 28,
+      "page": 6,
+      "point": [
+        534,
+        330
+      ]
+    },
+    {
+      "number": 29,
+      "page": 6,
+      "point": [
+        534,
+        491
+      ]
+    },
+    {
+      "number": 30,
+      "page": 6,
+      "point": [
+        534,
+        625
+      ]
+    },
+    {
+      "number": 31,
+      "page": 7,
+      "point": [
+        534,
+        108
+      ]
+    },
+    {
+      "number": 32,
+      "page": 7,
+      "point": [
+        534,
+        272
+      ]
+    },
+    {
+      "number": 33,
+      "page": 7,
+      "point": [
+        534,
+        392
+      ]
+    },
+    {
+      "number": 34,
+      "page": 7,
+      "point": [
+        534,
+        487
+      ]
+    },
+    {
+      "number": 35,
+      "page": 8,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 36,
+      "page": 8,
+      "point": [
+        534,
+        269
+      ]
+    },
+    {
+      "number": 37,
+      "page": 8,
+      "point": [
+        534,
+        400
+      ]
+    },
+    {
+      "number": 38,
+      "page": 8,
+      "point": [
+        534,
+        550
+      ]
+    },
+    {
+      "number": 39,
+      "page": 9,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 40,
+      "page": 9,
+      "point": [
+        534,
+        212
+      ]
+    },
+    {
+      "number": 41,
+      "page": 9,
+      "point": [
+        534,
+        309
+      ]
+    },
+    {
+      "number": 42,
+      "page": 9,
+      "point": [
+        534,
+        439
+      ]
+    },
+    {
+      "number": 43,
+      "page": 9,
+      "point": [
+        534,
+        645
+      ]
+    },
+    {
+      "number": 44,
+      "page": 10,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 45,
+      "page": 10,
+      "point": [
+        534,
+        219
+      ]
+    },
+    {
+      "number": 46,
+      "page": 10,
+      "point": [
+        534,
+        392
+      ]
+    },
+    {
+      "number": 47,
+      "page": 10,
+      "point": [
+        534,
+        597
+      ]
+    },
+    {
+      "number": 48,
+      "page": 11,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 49,
+      "page": 11,
+      "point": [
+        534,
+        312
+      ]
+    },
+    {
+      "number": 50,
+      "page": 11,
+      "point": [
+        534,
+        410
+      ]
+    },
+    {
+      "number": 51,
+      "page": 11,
+      "point": [
+        534,
+        534
+      ]
+    },
+    {
+      "number": 52,
+      "page": 11,
+      "point": [
+        534,
+        655
+      ]
+    },
+    {
+      "number": 53,
+      "page": 12,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 54,
+      "page": 12,
+      "point": [
+        534,
+        222
+      ]
+    },
+    {
+      "number": 55,
+      "page": 12,
+      "point": [
+        534,
+        416
+      ]
+    },
+    {
+      "number": 56,
+      "page": 12,
+      "point": [
+        534,
+        594
+      ]
+    },
+    {
+      "number": 57,
+      "page": 12,
+      "point": [
+        534,
+        696
+      ]
+    },
+    {
+      "number": 58,
+      "page": 13,
+      "point": [
+        534,
+        96
+      ]
+    },
+    {
+      "number": 59,
+      "page": 13,
+      "point": [
+        534,
+        196
+      ]
+    },
+    {
+      "number": 60,
+      "page": 13,
+      "point": [
+        534,
+        355
+      ]
+    },
+    {
+      "number": 61,
+      "page": 13,
+      "point": [
+        534,
+        438
+      ]
+    },
+    {
+      "number": 62,
+      "page": 13,
+      "point": [
+        534,
+        569
+      ]
+    },
+    {
+      "number": 63,
+      "page": 13,
+      "point": [
+        534,
+        684
+      ]
+    },
+    {
+      "number": 64,
+      "page": 14,
+      "point": [
+        534,
+        94
+      ]
+    },
+    {
+      "number": 65,
+      "page": 14,
+      "point": [
+        534,
+        213
+      ]
+    },
+    {
+      "number": 66,
+      "page": 14,
+      "point": [
+        534,
+        472
+      ]
+    },
+    {
+      "number": 67,
+      "page": 14,
+      "point": [
+        534,
+        570
+      ]
+    },
+    {
+      "number": 68,
+      "page": 14,
+      "point": [
+        534,
+        704
+      ]
+    },
+    {
+      "number": 69,
+      "page": 15,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 70,
+      "page": 15,
+      "point": [
+        534,
+        171
+      ]
+    },
+    {
+      "number": 71,
+      "page": 15,
+      "point": [
+        534,
+        268
+      ]
+    },
+    {
+      "number": 72,
+      "page": 15,
+      "point": [
+        534,
+        329
+      ]
+    },
+    {
+      "number": 73,
+      "page": 15,
+      "point": [
+        534,
+        414
+      ]
+    },
+    {
+      "number": 74,
+      "page": 15,
+      "point": [
+        534,
+        573
+      ]
+    },
+    {
+      "number": 75,
+      "page": 15,
+      "point": [
+        534,
+        656
+      ]
+    },
+    {
+      "number": 76,
+      "page": 16,
+      "point": [
+        534,
+        127
+      ]
+    },
+    {
+      "number": 77,
+      "page": 16,
+      "point": [
+        534,
+        518
+      ]
+    },
+    {
+      "number": 78,
+      "page": 16,
+      "point": [
+        534,
+        635
+      ]
+    },
+    {
+      "number": 79,
+      "page": 17,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 80,
+      "page": 17,
+      "point": [
+        534,
+        384
+      ]
+    },
+    {
+      "number": 81,
+      "page": 18,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 82,
+      "page": 18,
+      "point": [
+        534,
+        268
+      ]
+    },
+    {
+      "number": 83,
+      "page": 18,
+      "point": [
+        534,
+        384
+      ]
+    },
+    {
+      "number": 84,
+      "page": 18,
+      "point": [
+        534,
+        660
+      ]
+    },
+    {
+      "number": 85,
+      "page": 19,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 86,
+      "page": 19,
+      "point": [
+        534,
+        229
+      ]
+    },
+    {
+      "number": 87,
+      "page": 19,
+      "point": [
+        534,
+        422
+      ]
+    },
+    {
+      "number": 88,
+      "page": 19,
+      "point": [
+        534,
+        583
+      ]
+    },
+    {
+      "number": 89,
+      "page": 20,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 90,
+      "page": 20,
+      "point": [
+        534,
+        468
+      ]
+    },
+    {
+      "number": 91,
+      "page": 20,
+      "point": [
+        534,
+        568
+      ]
+    },
+    {
+      "number": 92,
+      "page": 21,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 93,
+      "page": 21,
+      "point": [
+        534,
+        260
+      ]
+    },
+    {
+      "number": 94,
+      "page": 21,
+      "point": [
+        534,
+        518
+      ]
+    },
+    {
+      "number": 95,
+      "page": 22,
+      "point": [
+        534,
+        100
+      ]
+    },
+    {
+      "number": 96,
+      "page": 22,
+      "point": [
+        534,
+        386
+      ]
+    },
+    {
+      "number": 97,
+      "page": 22,
+      "point": [
+        534,
+        484
+      ]
+    },
+    {
+      "number": 98,
+      "page": 22,
+      "point": [
+        534,
+        542
+      ]
+    },
+    {
+      "number": 99,
+      "page": 22,
+      "point": [
+        534,
+        638
+      ]
+    },
+    {
+      "number": 100,
+      "page": 23,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 101,
+      "page": 23,
+      "point": [
+        534,
+        298
+      ]
+    },
+    {
+      "number": 102,
+      "page": 23,
+      "point": [
+        534,
+        460
+      ]
+    },
+    {
+      "number": 103,
+      "page": 23,
+      "point": [
+        534,
+        596
+      ]
+    },
+    {
+      "number": 104,
+      "page": 24,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 105,
+      "page": 24,
+      "point": [
+        534,
+        300
+      ]
+    },
+    {
+      "number": 106,
+      "page": 24,
+      "point": [
+        534,
+        534
+      ]
+    },
+    {
+      "number": 107,
+      "page": 25,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 108,
+      "page": 25,
+      "point": [
+        534,
+        383
+      ]
+    },
+    {
+      "number": 109,
+      "page": 25,
+      "point": [
+        534,
+        480
+      ]
+    },
+    {
+      "number": 110,
+      "page": 25,
+      "point": [
+        534,
+        537
+      ]
+    },
+    {
+      "number": 111,
+      "page": 25,
+      "point": [
+        534,
+        655
+      ]
+    },
+    {
+      "number": 112,
+      "page": 26,
+      "point": [
+        534,
+        93
+      ]
+    },
+    {
+      "number": 113,
+      "page": 26,
+      "point": [
+        534,
+        239
+      ]
+    },
+    {
+      "number": 114,
+      "page": 26,
+      "point": [
+        534,
+        374
+      ]
+    },
+    {
+      "number": 115,
+      "page": 26,
+      "point": [
+        534,
+        471
+      ]
+    }
+  ]
+}

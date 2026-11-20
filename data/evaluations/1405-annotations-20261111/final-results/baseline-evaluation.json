@@ -1,0 +1,5022 @@
+{
+  "status": "scored_user_attested_scope",
+  "id_matching": "spatial_only; annotation number fields are opaque IDs; candidate numbers are never read",
+  "scope": "individually annotated question interiors only; no exhaustive-page assumption",
+  "thresholds": {
+    "detection_iou": 0.5,
+    "strict_boundary_iou": 0.8,
+    "ambiguity_margin": 0.05
+  },
+  "metric_policy": "One-to-one maximum-cardinality then maximum-IoU matching. Ambiguous pairs do not count as confirmed true positives; denominators retain them (conservative lower bounds).",
+  "counts": {
+    "annotated_questions": 32,
+    "annotated_options": 128,
+    "predictions_in_scope": 22,
+    "predictions_outside_scope_not_errors": 60,
+    "confirmed_question_matches": 11,
+    "ambiguous_question_pairs": 0,
+    "unmatched_annotations_at_threshold": 21,
+    "unmatched_candidates_in_scope": 11,
+    "option_predictions_in_scope": 45,
+    "option_predictions_outside_scope": 107,
+    "confirmed_option_matches": 32,
+    "ambiguous_option_pairs": 0,
+    "unmatched_annotated_options": 96,
+    "extra_option_predictions_in_scope": 13,
+    "conditional_parent_denominator": 23,
+    "correct_parent_and_position": 23,
+    "potential_merge_candidates": 8,
+    "potential_split_annotations": 0
+  },
+  "metrics": {
+    "question_detection_precision_scoped": 0.5,
+    "question_detection_recall_annotated": 0.34375,
+    "strict_question_boundary_accuracy": 0.125,
+    "option_detection_precision_scoped": 0.7111111111111111,
+    "option_detection_recall_annotated": 0.25,
+    "strict_option_boundary_accuracy": 0.0546875,
+    "option_parent_association_given_question_and_option_detected": 1.0,
+    "option_label_accuracy_given_detected": 1.0,
+    "end_to_end_correct_parent_and_position": 0.1796875,
+    "whole_exam_precision": null,
+    "whole_exam_recall": null
+  },
+  "question_diagnostics": [
+    {
+      "annotation_id": 1,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            115.803,
+            302.594,
+            552.668,
+            399.863
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0011-r0014",
+          "iou": 0.2041701748524445,
+          "reference_coverage": 0.9847229171445617,
+          "prediction_coverage": 0.20481894193723627,
+          "intersection_area": 41844.24616110718,
+          "per_page_iou": {
+            "11": 0.2041701748524445
+          },
+          "strict_boundary_iou": 0.2041701748524445
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 2,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            47.167,
+            400.188,
+            552.993,
+            516.651
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0011-r0014",
+          "iou": 0.2883523477857361,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.28835234778573604,
+          "intersection_area": 58910.01343799999,
+          "per_page_iou": {
+            "11": 0.2883523477857361
+          },
+          "strict_boundary_iou": 0.2883523477857361
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 3,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            47.818,
+            518.278,
+            553.644,
+            646.452
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0011-r0014",
+          "iou": 0.3173477741865566,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.3173477741865565,
+          "intersection_area": 64833.74172399999,
+          "per_page_iou": {
+            "11": 0.3173477741865566
+          },
+          "strict_boundary_iou": 0.3173477741865566
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 4,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            46.191,
+            647.428,
+            554.945,
+            791.542
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0011-r0037",
+      "match": {
+        "reference_index": 3,
+        "prediction_index": 10,
+        "iou": 0.6063951891839903,
+        "reference_coverage": 1.0,
+        "prediction_coverage": 0.6063951891839904,
+        "intersection_area": 73318.57395600002,
+        "per_page_iou": {
+          "11": 0.6063951891839903
+        },
+        "strict_boundary_iou": 0.6063951891839903,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0011-r0037",
+          "iou": 0.6063951891839903,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.6063951891839904,
+          "intersection_area": 73318.57395600002,
+          "per_page_iou": {
+            "11": 0.6063951891839903
+          },
+          "strict_boundary_iou": 0.6063951891839903
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 5,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            49.119,
+            83.657,
+            547.138,
+            207.277
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0012-r0003",
+          "iou": 0.30791414247472854,
+          "reference_coverage": 0.9816939154752846,
+          "prediction_coverage": 0.3096923377868375,
+          "intersection_area": 60438.09269490002,
+          "per_page_iou": {
+            "12": 0.30791414247472854
+          },
+          "strict_boundary_iou": 0.30791414247472854
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 6,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            48.143,
+            206.626,
+            548.114,
+            399.538
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0012-r0003",
+          "iou": 0.4942239280560219,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.49422392805602194,
+          "intersection_area": 96450.405552,
+          "per_page_iou": {
+            "12": 0.4942239280560219
+          },
+          "strict_boundary_iou": 0.4942239280560219
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 7,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            41.312,
+            400.188,
+            548.114,
+            547.556
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0012-r0026",
+      "match": {
+        "reference_index": 6,
+        "prediction_index": 12,
+        "iou": 0.6677033851377208,
+        "reference_coverage": 0.9763042677122491,
+        "prediction_coverage": 0.6787022486538377,
+        "intersection_area": 72916.64826392873,
+        "per_page_iou": {
+          "12": 0.6677033851377208
+        },
+        "strict_boundary_iou": 0.6677033851377208,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0012-r0026",
+          "iou": 0.6677033851377208,
+          "reference_coverage": 0.9763042677122491,
+          "prediction_coverage": 0.6787022486538377,
+          "intersection_area": 72916.64826392873,
+          "per_page_iou": {
+            "12": 0.6677033851377208
+          },
+          "strict_boundary_iou": 0.6677033851377208
+        },
+        {
+          "candidate_id": "candidate-p0012-r0003",
+          "iou": 0.026156899300769802,
+          "reference_coverage": 0.09209583659985128,
+          "prediction_coverage": 0.035245300445963065,
+          "intersection_area": 6878.306226868659,
+          "per_page_iou": {
+            "12": 0.026156899300769802
+          },
+          "strict_boundary_iou": 0.026156899300769802
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 8,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            44.565,
+            573.907,
+            546.162,
+            686.791
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0012-r0038",
+          "iou": 0.31461716580474447,
+          "reference_coverage": 0.9091724855202579,
+          "prediction_coverage": 0.32482668427366124,
+          "intersection_area": 51479.41517762259,
+          "per_page_iou": {
+            "12": 0.31461716580474447
+          },
+          "strict_boundary_iou": 0.31461716580474447
+        },
+        {
+          "candidate_id": "candidate-p0012-r0026",
+          "iou": 0.0323623730821036,
+          "reference_coverage": 0.0908275144797421,
+          "prediction_coverage": 0.04786932911389758,
+          "intersection_area": 5142.860570377422,
+          "per_page_iou": {
+            "12": 0.0323623730821036
+          },
+          "strict_boundary_iou": 0.0323623730821036
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 9,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            40.336,
+            687.442,
+            545.837,
+            798.049
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0012-r0038",
+          "iou": 0.35279524790715067,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.35279524790715067,
+          "intersection_area": 55911.949106999986,
+          "per_page_iou": {
+            "12": 0.35279524790715067
+          },
+          "strict_boundary_iou": 0.35279524790715067
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 10,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            44.89,
+            503.964,
+            551.692,
+            627.584
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0016-r0095",
+          "iou": 0.07892695478126942,
+          "reference_coverage": 0.9608802152324158,
+          "prediction_coverage": 0.07918138908770544,
+          "intersection_area": 60199.974954547826,
+          "per_page_iou": {
+            "16": 0.2925259891231341,
+            "17": 0.0,
+            "18": 0.0
+          },
+          "strict_boundary_iou": 0.0
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 11,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            43.264,
+            627.258,
+            551.692,
+            776.253
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0016-r0095",
+          "iou": 0.09963867879885067,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.09963867879885067,
+          "intersection_area": 75753.22986,
+          "per_page_iou": {
+            "16": 0.3725396944694284,
+            "17": 0.0,
+            "18": 0.0
+          },
+          "strict_boundary_iou": 0.0
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 12,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            47.167,
+            455.492,
+            549.74,
+            561.219
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0020-r0042",
+          "iou": 0.23041274289859032,
+          "reference_coverage": 0.9611454445322625,
+          "prediction_coverage": 0.23257909982442254,
+          "intersection_area": 51070.977956848656,
+          "per_page_iou": {
+            "20": 0.23041274289859032
+          },
+          "strict_boundary_iou": 0.23041274289859032
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 13,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            33.83,
+            551.785,
+            547.138,
+            703.382
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0020-r0042",
+          "iou": 0.3543766929071065,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.3543766929071065,
+          "intersection_area": 77815.952876,
+          "per_page_iou": {
+            "20": 0.3543766929071065
+          },
+          "strict_boundary_iou": 0.3543766929071065
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 14,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            35.131,
+            287.629,
+            542.584,
+            449.962
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0023-r0017",
+      "match": {
+        "reference_index": 13,
+        "prediction_index": 16,
+        "iou": 0.8286367929766729,
+        "reference_coverage": 0.9844085696555269,
+        "prediction_coverage": 0.8396566643473752,
+        "intersection_area": 81092.0024476516,
+        "per_page_iou": {
+          "23": 0.8286367929766729
+        },
+        "strict_boundary_iou": 0.8286367929766729,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0023-r0017",
+          "iou": 0.8286367929766729,
+          "reference_coverage": 0.9844085696555269,
+          "prediction_coverage": 0.8396566643473752,
+          "intersection_area": 81092.0024476516,
+          "per_page_iou": {
+            "23": 0.8286367929766729
+          },
+          "strict_boundary_iou": 0.8286367929766729
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 15,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            27.65,
+            450.287,
+            543.56,
+            585.618
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0023-r0026",
+      "match": {
+        "reference_index": 14,
+        "prediction_index": 17,
+        "iou": 0.8328316535124277,
+        "reference_coverage": 0.9843864754085583,
+        "prediction_coverage": 0.8439803702740686,
+        "intersection_area": 68728.50152886477,
+        "per_page_iou": {
+          "23": 0.8328316535124277
+        },
+        "strict_boundary_iou": 0.8328316535124277,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0023-r0026",
+          "iou": 0.8328316535124277,
+          "reference_coverage": 0.9843864754085583,
+          "prediction_coverage": 0.8439803702740686,
+          "intersection_area": 68728.50152886477,
+          "per_page_iou": {
+            "23": 0.8328316535124277
+          },
+          "strict_boundary_iou": 0.8328316535124277
+        },
+        {
+          "candidate_id": "candidate-p0023-r0017",
+          "iou": 0.006594522838786272,
+          "reference_coverage": 0.015613524591441694,
+          "prediction_coverage": 0.011287451651092467,
+          "intersection_area": 1090.1146811352653,
+          "per_page_iou": {
+            "23": 0.006594522838786272
+          },
+          "strict_boundary_iou": 0.006594522838786272
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 16,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            49.769,
+            80.729,
+            553.319,
+            228.747
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0026-r0003",
+      "match": {
+        "reference_index": 15,
+        "prediction_index": 19,
+        "iou": 0.8158203978393725,
+        "reference_coverage": 0.9616870818016803,
+        "prediction_coverage": 0.8432266946394947,
+        "intersection_area": 71678.83108164367,
+        "per_page_iou": {
+          "26": 0.8158203978393725
+        },
+        "strict_boundary_iou": 0.8158203978393725,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0026-r0003",
+          "iou": 0.8158203978393725,
+          "reference_coverage": 0.9616870818016803,
+          "prediction_coverage": 0.8432266946394947,
+          "intersection_area": 71678.83108164367,
+          "per_page_iou": {
+            "26": 0.8158203978393725
+          },
+          "strict_boundary_iou": 0.8158203978393725
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 17,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            49.119,
+            228.747,
+            553.319,
+            366.356
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0026-r0012",
+          "iou": 0.49615439298408065,
+          "reference_coverage": 0.9967080863298027,
+          "prediction_coverage": 0.4969687716653454,
+          "intersection_area": 69154.05673869628,
+          "per_page_iou": {
+            "26": 0.49615439298408065
+          },
+          "strict_boundary_iou": 0.49615439298408065
+        },
+        {
+          "candidate_id": "candidate-p0026-r0003",
+          "iou": 0.0014815895891301563,
+          "reference_coverage": 0.0032919136701972506,
+          "prediction_coverage": 0.0026869002893742276,
+          "intersection_area": 228.4010613037038,
+          "per_page_iou": {
+            "26": 0.0014815895891301563
+          },
+          "strict_boundary_iou": 0.0014815895891301563
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 18,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            47.492,
+            366.356,
+            553.644,
+            462.324
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0026-r0012",
+          "iou": 0.3490750741686735,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.3490750741686735,
+          "intersection_area": 48574.39513600001,
+          "per_page_iou": {
+            "26": 0.3490750741686735
+          },
+          "strict_boundary_iou": 0.3490750741686735
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 19,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            47.818,
+            461.998,
+            554.294,
+            643.199
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0026-r0024",
+          "iou": 0.39497995032123906,
+          "reference_coverage": 0.9946910256837538,
+          "prediction_coverage": 0.39581437865432667,
+          "intersection_area": 91286.73209179784,
+          "per_page_iou": {
+            "26": 0.39497995032123906
+          },
+          "strict_boundary_iou": 0.39497995032123906
+        },
+        {
+          "candidate_id": "candidate-p0026-r0012",
+          "iou": 0.0021143415560494665,
+          "reference_coverage": 0.0053089743162462386,
+          "prediction_coverage": 0.003501398349193061,
+          "intersection_area": 487.2255842021533,
+          "per_page_iou": {
+            "26": 0.0021143415560494665
+          },
+          "strict_boundary_iou": 0.0021143415560494665
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 20,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            40.661,
+            586.919,
+            541.283,
+            781.458
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0023-r0033",
+          "iou": 0.10862780858131678,
+          "reference_coverage": 0.9882747818841916,
+          "prediction_coverage": 0.10876798834759589,
+          "intersection_area": 96248.57836489158,
+          "per_page_iou": {
+            "24": 0.0,
+            "25": 0.0,
+            "23": 0.6145183124404235
+          },
+          "strict_boundary_iou": 0.0
+        },
+        {
+          "candidate_id": "candidate-p0023-r0026",
+          "iou": 0.006426777434793012,
+          "reference_coverage": 0.011725218115808489,
+          "prediction_coverage": 0.01402274416976844,
+          "intersection_area": 1141.924893108407,
+          "per_page_iou": {
+            "23": 0.006426777434793012
+          },
+          "strict_boundary_iou": 0.006426777434793012
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 21,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            54.649,
+            296.413,
+            537.705,
+            328.944
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0002-r0014",
+      "match": {
+        "reference_index": 20,
+        "prediction_index": 0,
+        "iou": 0.6993811142461942,
+        "reference_coverage": 0.8380931211527085,
+        "prediction_coverage": 0.8086357469630613,
+        "intersection_area": 13170.042322007821,
+        "per_page_iou": {
+          "2": 0.6993811142461942
+        },
+        "strict_boundary_iou": 0.6993811142461942,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0014",
+          "iou": 0.6993811142461942,
+          "reference_coverage": 0.8380931211527085,
+          "prediction_coverage": 0.8086357469630613,
+          "intersection_area": 13170.042322007821,
+          "per_page_iou": {
+            "2": 0.6993811142461942
+          },
+          "strict_boundary_iou": 0.6993811142461942
+        },
+        {
+          "candidate_id": "candidate-p0002-r0021",
+          "iou": 0.007619925441829711,
+          "reference_coverage": 0.019181478459969464,
+          "prediction_coverage": 0.012484198884841377,
+          "intersection_area": 301.4234059921956,
+          "per_page_iou": {
+            "2": 0.007619925441829711
+          },
+          "strict_boundary_iou": 0.007619925441829711
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 22,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            53.673,
+            326.667,
+            542.259,
+            369.934
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0002-r0021",
+      "match": {
+        "reference_index": 21,
+        "prediction_index": 1,
+        "iou": 0.7781462119939752,
+        "reference_coverage": 0.9374349402221946,
+        "prediction_coverage": 0.8207722118789681,
+        "intersection_area": 19817.046967163085,
+        "per_page_iou": {
+          "2": 0.7781462119939752
+        },
+        "strict_boundary_iou": 0.7781462119939752,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0021",
+          "iou": 0.7781462119939752,
+          "reference_coverage": 0.9374349402221946,
+          "prediction_coverage": 0.8207722118789681,
+          "intersection_area": 19817.046967163085,
+          "per_page_iou": {
+            "2": 0.7781462119939752
+          },
+          "strict_boundary_iou": 0.7781462119939752
+        },
+        {
+          "candidate_id": "candidate-p0002-r0027",
+          "iou": 0.044326823141146575,
+          "reference_coverage": 0.09092379873806876,
+          "prediction_coverage": 0.07960843382367874,
+          "intersection_area": 1922.0973240000128,
+          "per_page_iou": {
+            "2": 0.044326823141146575
+          },
+          "strict_boundary_iou": 0.044326823141146575
+        },
+        {
+          "candidate_id": "candidate-p0002-r0014",
+          "iou": 0.03196857156551874,
+          "reference_coverage": 0.054844986417911426,
+          "prediction_coverage": 0.07118696882386717,
+          "intersection_area": 1159.4038424677865,
+          "per_page_iou": {
+            "2": 0.03196857156551874
+          },
+          "strict_boundary_iou": 0.03196857156551874
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 23,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            53.998,
+            367.006,
+            544.211,
+            407.996
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0002-r0027",
+      "match": {
+        "reference_index": 22,
+        "prediction_index": 2,
+        "iou": 0.7803291342784786,
+        "reference_coverage": 0.964967005576818,
+        "prediction_coverage": 0.8030801887502926,
+        "intersection_area": 19389.883805190933,
+        "per_page_iou": {
+          "2": 0.7803291342784786
+        },
+        "strict_boundary_iou": 0.7803291342784786,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0027",
+          "iou": 0.7803291342784786,
+          "reference_coverage": 0.964967005576818,
+          "prediction_coverage": 0.8030801887502926,
+          "intersection_area": 19389.883805190933,
+          "per_page_iou": {
+            "2": 0.7803291342784786
+          },
+          "strict_boundary_iou": 0.7803291342784786
+        },
+        {
+          "candidate_id": "candidate-p0002-r0035",
+          "iou": 0.0386251317194556,
+          "reference_coverage": 0.0818740148607125,
+          "prediction_coverage": 0.06813849481701371,
+          "intersection_area": 1645.1626072590238,
+          "per_page_iou": {
+            "2": 0.0386251317194556
+          },
+          "strict_boundary_iou": 0.0386251317194556
+        },
+        {
+          "candidate_id": "candidate-p0002-r0021",
+          "iou": 0.021206621291524088,
+          "reference_coverage": 0.045718587041047275,
+          "prediction_coverage": 0.038048649641003816,
+          "intersection_area": 918.6615556181779,
+          "per_page_iou": {
+            "2": 0.021206621291524088
+          },
+          "strict_boundary_iou": 0.021206621291524088
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 24,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            53.348,
+            405.393,
+            547.789,
+            446.383
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0002-r0035",
+      "match": {
+        "reference_index": 23,
+        "prediction_index": 3,
+        "iou": 0.7959053922816056,
+        "reference_coverage": 0.9711388555611892,
+        "prediction_coverage": 0.8151873486425588,
+        "intersection_area": 19682.203833514905,
+        "per_page_iou": {
+          "2": 0.7959053922816056
+        },
+        "strict_boundary_iou": 0.7959053922816056,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0035",
+          "iou": 0.7959053922816056,
+          "reference_coverage": 0.9711388555611892,
+          "prediction_coverage": 0.8151873486425588,
+          "intersection_area": 19682.203833514905,
+          "per_page_iou": {
+            "2": 0.7959053922816056
+          },
+          "strict_boundary_iou": 0.7959053922816056
+        },
+        {
+          "candidate_id": "candidate-p0002-r0043",
+          "iou": 0.02743470203419178,
+          "reference_coverage": 0.05813613076360041,
+          "prediction_coverage": 0.04938471787976156,
+          "intersection_area": 1178.2529029999907,
+          "per_page_iou": {
+            "2": 0.02743470203419178
+          },
+          "strict_boundary_iou": 0.02743470203419178
+        },
+        {
+          "candidate_id": "candidate-p0002-r0027",
+          "iou": 0.01316340323319253,
+          "reference_coverage": 0.028470299063034332,
+          "prediction_coverage": 0.023898361676450663,
+          "intersection_area": 577.011439868666,
+          "per_page_iou": {
+            "2": 0.01316340323319253
+          },
+          "strict_boundary_iou": 0.01316340323319253
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 25,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            53.673,
+            444.431,
+            546.813,
+            485.096
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0002-r0043",
+      "match": {
+        "reference_index": 24,
+        "prediction_index": 4,
+        "iou": 0.802658015987616,
+        "reference_coverage": 0.9750150392786333,
+        "prediction_coverage": 0.8195140067433622,
+        "intersection_area": 19552.501238247078,
+        "per_page_iou": {
+          "2": 0.802658015987616
+        },
+        "strict_boundary_iou": 0.802658015987616,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0043",
+          "iou": 0.802658015987616,
+          "reference_coverage": 0.9750150392786333,
+          "prediction_coverage": 0.8195140067433622,
+          "intersection_area": 19552.501238247078,
+          "per_page_iou": {
+            "2": 0.802658015987616
+          },
+          "strict_boundary_iou": 0.802658015987616
+        },
+        {
+          "candidate_id": "candidate-p0002-r0051",
+          "iou": 0.025779435157939706,
+          "reference_coverage": 0.05449466702977076,
+          "prediction_coverage": 0.046641377888996964,
+          "intersection_area": 1092.8108815283222,
+          "per_page_iou": {
+            "2": 0.025779435157939706
+          },
+          "strict_boundary_iou": 0.025779435157939706
+        },
+        {
+          "candidate_id": "candidate-p0002-r0035",
+          "iou": 0.008654193191340023,
+          "reference_coverage": 0.01891016081281548,
+          "prediction_coverage": 0.015706157037749097,
+          "intersection_area": 379.21563033692235,
+          "per_page_iou": {
+            "2": 0.008654193191340023
+          },
+          "strict_boundary_iou": 0.008654193191340023
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 26,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            52.697,
+            482.493,
+            546.488,
+            523.808
+          ]
+        }
+      ],
+      "matched_candidate_id": "candidate-p0002-r0051",
+      "match": {
+        "reference_index": 25,
+        "prediction_index": 5,
+        "iou": 0.7966912021243076,
+        "reference_coverage": 0.9526810085717203,
+        "prediction_coverage": 0.8295160550566893,
+        "intersection_area": 19435.62159603882,
+        "per_page_iou": {
+          "2": 0.7966912021243076
+        },
+        "strict_boundary_iou": 0.7966912021243076,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0051",
+          "iou": 0.7966912021243076,
+          "reference_coverage": 0.9526810085717203,
+          "prediction_coverage": 0.8295160550566893,
+          "intersection_area": 19435.62159603882,
+          "per_page_iou": {
+            "2": 0.7966912021243076
+          },
+          "strict_boundary_iou": 0.7966912021243076
+        },
+        {
+          "candidate_id": "candidate-p0002-r0043",
+          "iou": 0.018024654381319078,
+          "reference_coverage": 0.03841187395051748,
+          "prediction_coverage": 0.0328450918634953,
+          "intersection_area": 783.6396865056178,
+          "per_page_iou": {
+            "2": 0.018024654381319078
+          },
+          "strict_boundary_iou": 0.018024654381319078
+        },
+        {
+          "candidate_id": "candidate-p0002-r0059",
+          "iou": 0.00794083654652876,
+          "reference_coverage": 0.055380406726521676,
+          "prediction_coverage": 0.009184896571728116,
+          "intersection_area": 1129.8143022553677,
+          "per_page_iou": {
+            "2": 0.00794083654652876
+          },
+          "strict_boundary_iou": 0.00794083654652876
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "matched"
+    },
+    {
+      "annotation_id": 27,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            52.046,
+            522.507,
+            547.138,
+            570.654
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0002-r0059",
+          "iou": 0.19378597511648188,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.19378597511648188,
+          "intersection_area": 23837.194524000024,
+          "per_page_iou": {
+            "2": 0.19378597511648188
+          },
+          "strict_boundary_iou": 0.19378597511648188
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 28,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            227.703,
+            112.285,
+            548.439,
+            222.241
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0006-r0004",
+          "iou": 0.2656369080887013,
+          "reference_coverage": 0.9538451688825389,
+          "prediction_coverage": 0.269095780855083,
+          "intersection_area": 33639.11222023828,
+          "per_page_iou": {
+            "6": 0.2656369080887013
+          },
+          "strict_boundary_iou": 0.2656369080887013
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 29,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            178.91,
+            220.94,
+            548.439,
+            315.281
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0006-r0004",
+          "iou": 0.2788761440862956,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.2788761440862956,
+          "intersection_area": 34861.735389,
+          "per_page_iou": {
+            "6": 0.2788761440862956
+          },
+          "strict_boundary_iou": 0.2788761440862956
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 30,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            108.647,
+            315.281,
+            549.09,
+            476.312
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0006-r0016",
+          "iou": 0.22102542751385912,
+          "reference_coverage": 0.9920574450969456,
+          "prediction_coverage": 0.22141723892019383,
+          "intersection_area": 70361.65121130031,
+          "per_page_iou": {
+            "6": 0.22102542751385912
+          },
+          "strict_boundary_iou": 0.22102542751385912
+        },
+        {
+          "candidate_id": "candidate-p0006-r0004",
+          "iou": 0.0279105280160226,
+          "reference_coverage": 0.07501031075732309,
+          "prediction_coverage": 0.042558129282600186,
+          "intersection_area": 5320.10454519824,
+          "per_page_iou": {
+            "6": 0.0279105280160226
+          },
+          "strict_boundary_iou": 0.0279105280160226
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 31,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            242.341,
+            475.662,
+            549.74,
+            616.198
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0006-r0016",
+          "iou": 0.13594569106551843,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.13594569106551843,
+          "intersection_area": 43200.625864,
+          "per_page_iou": {
+            "6": 0.13594569106551843
+          },
+          "strict_boundary_iou": 0.13594569106551843
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    },
+    {
+      "annotation_id": 32,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            46.842,
+            614.246,
+            548.439,
+            786.337
+          ]
+        }
+      ],
+      "matched_candidate_id": null,
+      "match": null,
+      "overlapping_candidates": [
+        {
+          "candidate_id": "candidate-p0006-r0016",
+          "iou": 0.2716367318451531,
+          "reference_coverage": 1.0,
+          "prediction_coverage": 0.2716367318451531,
+          "intersection_area": 86320.329327,
+          "per_page_iou": {
+            "6": 0.2716367318451531
+          },
+          "strict_boundary_iou": 0.2716367318451531
+        }
+      ],
+      "potential_split_candidate_ids": [],
+      "status": "missing_at_detection_threshold"
+    }
+  ],
+  "option_diagnostics": [
+    {
+      "annotation_id": 1,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            383.842,
+            320.161,
+            519.163,
+            343.584
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 1,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            338.302,
+            343.909,
+            518.513,
+            364.729
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 1,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            298.942,
+            364.729,
+            518.513,
+            382.947
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 1,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            221.848,
+            382.947,
+            518.513,
+            399.538
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 2,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            180.211,
+            438.576,
+            512.332,
+            459.721
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 2,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            173.705,
+            459.396,
+            512.007,
+            479.565
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 2,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            255.678,
+            479.24,
+            513.308,
+            499.41
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 2,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            259.582,
+            499.735,
+            513.633,
+            518.278
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 3,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            465.816,
+            568.051,
+            518.187,
+            585.943
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 3,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            462.237,
+            589.847,
+            516.561,
+            606.763
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 3,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            471.996,
+            607.414,
+            517.862,
+            625.957
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 3,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            469.719,
+            626.933,
+            515.26,
+            645.476
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 4,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            297.315,
+            663.368,
+            518.513,
+            685.815
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 4,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            297.315,
+            684.514,
+            518.187,
+            706.961
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 4,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            261.533,
+            706.31,
+            520.139,
+            744.046
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 4,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 11,
+          "bbox_points": [
+            50.745,
+            744.046,
+            519.163,
+            785.687
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 5,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            400.432,
+            123.02,
+            514.934,
+            144.491
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 5,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            404.661,
+            144.816,
+            515.26,
+            164.335
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 5,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            404.01,
+            163.359,
+            515.26,
+            183.203
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 5,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            409.54,
+            183.203,
+            514.934,
+            204.023
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 6,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            457.358,
+            259.002,
+            523.392,
+            295.437
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 6,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            452.153,
+            295.437,
+            523.717,
+            329.27
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 6,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            456.057,
+            329.595,
+            523.717,
+            366.03
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 6,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            455.406,
+            366.03,
+            523.392,
+            400.839
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 7,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            465.49,
+            430.768,
+            519.163,
+            451.263
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 7,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            465.816,
+            450.612,
+            518.838,
+            470.131
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 7,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            459.635,
+            470.456,
+            519.488,
+            488.349
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 7,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            467.767,
+            488.999,
+            519.163,
+            508.518
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 8,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            432.311,
+            648.078,
+            513.959,
+            666.621
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 8,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            234.209,
+            646.452,
+            290.809,
+            665.971
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 8,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            431.66,
+            666.621,
+            513.633,
+            685.49
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 8,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            225.426,
+            665.971,
+            290.484,
+            687.767
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 9,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            436.539,
+            747.3,
+            513.959,
+            767.794
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 9,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            192.897,
+            746.649,
+            287.557,
+            767.794
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 9,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            439.142,
+            767.144,
+            513.633,
+            788.615
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 9,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 12,
+          "bbox_points": [
+            230.631,
+            768.445,
+            287.557,
+            786.988
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 35,
+        "prediction_index": 40,
+        "iou": 0.6822363714607393,
+        "reference_coverage": 0.7234271988849613,
+        "prediction_coverage": 0.922970245345395,
+        "intersection_area": 763.634427508039,
+        "per_page_iou": {
+          "12": 0.6822363714607393
+        },
+        "strict_boundary_iou": 0.6822363714607393,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0012-r0038/option-2",
+        "candidate_id": "candidate-p0012-r0038",
+        "position": 4,
+        "spans": [
+          {
+            "page": 12,
+            "bbox_points": [
+              240.239990234375,
+              767.0399780273438,
+              285.6000061035156,
+              785.2799682617188
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 10,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            258.28,
+            545.93,
+            517.211,
+            569.678
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 10,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            260.883,
+            568.376,
+            516.886,
+            587.57
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 10,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            269.34,
+            586.594,
+            517.537,
+            606.763
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 10,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            275.196,
+            602.86,
+            516.236,
+            627.909
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 11,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            358.47,
+            682.237,
+            512.332,
+            707.936
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 11,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            356.193,
+            706.635,
+            513.633,
+            727.455
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 11,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            347.735,
+            726.479,
+            513.633,
+            747.3
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 11,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 16,
+          "bbox_points": [
+            322.688,
+            746.324,
+            512.983,
+            768.445
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 12,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            254.702,
+            476.637,
+            512.657,
+            497.783
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 12,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            173.054,
+            497.458,
+            512.657,
+            518.278
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 12,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            130.116,
+            516.651,
+            513.308,
+            535.52
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 12,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            73.516,
+            535.52,
+            512.657,
+            556.34
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 13,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            333.422,
+            600.582,
+            517.211,
+            627.584
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 13,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            334.398,
+            627.584,
+            517.862,
+            652.633
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 13,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            420.275,
+            651.657,
+            517.537,
+            671.501
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 13,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 20,
+          "bbox_points": [
+            450.852,
+            671.827,
+            518.513,
+            691.996
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 51,
+        "prediction_index": 42,
+        "iou": 0.5364230829214466,
+        "reference_coverage": 0.5591335853085947,
+        "prediction_coverage": 0.9296109754774307,
+        "intersection_area": 763.0242801514269,
+        "per_page_iou": {
+          "20": 0.5364230829214466
+        },
+        "strict_boundary_iou": 0.5364230829214466,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0020-r0042/option-1",
+        "candidate_id": "candidate-p0020-r0042",
+        "position": 4,
+        "spans": [
+          {
+            "page": 20,
+            "bbox_points": [
+              466.79998779296875,
+              670.5599975585938,
+              512.3999633789062,
+              688.5599975585938
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 14,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            429.058,
+            308.775,
+            515.26,
+            328.944
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 14,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            378.963,
+            328.944,
+            512.332,
+            347.813
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 14,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            317.483,
+            347.813,
+            512.983,
+            366.03
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 14,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            266.087,
+            365.054,
+            512.007,
+            392.381
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 15,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            469.719,
+            509.169,
+            518.513,
+            528.037
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 15,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            465.49,
+            529.664,
+            515.585,
+            547.231
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 15,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            464.84,
+            548.207,
+            515.91,
+            567.075
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 15,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            458.334,
+            568.702,
+            515.26,
+            585.943
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 16,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            364.976,
+            189.71,
+            513.633,
+            210.855
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 16,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            139.224,
+            188.408,
+            289.183,
+            209.879
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 16,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            443.371,
+            211.18,
+            513.959,
+            230.049
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 16,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            208.511,
+            208.903,
+            288.207,
+            231.025
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 17,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            401.733,
+            283.726,
+            519.163,
+            305.522
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 17,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            345.783,
+            305.196,
+            512.983,
+            326.993
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 17,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            346.434,
+            327.318,
+            513.308,
+            346.511
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 17,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            282.352,
+            346.511,
+            513.308,
+            366.681
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 18,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            228.354,
+            385.549,
+            512.657,
+            403.116
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 18,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            250.148,
+            403.116,
+            512.657,
+            423.611
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 18,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            253.401,
+            423.286,
+            512.983,
+            443.13
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 18,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            264.461,
+            443.455,
+            512.983,
+            462.324
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 19,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            459.31,
+            590.823,
+            522.741,
+            609.691
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 19,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            227.703,
+            590.172,
+            286.906,
+            610.342
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 73,
+        "prediction_index": 43,
+        "iou": 0.6334380457086107,
+        "reference_coverage": 0.6334380457086107,
+        "prediction_coverage": 1.0,
+        "intersection_area": 756.4038959471509,
+        "per_page_iou": {
+          "26": 0.6334380457086107
+        },
+        "strict_boundary_iou": 0.6334380457086107,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0026-r0024/option-0",
+        "candidate_id": "candidate-p0026-r0024",
+        "position": 2,
+        "spans": [
+          {
+            "page": 26,
+            "bbox_points": [
+              238.0800018310547,
+              591.8399658203125,
+              285.1199951171875,
+              607.9199829101562
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 19,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            449.226,
+            610.667,
+            514.934,
+            630.512
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 19,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 26,
+          "bbox_points": [
+            201.029,
+            610.667,
+            286.906,
+            632.138
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 75,
+        "prediction_index": 44,
+        "iou": 0.6365507925350021,
+        "reference_coverage": 0.6365507925350021,
+        "prediction_coverage": 1.0,
+        "intersection_area": 1173.7137697264552,
+        "per_page_iou": {
+          "26": 0.6365507925350021
+        },
+        "strict_boundary_iou": 0.6365507925350021,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0026-r0024/option-1",
+        "candidate_id": "candidate-p0026-r0024",
+        "position": 4,
+        "spans": [
+          {
+            "page": 26,
+            "bbox_points": [
+              216.72000122070312,
+              610.7999877929688,
+              285.6000061035156,
+              627.8399658203125
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 20,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            420.275,
+            741.444,
+            511.356,
+            760.963
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 20,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            192.572,
+            740.468,
+            286.581,
+            761.939
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 20,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            417.022,
+            760.638,
+            513.959,
+            781.458
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 20,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 23,
+          "bbox_points": [
+            194.524,
+            761.288,
+            287.557,
+            782.108
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 21,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            85.226,
+            314.631,
+            147.682,
+            330.896
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 80,
+        "prediction_index": 0,
+        "iou": 0.6973718234523987,
+        "reference_coverage": 0.6973718234523987,
+        "prediction_coverage": 1.0,
+        "intersection_area": 708.4229631591588,
+        "per_page_iou": {
+          "2": 0.6973718234523987
+        },
+        "strict_boundary_iou": 0.6973718234523987,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0014/option-0",
+        "candidate_id": "candidate-p0002-r0014",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              85.43999481201172,
+              316.0799865722656,
+              145.67999267578125,
+              327.8399963378906
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 21,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            197.126,
+            315.606,
+            254.052,
+            330.896
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 81,
+        "prediction_index": 1,
+        "iou": 0.7263548946714049,
+        "reference_coverage": 0.726354894671405,
+        "prediction_coverage": 1.0,
+        "intersection_area": 632.2182398438454,
+        "per_page_iou": {
+          "2": 0.7263548946714049
+        },
+        "strict_boundary_iou": 0.7263548946714049,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0014/option-1",
+        "candidate_id": "candidate-p0002-r0014",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              197.51998901367188,
+              316.0799865722656,
+              251.27999877929688,
+              327.8399963378906
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 21,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            310.652,
+            314.631,
+            360.747,
+            329.92
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 82,
+        "prediction_index": 2,
+        "iou": 0.8549332153989763,
+        "reference_coverage": 0.8549332153989764,
+        "prediction_coverage": 1.0,
+        "intersection_area": 654.795448535122,
+        "per_page_iou": {
+          "2": 0.8549332153989763
+        },
+        "strict_boundary_iou": 0.8549332153989763,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0014/option-2",
+        "candidate_id": "candidate-p0002-r0014",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              310.79998779296875,
+              315.6000061035156,
+              359.5199890136719,
+              329.03997802734375
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 21,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            423.853,
+            315.606,
+            480.779,
+            329.92
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 83,
+        "prediction_index": 3,
+        "iou": 0.9017649711847413,
+        "reference_coverage": 0.9058928702113964,
+        "prediction_coverage": 0.9949722942747318,
+        "intersection_area": 738.1566266794676,
+        "per_page_iou": {
+          "2": 0.9017649711847413
+        },
+        "strict_boundary_iou": 0.9017649711847413,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0014/option-3",
+        "candidate_id": "candidate-p0002-r0014",
+        "position": 4,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              423.5999755859375,
+              315.6000061035156,
+              478.79998779296875,
+              329.03997802734375
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 22,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            84.25,
+            353.343,
+            134.67,
+            369.609
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 84,
+        "prediction_index": 4,
+        "iou": 0.8037510174457427,
+        "reference_coverage": 0.8401748495262162,
+        "prediction_coverage": 0.9488224630535719,
+        "intersection_area": 689.0540444426751,
+        "per_page_iou": {
+          "2": 0.8037510174457427
+        },
+        "strict_boundary_iou": 0.8037510174457427,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0021/option-0",
+        "candidate_id": "candidate-p0002-r0021",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              84.23999786376953,
+              352.55999755859375,
+              131.52000427246094,
+              367.91998291015625
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 22,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            199.078,
+            350.741,
+            255.678,
+            369.934
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 85,
+        "prediction_index": 5,
+        "iou": 0.7040589754957406,
+        "reference_coverage": 0.7181149161495611,
+        "prediction_coverage": 0.9729512010202194,
+        "intersection_area": 780.1053245482742,
+        "per_page_iou": {
+          "2": 0.7040589754957406
+        },
+        "strict_boundary_iou": 0.7040589754957406,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0021/option-1",
+        "candidate_id": "candidate-p0002-r0021",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              197.51998901367188,
+              353.7599792480469,
+              255.1199951171875,
+              367.67999267578125
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 22,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            311.628,
+            348.789,
+            354.241,
+            370.91
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 86,
+        "prediction_index": 6,
+        "iou": 0.614498488411382,
+        "reference_coverage": 0.6271861719845669,
+        "prediction_coverage": 0.968128816372422,
+        "intersection_area": 591.2121360350849,
+        "per_page_iou": {
+          "2": 0.614498488411382
+        },
+        "strict_boundary_iou": 0.614498488411382,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0021/option-2",
+        "candidate_id": "candidate-p0002-r0021",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              310.32000732421875,
+              353.2799987792969,
+              351.3599853515625,
+              368.1600036621094
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 22,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            423.853,
+            351.066,
+            483.381,
+            368.958
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 87,
+        "prediction_index": 7,
+        "iou": 0.9058067549453545,
+        "reference_coverage": 0.9197087071141166,
+        "prediction_coverage": 0.9835864518012217,
+        "intersection_area": 979.5587291565611,
+        "per_page_iou": {
+          "2": 0.9058067549453545
+        },
+        "strict_boundary_iou": 0.9058067549453545,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0021/option-3",
+        "candidate_id": "candidate-p0002-r0021",
+        "position": 4,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              422.8800048828125,
+              352.0799865722656,
+              482.1600036621094,
+              368.8800048828125
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 23,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            83.925,
+            391.405,
+            148.332,
+            407.345
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 88,
+        "prediction_index": 8,
+        "iou": 0.8177302246458951,
+        "reference_coverage": 0.8177302246458951,
+        "prediction_coverage": 1.0,
+        "intersection_area": 839.5207562255673,
+        "per_page_iou": {
+          "2": 0.8177302246458951
+        },
+        "strict_boundary_iou": 0.8177302246458951,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0027/option-0",
+        "candidate_id": "candidate-p0002-r0027",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              84.23999786376953,
+              392.6399841308594,
+              147.83999633789062,
+              405.8399963378906
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 23,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            197.126,
+            393.357,
+            253.076,
+            406.695
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 89,
+        "prediction_index": 9,
+        "iou": 0.7809624795320388,
+        "reference_coverage": 0.941118527244317,
+        "prediction_coverage": 0.8210815443132772,
+        "intersection_area": 702.320147371722,
+        "per_page_iou": {
+          "2": 0.7809624795320388
+        },
+        "strict_boundary_iou": 0.7809624795320388,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0027/option-1",
+        "candidate_id": "candidate-p0002-r0027",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              196.3199920654297,
+              390.7200012207031,
+              250.3199920654297,
+              406.55999755859375
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 23,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            310.002,
+            390.754,
+            377.987,
+            407.996
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 90,
+        "prediction_index": 10,
+        "iou": 0.7134912613546879,
+        "reference_coverage": 0.7134912613546879,
+        "prediction_coverage": 1.0,
+        "intersection_area": 836.3525800779462,
+        "per_page_iou": {
+          "2": 0.7134912613546879
+        },
+        "strict_boundary_iou": 0.7134912613546879,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0027/option-2",
+        "candidate_id": "candidate-p0002-r0027",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              310.32000732421875,
+              392.6399841308594,
+              373.67999267578125,
+              405.8399963378906
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 23,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            423.528,
+            389.778,
+            479.803,
+            408.647
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": true,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 24,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            83.925,
+            430.443,
+            171.428,
+            446.708
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 92,
+        "prediction_index": 11,
+        "iou": 0.6497242534885301,
+        "reference_coverage": 0.6497242534885301,
+        "prediction_coverage": 1.0,
+        "intersection_area": 924.7111393066589,
+        "per_page_iou": {
+          "2": 0.6497242534885301
+        },
+        "strict_boundary_iou": 0.6497242534885301,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0035/option-0",
+        "candidate_id": "candidate-p0002-r0035",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              85.43999481201172,
+              432.47998046875,
+              169.1999969482422,
+              443.5199890136719
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 24,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            195.174,
+            430.443,
+            274.87,
+            445.407
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 93,
+        "prediction_index": 12,
+        "iou": 0.8087187653023802,
+        "reference_coverage": 0.8087187653023802,
+        "prediction_coverage": 1.0,
+        "intersection_area": 964.4545013671741,
+        "per_page_iou": {
+          "2": 0.8087187653023802
+        },
+        "strict_boundary_iou": 0.8087187653023802,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0035/option-1",
+        "candidate_id": "candidate-p0002-r0035",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              197.0399932861328,
+              431.2799987792969,
+              268.79998779296875,
+              444.7200012207031
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 24,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            306.423,
+            429.467,
+            382.216,
+            446.708
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 94,
+        "prediction_index": 13,
+        "iou": 0.6351763893935963,
+        "reference_coverage": 0.6351763893935963,
+        "prediction_coverage": 1.0,
+        "intersection_area": 830.0149130858481,
+        "per_page_iou": {
+          "2": 0.6351763893935963
+        },
+        "strict_boundary_iou": 0.6351763893935963,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0035/option-2",
+        "candidate_id": "candidate-p0002-r0035",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              310.79998779296875,
+              432.0,
+              373.67999267578125,
+              445.1999816894531
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 24,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            421.576,
+            427.84,
+            484.357,
+            446.708
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 95,
+        "prediction_index": 14,
+        "iou": 0.6317480999636624,
+        "reference_coverage": 0.6317480999636624,
+        "prediction_coverage": 1.0,
+        "intersection_area": 748.3384171873331,
+        "per_page_iou": {
+          "2": 0.6317480999636624
+        },
+        "strict_boundary_iou": 0.6317480999636624,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0035/option-3",
+        "candidate_id": "candidate-p0002-r0035",
+        "position": 4,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              424.0799865722656,
+              431.2799987792969,
+              477.8399963378906,
+              445.1999816894531
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 25,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            83.6,
+            468.83,
+            131.092,
+            484.77
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 96,
+        "prediction_index": 15,
+        "iou": 0.6829612079716015,
+        "reference_coverage": 0.6829612079716015,
+        "prediction_coverage": 1.0,
+        "intersection_area": 517.0169874024577,
+        "per_page_iou": {
+          "2": 0.6829612079716015
+        },
+        "strict_boundary_iou": 0.6829612079716015,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0043/option-0",
+        "candidate_id": "candidate-p0002-r0043",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              84.72000122070312,
+              471.3599853515625,
+              129.59999084472656,
+              482.8799743652344
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 25,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            194.198,
+            469.806,
+            263.81,
+            485.096
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 97,
+        "prediction_index": 16,
+        "iou": 0.675375053868323,
+        "reference_coverage": 0.675375053868323,
+        "prediction_coverage": 1.0,
+        "intersection_area": 718.847244140692,
+        "per_page_iou": {
+          "2": 0.675375053868323
+        },
+        "strict_boundary_iou": 0.675375053868323,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0043/option-1",
+        "candidate_id": "candidate-p0002-r0043",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              198.0,
+              471.3599853515625,
+              260.3999938964844,
+              482.8799743652344
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 25,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            307.399,
+            468.83,
+            357.494,
+            486.072
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 98,
+        "prediction_index": 17,
+        "iou": 0.6983453109377803,
+        "reference_coverage": 0.6983453109377804,
+        "prediction_coverage": 1.0,
+        "intersection_area": 603.1873751953244,
+        "per_page_iou": {
+          "2": 0.6983453109377803
+        },
+        "strict_boundary_iou": 0.6983453109377803,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0043/option-2",
+        "candidate_id": "candidate-p0002-r0043",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              310.79998779296875,
+              470.6399841308594,
+              355.67999267578125,
+              484.0799865722656
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 25,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            422.877,
+            469.155,
+            481.104,
+            484.77
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 99,
+        "prediction_index": 18,
+        "iou": 0.8266091557033668,
+        "reference_coverage": 0.8266091557033668,
+        "prediction_coverage": 1.0,
+        "intersection_area": 751.5651169922203,
+        "per_page_iou": {
+          "2": 0.8266091557033668
+        },
+        "strict_boundary_iou": 0.8266091557033668,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0043/option-3",
+        "candidate_id": "candidate-p0002-r0043",
+        "position": 4,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              423.5999755859375,
+              470.6399841308594,
+              479.5199890136719,
+              484.0799865722656
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 26,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            79.371,
+            507.542,
+            147.031,
+            524.784
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 100,
+        "prediction_index": 19,
+        "iou": 0.5450941792220615,
+        "reference_coverage": 0.5450941792220615,
+        "prediction_coverage": 1.0,
+        "intersection_area": 635.9034462890122,
+        "per_page_iou": {
+          "2": 0.5450941792220615
+        },
+        "strict_boundary_iou": 0.5450941792220615,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0051/option-0",
+        "candidate_id": "candidate-p0002-r0051",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              85.43999481201172,
+              509.5199890136719,
+              140.63999938964844,
+              521.0399780273438
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 26,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            196.801,
+            507.217,
+            263.16,
+            525.435
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 101,
+        "prediction_index": 20,
+        "iou": 0.731015174276112,
+        "reference_coverage": 0.7350638943987943,
+        "prediction_coverage": 0.9925216418857609,
+        "intersection_area": 888.6395163144844,
+        "per_page_iou": {
+          "2": 0.731015174276112
+        },
+        "strict_boundary_iou": 0.731015174276112,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0051/option-1",
+        "candidate_id": "candidate-p0002-r0051",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              196.3199920654297,
+              508.3199768066406,
+              260.6399841308594,
+              522.239990234375
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 26,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            310.002,
+            507.542,
+            380.59,
+            522.507
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 102,
+        "prediction_index": 21,
+        "iou": 0.7354631094524223,
+        "reference_coverage": 0.7354631094524223,
+        "prediction_coverage": 1.0,
+        "intersection_area": 776.9060291014612,
+        "per_page_iou": {
+          "2": 0.7354631094524223
+        },
+        "strict_boundary_iou": 0.7354631094524223,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0051/option-2",
+        "candidate_id": "candidate-p0002-r0051",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              310.79998779296875,
+              510.0,
+              378.239990234375,
+              521.5199584960938
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 26,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            422.552,
+            506.892,
+            514.284,
+            524.459
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 103,
+        "prediction_index": 22,
+        "iou": 0.7025855149009836,
+        "reference_coverage": 0.7025855149009836,
+        "prediction_coverage": 1.0,
+        "intersection_area": 1132.1856744140387,
+        "per_page_iou": {
+          "2": 0.7025855149009836
+        },
+        "strict_boundary_iou": 0.7025855149009836,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0051/option-3",
+        "candidate_id": "candidate-p0002-r0051",
+        "position": 4,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              424.0799865722656,
+              508.79998779296875,
+              508.3199768066406,
+              522.239990234375
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": true,
+      "correct_parent": true,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 27,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            82.298,
+            546.58,
+            154.188,
+            563.822
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 104,
+        "prediction_index": 23,
+        "iou": 0.6900701389096121,
+        "reference_coverage": 0.6900701389096121,
+        "prediction_coverage": 1.0,
+        "intersection_area": 855.3608312988654,
+        "per_page_iou": {
+          "2": 0.6900701389096121
+        },
+        "strict_boundary_iou": 0.6900701389096121,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0059/option-0",
+        "candidate_id": "candidate-p0002-r0059",
+        "position": 1,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              84.72000122070312,
+              547.6799926757812,
+              149.52000427246094,
+              560.8800048828125
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 27,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            197.126,
+            545.604,
+            263.485,
+            565.448
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 105,
+        "prediction_index": 24,
+        "iou": 0.6409294749756802,
+        "reference_coverage": 0.6414820457109842,
+        "prediction_coverage": 0.9986578228556555,
+        "intersection_area": 844.7215167235731,
+        "per_page_iou": {
+          "2": 0.6409294749756802
+        },
+        "strict_boundary_iou": 0.6409294749756802,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0059/option-1",
+        "candidate_id": "candidate-p0002-r0059",
+        "position": 2,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              197.0399932861328,
+              547.6799926757812,
+              261.1199951171875,
+              560.8800048828125
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 27,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            310.002,
+            545.279,
+            389.372,
+            567.4
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 106,
+        "prediction_index": 25,
+        "iou": 0.6323700764304341,
+        "reference_coverage": 0.6332383130130962,
+        "prediction_coverage": 0.9978364896962424,
+        "intersection_area": 1111.8042229980526,
+        "per_page_iou": {
+          "2": 0.6323700764304341
+        },
+        "strict_boundary_iou": 0.6323700764304341,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0002-r0059/option-2",
+        "candidate_id": "candidate-p0002-r0059",
+        "position": 3,
+        "spans": [
+          {
+            "page": 2,
+            "bbox_points": [
+              309.8399963378906,
+              547.2000122070312,
+              384.7200012207031,
+              562.0800170898438
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 27,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 2,
+          "bbox_points": [
+            423.203,
+            547.231,
+            496.393,
+            568.376
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 28,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            473.623,
+            140.587,
+            516.236,
+            162.708
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 28,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            467.767,
+            162.383,
+            516.886,
+            182.553
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 28,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            467.117,
+            179.299,
+            518.187,
+            201.421
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 28,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            470.695,
+            199.794,
+            517.537,
+            221.59
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 29,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            466.141,
+            242.736,
+            515.585,
+            259.327
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 29,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            469.068,
+            259.652,
+            515.91,
+            276.894
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 29,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            453.129,
+            277.545,
+            516.236,
+            294.136
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 114,
+        "prediction_index": 26,
+        "iou": 0.7745339791961681,
+        "reference_coverage": 0.8290682067634141,
+        "prediction_coverage": 0.9217222222222227,
+        "intersection_area": 868.0412415161137,
+        "per_page_iou": {
+          "6": 0.7745339791961681
+        },
+        "strict_boundary_iou": 0.7745339791961681,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0006-r0004/option-0",
+        "candidate_id": "candidate-p0006-r0004",
+        "position": 3,
+        "spans": [
+          {
+            "page": 6,
+            "bbox_points": [
+              460.55999755859375,
+              276.239990234375,
+              512.8800048828125,
+              294.239990234375
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 29,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            442.72,
+            294.136,
+            515.26,
+            313.329
+          ]
+        }
+      ],
+      "match": {
+        "reference_index": 115,
+        "prediction_index": 27,
+        "iou": 0.5769965604841725,
+        "reference_coverage": 0.5946207322536269,
+        "prediction_coverage": 0.9511414521986765,
+        "intersection_area": 827.8667915039945,
+        "per_page_iou": {
+          "6": 0.5769965604841725
+        },
+        "strict_boundary_iou": 0.5769965604841725,
+        "ambiguous": false,
+        "alternative_indices": []
+      },
+      "prediction": {
+        "id": "candidate-p0006-r0004/option-1",
+        "candidate_id": "candidate-p0006-r0004",
+        "position": 4,
+        "spans": [
+          {
+            "page": 6,
+            "bbox_points": [
+              462.239990234375,
+              293.2799987792969,
+              511.91998291015625,
+              310.79998779296875
+            ]
+          }
+        ],
+        "text_present": true
+      },
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": true
+    },
+    {
+      "annotation_id": 30,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            404.661,
+            343.258,
+            515.585,
+            380.019
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 30,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            404.336,
+            380.344,
+            515.91,
+            412.55
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 30,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            416.046,
+            412.55,
+            515.26,
+            444.106
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 30,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            419.299,
+            443.455,
+            516.236,
+            476.312
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 31,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            448.25,
+            505.916,
+            522.091,
+            530.965
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 31,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            456.057,
+            529.664,
+            521.44,
+            560.569
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 31,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            452.804,
+            559.593,
+            521.765,
+            591.799
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 31,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            445.322,
+            590.172,
+            523.392,
+            616.523
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 32,
+      "position": 1,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            464.514,
+            655.235,
+            518.187,
+            676.706
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 32,
+      "position": 2,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            444.997,
+            677.032,
+            517.537,
+            711.515
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 32,
+      "position": 3,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            446.298,
+            711.515,
+            519.814,
+            747.3
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    },
+    {
+      "annotation_id": 32,
+      "position": 4,
+      "source_spans": [
+        {
+          "page": 6,
+          "bbox_points": [
+            445.648,
+            746.649,
+            519.163,
+            784.06
+          ]
+        }
+      ],
+      "match": null,
+      "prediction": null,
+      "parent_comparison_available": false,
+      "correct_parent": false,
+      "correct_position": false
+    }
+  ],
+  "potential_merges": [
+    {
+      "candidate_id": "candidate-p0006-r0004",
+      "annotation_ids": [
+        28,
+        29
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0006-r0016",
+      "annotation_ids": [
+        30,
+        31,
+        32
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0011-r0014",
+      "annotation_ids": [
+        1,
+        2,
+        3
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0012-r0003",
+      "annotation_ids": [
+        5,
+        6
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0012-r0038",
+      "annotation_ids": [
+        8,
+        9
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0016-r0095",
+      "annotation_ids": [
+        10,
+        11
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0020-r0042",
+      "annotation_ids": [
+        12,
+        13
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    },
+    {
+      "candidate_id": "candidate-p0026-r0012",
+      "annotation_ids": [
+        17,
+        18
+      ],
+      "criterion": "covers at least half of each of two or more annotated questions"
+    }
+  ],
+  "extra_candidate_ids_in_scope": [
+    "candidate-p0002-r0059",
+    "candidate-p0006-r0004",
+    "candidate-p0006-r0016",
+    "candidate-p0011-r0014",
+    "candidate-p0012-r0003",
+    "candidate-p0012-r0038",
+    "candidate-p0016-r0095",
+    "candidate-p0020-r0042",
+    "candidate-p0023-r0033",
+    "candidate-p0026-r0012",
+    "candidate-p0026-r0024"
+  ],
+  "out_of_scope_candidate_ids": [
+    "candidate-p0002-r0076",
+    "candidate-p0002-r0081",
+    "candidate-p0002-r0086",
+    "candidate-p0003-r0020",
+    "candidate-p0003-r0026",
+    "candidate-p0003-r0032",
+    "candidate-p0003-r0038",
+    "candidate-p0003-r0044",
+    "candidate-p0004-r0015",
+    "candidate-p0004-r0021",
+    "candidate-p0004-r0029",
+    "candidate-p0004-r0035",
+    "candidate-p0004-r0044",
+    "candidate-p0005-r0015",
+    "candidate-p0005-r0022",
+    "candidate-p0005-r0030",
+    "candidate-p0005-r0036",
+    "candidate-p0005-r0048",
+    "candidate-p0006-r0003",
+    "candidate-p0007-r0002",
+    "candidate-p0007-r0026",
+    "candidate-p0007-r0031",
+    "candidate-p0008-r0003",
+    "candidate-p0008-r0016",
+    "candidate-p0008-r0023",
+    "candidate-p0009-r0003",
+    "candidate-p0009-r0022",
+    "candidate-p0009-r0059",
+    "candidate-p0010-r0009",
+    "candidate-p0010-r0031",
+    "candidate-p0011-r0003",
+    "candidate-p0013-r0002",
+    "candidate-p0013-r0008",
+    "candidate-p0013-r0016",
+    "candidate-p0013-r0022",
+    "candidate-p0013-r0038",
+    "candidate-p0014-r0022",
+    "candidate-p0014-r0030",
+    "candidate-p0015-r0003",
+    "candidate-p0015-r0019",
+    "candidate-p0015-r0025",
+    "candidate-p0015-r0039",
+    "candidate-p0016-r0004",
+    "candidate-p0018-r0003",
+    "candidate-p0018-r0028",
+    "candidate-p0018-r0043",
+    "candidate-p0018-r0069",
+    "candidate-p0019-r0002",
+    "candidate-p0019-r0003",
+    "candidate-p0019-r0023",
+    "candidate-p0020-r0003",
+    "candidate-p0020-r0063",
+    "candidate-p0021-r0021",
+    "candidate-p0021-r0036",
+    "candidate-p0022-r0036",
+    "candidate-p0022-r0041",
+    "candidate-p0022-r0046",
+    "candidate-p0022-r0051",
+    "candidate-p0025-r0018",
+    "candidate-p0025-r0025"
+  ],
+  "reference_validation_warning_counts": {
+    "option_extends_outside_question": 23
+  },
+  "academic_text_accuracy": null
+}

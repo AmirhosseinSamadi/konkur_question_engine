@@ -1,0 +1,366 @@
+{
+  "release_id": "content-20261108T121643Z-eef8cc303bc6",
+  "count": 115,
+  "validation": {
+    "valid": true,
+    "count": 115,
+    "errors": [],
+    "warnings": [
+      {
+        "id": "ce-msc-1404-8",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-9",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-10",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-11",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-11",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-12",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-12",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-13",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-13",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-14",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-14",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-15",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-15",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-16",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-16",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-17",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-17",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-18",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-18",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-19",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-19",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-20",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-20",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-21",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-21",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-22",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-22",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-23",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-23",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-24",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-24",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-25",
+        "message": "Shared passage missing or still an unverified transcription"
+      },
+      {
+        "id": "ce-msc-1404-25",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-31",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-33",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-34",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-43",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-51",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-73",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-74",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-77",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-78",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-79",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-80",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-81",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-82",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-84",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-85",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-87",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-88",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-91",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-92",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-93",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-94",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-95",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-109",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      },
+      {
+        "id": "ce-msc-1404-112",
+        "message": "Known source flags remain; no automatic content approval"
+      },
+      {
+        "id": "ce-msc-1404-113",
+        "message": "Essential figure/table needs a crop or HTML transcription"
+      }
+    ],
+    "d12_requires_draft": [
+      "ce-msc-1404-1",
+      "ce-msc-1404-2",
+      "ce-msc-1404-3",
+      "ce-msc-1404-4",
+      "ce-msc-1404-5",
+      "ce-msc-1404-6",
+      "ce-msc-1404-7",
+      "ce-msc-1404-8",
+      "ce-msc-1404-9",
+      "ce-msc-1404-10",
+      "ce-msc-1404-11",
+      "ce-msc-1404-12",
+      "ce-msc-1404-13",
+      "ce-msc-1404-14",
+      "ce-msc-1404-15",
+      "ce-msc-1404-16",
+      "ce-msc-1404-17",
+      "ce-msc-1404-18",
+      "ce-msc-1404-19",
+      "ce-msc-1404-20",
+      "ce-msc-1404-21",
+      "ce-msc-1404-22",
+      "ce-msc-1404-23",
+      "ce-msc-1404-24",
+      "ce-msc-1404-25",
+      "ce-msc-1404-26",
+      "ce-msc-1404-27",
+      "ce-msc-1404-28",
+      "ce-msc-1404-29",
+      "ce-msc-1404-30",
+      "ce-msc-1404-31",
+      "ce-msc-1404-32",
+      "ce-msc-1404-33",
+      "ce-msc-1404-34",
+      "ce-msc-1404-35",
+      "ce-msc-1404-36",
+      "ce-msc-1404-37",
+      "ce-msc-1404-38",
+      "ce-msc-1404-39",
+      "ce-msc-1404-40",
+      "ce-msc-1404-41",
+      "ce-msc-1404-42",
+      "ce-msc-1404-43",
+      "ce-msc-1404-44",
+      "ce-msc-1404-45",
+      "ce-msc-1404-46",
+      "ce-msc-1404-47",
+      "ce-msc-1404-48",
+      "ce-msc-1404-49",
+      "ce-msc-1404-50",
+      "ce-msc-1404-51",
+      "ce-msc-1404-52",
+      "ce-msc-1404-53",
+      "ce-msc-1404-54",
+      "ce-msc-1404-55",
+      "ce-msc-1404-56",
+      "ce-msc-1404-57",
+      "ce-msc-1404-58",
+      "ce-msc-1404-59",
+      "ce-msc-1404-60",
+      "ce-msc-1404-61",
+      "ce-msc-1404-62",
+      "ce-msc-1404-63",
+      "ce-msc-1404-64",
+      "ce-msc-1404-65",
+      "ce-msc-1404-66",
+      "ce-msc-1404-67",
+      "ce-msc-1404-68",
+      "ce-msc-1404-69",
+      "ce-msc-1404-70",
+      "ce-msc-1404-71",
+      "ce-msc-1404-72",
+      "ce-msc-1404-73",
+      "ce-msc-1404-74",
+      "ce-msc-1404-75",
+      "ce-msc-1404-76",
+      "ce-msc-1404-77",
+      "ce-msc-1404-78",
+      "ce-msc-1404-79",
+      "ce-msc-1404-80",
+      "ce-msc-1404-81",
+      "ce-msc-1404-82",
+      "ce-msc-1404-83",
+      "ce-msc-1404-84",
+      "ce-msc-1404-85",
+      "ce-msc-1404-86",
+      "ce-msc-1404-87",
+      "ce-msc-1404-88",
+      "ce-msc-1404-89",
+      "ce-msc-1404-90",
+      "ce-msc-1404-91",
+      "ce-msc-1404-92",
+      "ce-msc-1404-93",
+      "ce-msc-1404-94",
+      "ce-msc-1404-95",
+      "ce-msc-1404-96",
+      "ce-msc-1404-97",
+      "ce-msc-1404-98",
+      "ce-msc-1404-99",
+      "ce-msc-1404-100",
+      "ce-msc-1404-101",
+      "ce-msc-1404-102",
+      "ce-msc-1404-103",
+      "ce-msc-1404-104",
+      "ce-msc-1404-105",
+      "ce-msc-1404-106",
+      "ce-msc-1404-107",
+      "ce-msc-1404-108",
+      "ce-msc-1404-109",
+      "ce-msc-1404-110",
+      "ce-msc-1404-111",
+      "ce-msc-1404-112",
+      "ce-msc-1404-113",
+      "ce-msc-1404-114",
+      "ce-msc-1404-115"
+    ],
+    "publication_status": "draft",
+    "content_accuracy_verified": false,
+    "official_key_checked": true
+  },
+  "package_path": "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T121643Z-eef8cc303bc6.zip",
+  "sha256": "e5ba705958cea4974c0b7d7d9c9aa1c506a1b72f4811c806980c0f1dd840f2b8",
+  "download_url": "/api/studio/packages/content-20261108T121643Z-eef8cc303bc6.zip"
+}

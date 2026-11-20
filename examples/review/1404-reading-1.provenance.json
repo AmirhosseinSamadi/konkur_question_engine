@@ -1,0 +1,9 @@
+{
+  "group_id": "1404-reading-passage-1",
+  "members": [11, 12, 13, 14, 15],
+  "source": "Provided immutable handoff: export/source_images/pages/page_03.png; group source references also retain page_04.png",
+  "method": "Assistant manual draft transcription from the supplied page scan; no new OCR pipeline",
+  "review_status": "draft",
+  "independently_verified": false,
+  "notes": "Printed wording/grammar retained. Paragraph breaks, PASSAGE 1 heading and underlined utilize/them retained. Requires human comparison to the source before content approval. Never treat this fixture as ground truth."
+}

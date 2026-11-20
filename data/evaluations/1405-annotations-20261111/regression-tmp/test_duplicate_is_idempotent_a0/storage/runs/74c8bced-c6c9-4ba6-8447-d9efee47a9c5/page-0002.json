@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "5146c4cc-63ca-4d2f-aa6c-788c584c9d8f",
+  "page_number": 2,
+  "source_document_id": "6d4da278-f6d3-4116-802d-719dbffc05a3",
+  "run_id": "74c8bced-c6c9-4ba6-8447-d9efee47a9c5",
+  "sha256": "0629421ff41a51d17d8b7fcc25fa884c751801d3b1fb9b4058eae368c6476186",
+  "raw_text": "Page two: independent text and original document orde",
+  "text_blocks": [
+    {
+      "block_number": 0,
+      "bbox": [
+        30.0,
+        48.17499923706055,
+        299.6539611816406,
+        63.28900146484375
+      ],
+      "text": "Page two: independent text and original document orde",
+      "lines": [
+        {
+          "bbox": [
+            30.0,
+            48.17499923706055,
+            299.6539611816406,
+            63.28900146484375
+          ],
+          "direction": [
+            1.0,
+            0.0
+          ],
+          "writing_mode": 0,
+          "spans": [
+            {
+              "text": "Page two: independent text and original document orde",
+              "bbox": [
+                30.0,
+                48.17499923706055,
+                299.6539611816406,
+                63.28900146484375
+              ],
+              "font": "Helvetica",
+              "size": 11.0,
+              "flags": 0,
+              "origin": [
+                30.0,
+                60.0
+              ]
+            }
+          ],
+          "text": "Page two: independent text and original document orde"
+        }
+      ]
+    }
+  ],
+  "image_metadata": [],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 90,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "rotation_matrix": [
+      0.0,
+      1.0,
+      -1.0,
+      0.0,
+      400.0,
+      0.0
+    ],
+    "preview_dpi": 72,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [],
+  "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_duplicate_is_idempotent_a0\\storage\\runs\\74c8bced-c6c9-4ba6-8447-d9efee47a9c5\\page-0002.png",
+  "status": "successful",
+  "database_omitted_fields": []
+}

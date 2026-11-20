@@ -1,0 +1,183 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "field": {
+      "enum": [
+        "cs",
+        "ce",
+        "it"
+      ],
+      "title": "Field",
+      "type": "string"
+    },
+    "level": {
+      "enum": [
+        "msc",
+        "phd"
+      ],
+      "title": "Level",
+      "type": "string"
+    },
+    "year": {
+      "maximum": 9999,
+      "minimum": 1000,
+      "title": "Year",
+      "type": "integer"
+    },
+    "booklet_type": {
+      "pattern": "^[A-Z]$",
+      "title": "Booklet Type",
+      "type": "string"
+    },
+    "number": {
+      "minimum": 1,
+      "title": "Number",
+      "type": "integer"
+    },
+    "course": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9_-]+$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Course"
+    },
+    "chapter": {
+      "anyOf": [
+        {
+          "pattern": "^[a-z0-9_-]+/c\\d+$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Chapter"
+    },
+    "text": {
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "code": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Code"
+    },
+    "options": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "title": "Options",
+      "type": "array"
+    },
+    "answer": {
+      "items": {
+        "type": "integer"
+      },
+      "title": "Answer",
+      "type": "array"
+    },
+    "key_status": {
+      "enum": [
+        "official",
+        "independent",
+        "conflict",
+        "unresolved"
+      ],
+      "title": "Key Status",
+      "type": "string"
+    },
+    "explanation": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Explanation"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Note"
+    },
+    "passage": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Passage"
+    },
+    "lang": {
+      "anyOf": [
+        {
+          "const": "english",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Lang"
+    },
+    "images": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Images",
+      "type": "array"
+    },
+    "authored": {
+      "const": false,
+      "title": "Authored",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "field",
+    "level",
+    "year",
+    "booklet_type",
+    "number",
+    "course",
+    "chapter",
+    "text",
+    "code",
+    "options",
+    "answer",
+    "key_status",
+    "explanation",
+    "note",
+    "passage",
+    "lang",
+    "images",
+    "authored"
+  ],
+  "title": "ContentQuestion",
+  "type": "object"
+}

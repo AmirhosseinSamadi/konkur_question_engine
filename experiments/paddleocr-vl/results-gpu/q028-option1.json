@@ -1,0 +1,71 @@
+{
+  "input": {
+    "id": "q028-option1",
+    "task": "formula",
+    "source": "q028-option1.png",
+    "sha256": "293a65234106757e4cd3cc9a3f01b64c5b7422d3512416a9ae8737afc0252964",
+    "parent": "q028.png",
+    "bbox_parent_pixels": [
+      1264,
+      126,
+      1699,
+      260
+    ],
+    "source_bbox_points": [
+      412.79998779296875,
+      344.6399841308594,
+      517.199951171875,
+      376.79998779296875
+    ],
+    "page": 6
+  },
+  "prompt": "Formula Recognition:",
+  "max_new_tokens": 512,
+  "approved": false,
+  "status": "success",
+  "generated_token_ids": [
+    2812,
+    93980,
+    2087,
+    712,
+    6757,
+    93980,
+    1779,
+    5270,
+    6757,
+    21082,
+    6757,
+    1747,
+    2852,
+    712,
+    6757,
+    21082,
+    2087,
+    712,
+    5161,
+    5270,
+    6757,
+    18465,
+    5918,
+    93949,
+    4,
+    93948,
+    2594,
+    2
+  ],
+  "generated_tokens": 28,
+  "raw_decode": "\\[\\frac{\\xi\\pi}{\\xi}+\\xi(\\sqrt{\\xi}+\\frac{\\gamma}{\\xi})\\quad(1)\\]</s>",
+  "output": "\\[\\frac{\\xi\\pi}{\\xi}+\\xi(\\sqrt{\\xi}+\\frac{\\gamma}{\\xi})\\quad(1)\\]",
+  "ended_with_eos": true,
+  "at_token_limit": false,
+  "generation_seconds": 2.0362912999999025,
+  "preprocess_seconds": 0.12498859999959677,
+  "input_tokens": 167,
+  "image_size": [
+    435,
+    134
+  ],
+  "seconds": 2.1621307999994315,
+  "cuda_peak_allocated": 1863638528,
+  "cuda_peak_reserved": 1895825408
+}

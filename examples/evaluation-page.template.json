@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "document_label": null,
+  "sha256": null,
+  "source_document_id": null,
+  "extraction_run_id": null,
+  "extraction_page_id": null,
+  "pdf_page_number": null,
+  "printed_page_label": null,
+  "reviewer": null,
+  "reviewed_at": null,
+  "observed_features": [],
+  "expected_review_reasons": [],
+  "observations": {
+    "page_order_correct": null,
+    "preview_complete": null,
+    "preview_orientation_correct": null,
+    "bounding_boxes_match_preview": null,
+    "persian_reading_order_usable": null,
+    "missing_text_regions": null,
+    "formula_fidelity": null,
+    "diagram_metadata_complete": null,
+    "review_flags_appropriate": null,
+    "raw_evidence_preserved": null
+  },
+  "manual_transcription_observations": [],
+  "decision": "not_reviewed",
+  "notes": "Template only. Null observations are unassessed."
+}

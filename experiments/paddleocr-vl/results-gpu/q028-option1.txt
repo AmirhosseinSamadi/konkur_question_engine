@@ -1,0 +1,1 @@
+\[\frac{\xi\pi}{\xi}+\xi(\sqrt{\xi}+\frac{\gamma}{\xi})\quad(1)\]

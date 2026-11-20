@@ -1,0 +1,44 @@
+{
+  "valid": true,
+  "structurally_valid": true,
+  "count": 1,
+  "errors": [],
+  "warnings": [],
+  "d12_requires_draft": [
+    "ce-msc-1404-2"
+  ],
+  "publication_status": "draft",
+  "content_accuracy_verified": false,
+  "official_key_checked": true,
+  "content_completeness": {
+    "ce-msc-1404-2": {
+      "id": "ce-msc-1404-2",
+      "status": "content-complete",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Complete text/math",
+      "severity": "info",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [],
+      "human_review_required": false,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 2,
+        "pdf_page_one_based": 2,
+        "question_image": "source_images/questions/q002.png",
+        "question_image_sha256": "28109bc7d9dbd70f351e0b1092ce18d2d5979f93d437e2b7f44bb4698a92397e",
+        "page_image": "source_images/pages/page_02.png",
+        "page_image_sha256": "34600421c693d410ba883fe04e1ebf3a93e38afb26a2263e8754399ddbf8d08f"
+      },
+      "recommended_fixes": [
+        "No visual addition indicated; ordinary independent content review remains separate."
+      ],
+      "content_accuracy_verified": false
+    }
+  },
+  "content_summary": {
+    "content-complete": 1
+  }
+}

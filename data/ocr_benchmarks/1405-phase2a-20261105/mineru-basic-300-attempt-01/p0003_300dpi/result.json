@@ -1,0 +1,1028 @@
+{
+  "schema_version": "1.0",
+  "sample": {
+    "id": "p0003_300dpi",
+    "page_number": 3,
+    "dpi": 300,
+    "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0003-300dpi.png",
+    "image_sha256": "339545849f9882c6fb28fc05d1736a5f8f92432a81327f12eec9c9811d87a8e8",
+    "width_pixels": 2481,
+    "height_pixels": 3544,
+    "page_rect_points": [
+      0.0,
+      0.0,
+      595.2760009765625,
+      850.3939819335938
+    ],
+    "rotation": 0,
+    "pixel_to_unrotated_points": [
+      0.23999999463558197,
+      0.0,
+      0.0,
+      0.23999999463558197,
+      0.0,
+      0.0
+    ],
+    "embedded_images": [
+      {
+        "xref": 8,
+        "width_pixels": 4961,
+        "height_pixels": 7017,
+        "bbox_points": [
+          0.0,
+          0.0009765625,
+          595.2783203125,
+          850.3939819335938
+        ],
+        "effective_dpi_x": 600.0420102860237,
+        "effective_dpi_y": 594.1064858353707,
+        "declared_xres": 96,
+        "declared_yres": 96
+      }
+    ]
+  },
+  "engine": "mineru",
+  "started_at": "2026-11-05T06:05:32.648851+00:00",
+  "status": "completed",
+  "regions": [
+    {
+      "id": "r0000",
+      "reading_order": 0,
+      "text": "135A",
+      "confidence": null,
+      "kind": "header",
+      "polygon_pixels": [
+        [
+          1175.994,
+          230.36
+        ],
+        [
+          1297.563,
+          230.36
+        ],
+        [
+          1297.563,
+          283.52
+        ],
+        [
+          1175.994,
+          283.52
+        ]
+      ],
+      "polygon_points": [
+        [
+          282.2385559082031,
+          55.286399841308594
+        ],
+        [
+          311.41510009765625,
+          55.286399841308594
+        ],
+        [
+          311.41510009765625,
+          68.04479217529297
+        ],
+        [
+          282.2385559082031,
+          68.04479217529297
+        ]
+      ],
+      "bbox_points": [
+        282.2385559082031,
+        55.286399841308594,
+        311.41510009765625,
+        68.04479217529297
+      ]
+    },
+    {
+      "id": "r0001",
+      "reading_order": 1,
+      "text": "PART C: Reading Comprehension",
+      "confidence": null,
+      "kind": "paragraph_title",
+      "polygon_pixels": [
+        [
+          342.37800000000004,
+          354.40000000000003
+        ],
+        [
+          1228.095,
+          354.40000000000003
+        ],
+        [
+          1228.095,
+          421.736
+        ],
+        [
+          342.37800000000004,
+          421.736
+        ]
+      ],
+      "polygon_points": [
+        [
+          82.17071533203125,
+          85.05599975585938
+        ],
+        [
+          294.7427978515625,
+          85.05599975585938
+        ],
+        [
+          294.7427978515625,
+          101.21663665771484
+        ],
+        [
+          82.17071533203125,
+          101.21663665771484
+        ]
+      ],
+      "bbox_points": [
+        82.17071533203125,
+        85.05599975585938,
+        294.7427978515625,
+        101.21663665771484
+      ]
+    },
+    {
+      "id": "r0002",
+      "reading_order": 2,
+      "text": "Directions: Read the following three passages and answer the questions by choosing the best choice (1), (2), (3), or (4). Then mark the correct choice on your answer sheet.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          384.555,
+          489.07200000000006
+        ],
+        [
+          2210.571,
+          489.07200000000006
+        ],
+        [
+          2210.571,
+          616.656
+        ],
+        [
+          384.555,
+          616.656
+        ]
+      ],
+      "polygon_points": [
+        [
+          92.29319763183594,
+          117.37727355957031
+        ],
+        [
+          530.5370483398438,
+          117.37727355957031
+        ],
+        [
+          530.5370483398438,
+          147.9974365234375
+        ],
+        [
+          92.29319763183594,
+          147.9974365234375
+        ]
+      ],
+      "bbox_points": [
+        92.29319763183594,
+        117.37727355957031,
+        530.5370483398438,
+        147.9974365234375
+      ]
+    },
+    {
+      "id": "r0003",
+      "reading_order": 3,
+      "text": "PASSAGE 1:",
+      "confidence": null,
+      "kind": "paragraph_title",
+      "polygon_pixels": [
+        [
+          344.85900000000004,
+          698.168
+        ],
+        [
+          642.5790000000001,
+          698.168
+        ],
+        [
+          642.5790000000001,
+          761.96
+        ],
+        [
+          344.85900000000004,
+          761.96
+        ]
+      ],
+      "polygon_points": [
+        [
+          82.76615905761719,
+          167.56031799316406
+        ],
+        [
+          154.2189483642578,
+          167.56031799316406
+        ],
+        [
+          154.2189483642578,
+          182.8704071044922
+        ],
+        [
+          82.76615905761719,
+          182.8704071044922
+        ]
+      ],
+      "bbox_points": [
+        82.76615905761719,
+        167.56031799316406,
+        154.2189483642578,
+        182.8704071044922
+      ]
+    },
+    {
+      "id": "r0004",
+      "reading_order": 4,
+      "text": "Based on exponentially increasing computing power and big data availability, artificial intelligence (AI) has gained substantial traction in recent years. In 2016, AlphaGo, a deep reinforcement learning algorithm developed by Google, was able to beat Lee Sedol, arguably one of the most renowned players of the board game “Go\", which is considered to be multiple times more complex than chess. With the introduction of ChatGPT, AI has made its way to a broad common perception, raising promising expectations about impactful AI use cases in business research and practice.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          334.935,
+          818.664
+        ],
+        [
+          2257.71,
+          818.664
+        ],
+        [
+          2257.71,
+          1258.12
+        ],
+        [
+          334.935,
+          1258.12
+        ]
+      ],
+      "polygon_points": [
+        [
+          80.3843994140625,
+          196.47935485839844
+        ],
+        [
+          541.8504028320312,
+          196.47935485839844
+        ],
+        [
+          541.8504028320312,
+          301.94879150390625
+        ],
+        [
+          80.3843994140625,
+          301.94879150390625
+        ]
+      ],
+      "bbox_points": [
+        80.3843994140625,
+        196.47935485839844,
+        541.8504028320312,
+        301.94879150390625
+      ]
+    },
+    {
+      "id": "r0005",
+      "reading_order": 5,
+      "text": "Although AI-related literature is rich, we currently lack a comprehensive understanding of the use of AI algorithms. The absence of a concise AI definition and taxonomy in business results in a dispersed knowledge base, which has two critical implications. First, it currently seems challenging to assess the extent to which management research has exploited the potential of AI algorithms. Second, an overview of current trends as well as future potentials of applied AI remains vague.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          334.935,
+          1261.664
+        ],
+        [
+          2257.71,
+          1261.664
+        ],
+        [
+          2257.71,
+          1644.4160000000002
+        ],
+        [
+          334.935,
+          1644.4160000000002
+        ]
+      ],
+      "polygon_points": [
+        [
+          80.3843994140625,
+          302.7993469238281
+        ],
+        [
+          541.8504028320312,
+          302.7993469238281
+        ],
+        [
+          541.8504028320312,
+          394.6598205566406
+        ],
+        [
+          80.3843994140625,
+          394.6598205566406
+        ]
+      ],
+      "bbox_points": [
+        80.3843994140625,
+        302.7993469238281,
+        541.8504028320312,
+        394.6598205566406
+      ]
+    },
+    {
+      "id": "r0006",
+      "reading_order": 6,
+      "text": "11- The underlined word “substantial\" in paragraph 1 is closest in meaning to ....... 1) minimal 2) new 3) original 4) significant",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          225.771,
+          1694.032
+        ],
+        [
+          2213.052,
+          1694.032
+        ],
+        [
+          2213.052,
+          1818.0720000000001
+        ],
+        [
+          225.771,
+          1818.0720000000001
+        ]
+      ],
+      "polygon_points": [
+        [
+          54.18503952026367,
+          406.5676574707031
+        ],
+        [
+          531.1324462890625,
+          406.5676574707031
+        ],
+        [
+          531.1324462890625,
+          436.3372802734375
+        ],
+        [
+          54.18503952026367,
+          436.3372802734375
+        ]
+      ],
+      "bbox_points": [
+        54.18503952026367,
+        406.5676574707031,
+        531.1324462890625,
+        436.3372802734375
+      ]
+    },
+    {
+      "id": "r0007",
+      "reading_order": 7,
+      "text": "12- The underlined word “its\" in paragraph 1 refers to ..... 1) AI 2) ChatGPT 3) introduction 4) way",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          228.252,
+          1818.0720000000001
+        ],
+        [
+          1932.699,
+          1818.0720000000001
+        ],
+        [
+          1932.699,
+          1935.0240000000001
+        ],
+        [
+          228.252,
+          1935.0240000000001
+        ]
+      ],
+      "polygon_points": [
+        [
+          54.780479431152344,
+          436.3372802734375
+        ],
+        [
+          463.8477478027344,
+          436.3372802734375
+        ],
+        [
+          463.8477478027344,
+          464.40576171875
+        ],
+        [
+          54.780479431152344,
+          464.40576171875
+        ]
+      ],
+      "bbox_points": [
+        54.780479431152344,
+        436.3372802734375,
+        463.8477478027344,
+        464.40576171875
+      ]
+    },
+    {
+      "id": "r0008",
+      "reading_order": 8,
+      "text": "13- According to paragraph 1, which of the following is true about the game known as “Go\"? 1) It was first created by AlphaGo. 2) It was developed by Google. 3) AI is good at playing it. 4) It is simpler than chess.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          225.771,
+          1938.5680000000002
+        ],
+        [
+          2195.685,
+          1938.5680000000002
+        ],
+        [
+          2195.685,
+          2119.312
+        ],
+        [
+          225.771,
+          2119.312
+        ]
+      ],
+      "polygon_points": [
+        [
+          54.18503952026367,
+          465.2563171386719
+        ],
+        [
+          526.9644165039062,
+          465.2563171386719
+        ],
+        [
+          526.9644165039062,
+          508.6348571777344
+        ],
+        [
+          54.18503952026367,
+          508.6348571777344
+        ]
+      ],
+      "bbox_points": [
+        54.18503952026367,
+        465.2563171386719,
+        526.9644165039062,
+        508.6348571777344
+      ]
+    },
+    {
+      "id": "r0009",
+      "reading_order": 9,
+      "text": "14- All of the following words are mentioned in the passage EXCEPT ...... 1) circuit 2) dispersed 3) exponentially 4) reinforcement",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          225.771,
+          2122.8559999999998
+        ],
+        [
+          2141.103,
+          2122.8559999999998
+        ],
+        [
+          2141.103,
+          2239.808
+        ],
+        [
+          225.771,
+          2239.808
+        ]
+      ],
+      "polygon_points": [
+        [
+          54.18503952026367,
+          509.48541259765625
+        ],
+        [
+          513.8646850585938,
+          509.48541259765625
+        ],
+        [
+          513.8646850585938,
+          537.553955078125
+        ],
+        [
+          54.18503952026367,
+          537.553955078125
+        ]
+      ],
+      "bbox_points": [
+        54.18503952026367,
+        509.48541259765625,
+        513.8646850585938,
+        537.553955078125
+      ]
+    },
+    {
+      "id": "r0010",
+      "reading_order": 10,
+      "text": "15- According to the passage, which of the following is true?",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          228.252,
+          2243.352
+        ],
+        [
+          1565.511,
+          2243.352
+        ],
+        [
+          1565.511,
+          2300.056
+        ],
+        [
+          228.252,
+          2300.056
+        ]
+      ],
+      "polygon_points": [
+        [
+          54.780479431152344,
+          538.4044799804688
+        ],
+        [
+          375.7226257324219,
+          538.4044799804688
+        ],
+        [
+          375.7226257324219,
+          552.013427734375
+        ],
+        [
+          54.780479431152344,
+          552.013427734375
+        ]
+      ],
+      "bbox_points": [
+        54.780479431152344,
+        538.4044799804688,
+        375.7226257324219,
+        552.013427734375
+      ]
+    },
+    {
+      "id": "r0011",
+      "reading_order": 11,
+      "text": "1) It is difficult now to evaluate how much management research has employed the potentials offered by AI algorithms.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          310.125,
+          2296.512
+        ],
+        [
+          2257.71,
+          2296.512
+        ],
+        [
+          2257.71,
+          2424.096
+        ],
+        [
+          310.125,
+          2424.096
+        ]
+      ],
+      "polygon_points": [
+        [
+          74.43000030517578,
+          551.162841796875
+        ],
+        [
+          541.8504028320312,
+          551.162841796875
+        ],
+        [
+          541.8504028320312,
+          581.7830200195312
+        ],
+        [
+          74.43000030517578,
+          581.7830200195312
+        ]
+      ],
+      "bbox_points": [
+        74.43000030517578,
+        551.162841796875,
+        541.8504028320312,
+        581.7830200195312
+      ]
+    },
+    {
+      "id": "r0012",
+      "reading_order": 12,
+      "text": "2) Our understanding of the use of AI algorithms is currently limited, primarily because of a lack of AI-related literature.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          339.89700000000005,
+          2427.6400000000003
+        ],
+        [
+          2252.748,
+          2427.6400000000003
+        ],
+        [
+          2252.748,
+          2551.68
+        ],
+        [
+          339.89700000000005,
+          2551.68
+        ]
+      ],
+      "polygon_points": [
+        [
+          81.57527923583984,
+          582.633544921875
+        ],
+        [
+          540.6595458984375,
+          582.633544921875
+        ],
+        [
+          540.6595458984375,
+          612.4031982421875
+        ],
+        [
+          81.57527923583984,
+          612.4031982421875
+        ]
+      ],
+      "bbox_points": [
+        81.57527923583984,
+        582.633544921875,
+        540.6595458984375,
+        612.4031982421875
+      ]
+    },
+    {
+      "id": "r0013",
+      "reading_order": 13,
+      "text": "3) Current evaluations show that there are no optimistic prospects regarding the application of AI in business research.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          339.89700000000005,
+          2555.2239999999997
+        ],
+        [
+          2255.2290000000003,
+          2555.2239999999997
+        ],
+        [
+          2255.2290000000003,
+          2675.72
+        ],
+        [
+          339.89700000000005,
+          2675.72
+        ]
+      ],
+      "polygon_points": [
+        [
+          81.57527923583984,
+          613.2537841796875
+        ],
+        [
+          541.2549438476562,
+          613.2537841796875
+        ],
+        [
+          541.2549438476562,
+          642.1727905273438
+        ],
+        [
+          81.57527923583984,
+          642.1727905273438
+        ]
+      ],
+      "bbox_points": [
+        81.57527923583984,
+        613.2537841796875,
+        541.2549438476562,
+        642.1727905273438
+      ]
+    },
+    {
+      "id": "r0014",
+      "reading_order": 14,
+      "text": "4) A comprehensive overview of present trends and future possibilities in applied AI is currently made available.",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          339.89700000000005,
+          2679.264
+        ],
+        [
+          2255.2290000000003,
+          2679.264
+        ],
+        [
+          2255.2290000000003,
+          2806.848
+        ],
+        [
+          339.89700000000005,
+          2806.848
+        ]
+      ],
+      "polygon_points": [
+        [
+          81.57527923583984,
+          643.0233154296875
+        ],
+        [
+          541.2549438476562,
+          643.0233154296875
+        ],
+        [
+          541.2549438476562,
+          673.6434936523438
+        ],
+        [
+          81.57527923583984,
+          673.6434936523438
+        ]
+      ],
+      "bbox_points": [
+        81.57527923583984,
+        643.0233154296875,
+        541.2549438476562,
+        673.6434936523438
+      ]
+    },
+    {
+      "id": "r0015",
+      "reading_order": 15,
+      "text": "PASSAGE 2:",
+      "confidence": null,
+      "kind": "paragraph_title",
+      "polygon_pixels": [
+        [
+          342.37800000000004,
+          2863.552
+        ],
+        [
+          642.5790000000001,
+          2863.552
+        ],
+        [
+          642.5790000000001,
+          2927.344
+        ],
+        [
+          342.37800000000004,
+          2927.344
+        ]
+      ],
+      "polygon_points": [
+        [
+          82.17071533203125,
+          687.25244140625
+        ],
+        [
+          154.2189483642578,
+          687.25244140625
+        ],
+        [
+          154.2189483642578,
+          702.5625610351562
+        ],
+        [
+          82.17071533203125,
+          702.5625610351562
+        ]
+      ],
+      "bbox_points": [
+        82.17071533203125,
+        687.25244140625,
+        154.2189483642578,
+        702.5625610351562
+      ]
+    },
+    {
+      "id": "r0016",
+      "reading_order": 16,
+      "text": "The operating system (OS) operates and controls the various units of a computer, managing how software uses hardware to ensure the computer functions as intended in a systematic, reliable, and efficient manner. The kernel, the controlling part of the OS, remains in the main storage permanently during the computer's operation. Principal functions of an OS include scheduling and loading programs, controlling hardware",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          334.935,
+          2987.592
+        ],
+        [
+          2260.1910000000003,
+          2987.592
+        ],
+        [
+          2260.1910000000003,
+          3310.096
+        ],
+        [
+          334.935,
+          3310.096
+        ]
+      ],
+      "polygon_points": [
+        [
+          80.3843994140625,
+          717.0220947265625
+        ],
+        [
+          542.44580078125,
+          717.0220947265625
+        ],
+        [
+          542.44580078125,
+          794.4230346679688
+        ],
+        [
+          80.3843994140625,
+          794.4230346679688
+        ]
+      ],
+      "bbox_points": [
+        80.3843994140625,
+        717.0220947265625,
+        542.44580078125,
+        794.4230346679688
+      ]
+    }
+  ],
+  "accuracy_verified": false,
+  "answer_key_verified": false,
+  "configuration": {
+    "initialization_seconds": null,
+    "inference_including_initialization_seconds": 261.9737411000533,
+    "language": "engine_default",
+    "compatibility": {
+      "requested_language": "fa",
+      "explicit_language_parameter": false,
+      "basic_recognizer_arabic_script_characters": 0,
+      "note": "Default Basic pipeline diagnostic; not a configured Persian recognizer when explicit language selection is unavailable."
+    },
+    "tier": "basic",
+    "device": "cpu",
+    "cpu_threads_requested": 4,
+    "reading_order": "native MinerU block sequence, unverified"
+  },
+  "text": "135A\nPART C: Reading Comprehension\nDirections: Read the following three passages and answer the questions by choosing the best choice (1), (2), (3), or (4). Then mark the correct choice on your answer sheet.\nPASSAGE 1:\nBased on exponentially increasing computing power and big data availability, artificial intelligence (AI) has gained substantial traction in recent years. In 2016, AlphaGo, a deep reinforcement learning algorithm developed by Google, was able to beat Lee Sedol, arguably one of the most renowned players of the board game “Go\", which is considered to be multiple times more complex than chess. With the introduction of ChatGPT, AI has made its way to a broad common perception, raising promising expectations about impactful AI use cases in business research and practice.\nAlthough AI-related literature is rich, we currently lack a comprehensive understanding of the use of AI algorithms. The absence of a concise AI definition and taxonomy in business results in a dispersed knowledge base, which has two critical implications. First, it currently seems challenging to assess the extent to which management research has exploited the potential of AI algorithms. Second, an overview of current trends as well as future potentials of applied AI remains vague.\n11- The underlined word “substantial\" in paragraph 1 is closest in meaning to ....... 1) minimal 2) new 3) original 4) significant\n12- The underlined word “its\" in paragraph 1 refers to ..... 1) AI 2) ChatGPT 3) introduction 4) way\n13- According to paragraph 1, which of the following is true about the game known as “Go\"? 1) It was first created by AlphaGo. 2) It was developed by Google. 3) AI is good at playing it. 4) It is simpler than chess.\n14- All of the following words are mentioned in the passage EXCEPT ...... 1) circuit 2) dispersed 3) exponentially 4) reinforcement\n15- According to the passage, which of the following is true?\n1) It is difficult now to evaluate how much management research has employed the potentials offered by AI algorithms.\n2) Our understanding of the use of AI algorithms is currently limited, primarily because of a lack of AI-related literature.\n3) Current evaluations show that there are no optimistic prospects regarding the application of AI in business research.\n4) A comprehensive overview of present trends and future possibilities in applied AI is currently made available.\nPASSAGE 2:\nThe operating system (OS) operates and controls the various units of a computer, managing how software uses hardware to ensure the computer functions as intended in a systematic, reliable, and efficient manner. The kernel, the controlling part of the OS, remains in the main storage permanently during the computer's operation. Principal functions of an OS include scheduling and loading programs, controlling hardware",
+  "finished_at": "2026-11-05T06:10:04.728037+00:00",
+  "worker_wall_seconds": 272.07982779992744,
+  "worker_cpu_seconds": 33.46875,
+  "versions": {
+    "aiofiles": "25.1.0",
+    "aiosqlite": "0.22.1",
+    "annotated-doc": "0.0.5",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "beautifulsoup4": "4.15.0",
+    "brotli": "1.2.1",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "click": "8.5.0",
+    "cobble": "0.1.4",
+    "colorama": "0.4.6",
+    "cryptography": "50.0.2",
+    "distro": "1.9.0",
+    "docvortex": "0.6.13",
+    "et_xmlfile": "2.0.0",
+    "fastapi": "0.162.0",
+    "fastapi_offline": "1.7.7",
+    "filelock": "4.2.9",
+    "flatbuffers": "25.12.19",
+    "fonttools": "4.68.0",
+    "fsspec": "2026.9.0",
+    "ftfy": "6.3.1",
+    "gradio": "6.31.0",
+    "gradio_client": "2.7.2",
+    "groovy": "0.1.2",
+    "h11": "0.16.0",
+    "hf-gradio": "0.4.1",
+    "hf-xet": "1.8.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "httpx-retries": "0.6.0",
+    "huggingface_hub": "2.4.0",
+    "idna": "3.20",
+    "jieba": "0.42.1",
+    "Jinja2": "3.1.6",
+    "jiter": "0.18.0",
+    "json_repair": "0.64.5",
+    "konkur-ocr-eval": "0.1.0",
+    "latex2mathml": "3.81.1",
+    "loguru": "0.7.3",
+    "lxml": "6.1.3",
+    "mammoth": "1.13.0",
+    "markdown-it-py": "4.2.0",
+    "MarkupSafe": "3.0.4",
+    "mathml2omml": "0.0.2",
+    "mdurl": "0.1.2",
+    "metafile-render": "0.4.2",
+    "mineru": "4.1.7",
+    "mineru-llama-cpp": "0.2.0",
+    "mineru-magika": "1.0.3",
+    "mineru_vl_utils": "2.0.8",
+    "ml_dtypes": "0.6.0",
+    "modelscope": "1.40.2",
+    "modelscope-hub": "0.6.1",
+    "mpmath": "1.3.0",
+    "nh3": "0.3.7",
+    "numpy": "2.5.4",
+    "olefile": "0.47",
+    "onnx": "1.23.2",
+    "onnxruntime-directml": "1.24.4",
+    "openai": "2.54.0",
+    "openpyxl": "3.1.5",
+    "opentelemetry-api": "1.45.2",
+    "orjson": "3.13.0",
+    "packaging": "26.3",
+    "pandas": "3.1.1",
+    "pillow": "12.0.0",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pyclipper": "1.4.0",
+    "pycparser": "3.12",
+    "pydantic": "2.14.2",
+    "pydantic_core": "2.50.2",
+    "pydub": "0.25.1",
+    "Pygments": "2.21.0",
+    "pylatexenc": "2.11",
+    "PyMuPDF": "1.26.6",
+    "pypdf": "6.21.4",
+    "pypdfium2": "5.14.0",
+    "pypptx-with-oxml": "1.0.3",
+    "python-dateutil": "4.0.0",
+    "python-docx": "1.2.0",
+    "python-multipart": "0.0.33",
+    "pytz": "2026.6",
+    "PyYAML": "6.0.3",
+    "RapidFuzz": "3.14.6",
+    "reportlab": "5.1.0",
+    "requests": "2.34.2",
+    "resvg_py": "0.5.0",
+    "rich": "15.0.0",
+    "rl_accel": "0.9.1",
+    "safehttpx": "0.1.7",
+    "semantic-version": "2.10.0",
+    "setuptools": "84.2.1",
+    "shapely": "2.2.0",
+    "shellingham": "1.5.4",
+    "sniffio": "1.3.1",
+    "soupsieve": "4.0.1",
+    "starlette": "1.10.0",
+    "sympy": "1.14.0",
+    "tinycss2": "1.5.1",
+    "tokenizers": "0.23.3",
+    "tomlkit": "0.14.0",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typer": "0.27.3",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uvicorn": "0.54.0",
+    "watchfiles": "1.3.0",
+    "wcwidth": "0.9.4",
+    "webencodings": "0.6.1",
+    "win32_setctime": "1.2.1",
+    "xlsxwriter": "3.3.1",
+    "ziafont": "0.11",
+    "ziamath": "0.13"
+  },
+  "python_executable": "D:\\Test Engine\\benchmarks\\ocr_eval\\environments\\mineru\\.venv\\Scripts\\python.exe"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "run_id": "43f83ef1-873b-4c89-81b4-a36f4e8f5fe0",
+  "source_document_id": "aa588873-6bef-49f7-83b0-39e0cc66bfc7",
+  "sha256": "6d689ba9522127c0c759535f5adb7f2c8f182ac280d94eab93cb54e5ec598fa0",
+  "status": "failed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_duplicate_failed_extracti0\\corrupt.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 100,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:07.121190+00:00",
+  "finished_at": "2026-11-11T07:08:07.164911+00:00",
+  "expected_page_count": null,
+  "pages": [],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [
+    {
+      "code": "ingestion_failed",
+      "stage": "ingestion",
+      "severity": "error",
+      "message": "FileDataError: Failed to open file 'D:\\\\Test Engine\\\\data\\\\evaluations\\\\1405-annotations-20261111\\\\regression-tmp\\\\test_duplicate_failed_extracti0\\\\cli-storage\\\\runs\\\\43f83ef1-873b-4c89-81b4-a36f4e8f5fe0\\\\input.pdf'."
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_duplicate_failed_extracti0\\cli-storage\\runs\\43f83ef1-873b-4c89-81b4-a36f4e8f5fe0\\report.json",
+  "publication_status": "unreviewed"
+}

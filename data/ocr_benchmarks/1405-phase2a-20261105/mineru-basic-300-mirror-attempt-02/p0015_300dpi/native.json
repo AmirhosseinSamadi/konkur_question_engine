@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 893.1599731445312,
+          "height_pt": 1275.8399658203125
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.111,
+            0.067,
+            0.184,
+            0.08
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.473,
+            0.065,
+            0.524,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "135A"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.701,
+            0.067,
+            0.91,
+            0.083
+          ],
+          "content": []
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.092,
+            0.101,
+            0.911,
+            0.189
+          ],
+          "content": "\\begin{array} { r l } { \\mathrm { a s i d e l s \\; a p e r \\; \\beta ( C a t e g o r i c a l ) \\; \\beta ( d i a s o d \\; \\alpha ^ { \\beta } ) \\; \\alpha ^ { \\beta } \\beta \\beta \\beta \\; d i a s \\; \\beta \\alpha ^ { \\beta } \\beta \\beta \\beta \\; d i a s \\; \\alpha ^ { \\beta } \\; c o n d \\; \\alpha \\; \\alpha ^ { \\beta } \\beta \\beta \\beta \\; d i a s \\; \\alpha ^ { \\beta } \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta \\beta  \\end{array}"
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.195,
+            0.192,
+            0.911,
+            0.303
+          ],
+          "content": "\\begin{array} { r l } { \\mathrm { \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small ~ \\small \\small ~ \\small ~ \\small \\small ~ \\small ~ \\small \\small ~ \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small ~ \\small \\small \\small ~ \\small \\small ~ \\small \\small \\small ~ \\small \\small \\small ~ \\small \\small \\small ~ \\small \\small \\small ~ \\small \\small \\small \\small ~ \\small \\small \\small \\small \\small ~ \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small \\small  \\end{array}"
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.092,
+            0.378,
+            0.91,
+            0.469
+          ],
+          "content": "\\begin{array}{c}\\text { while } \\mu \\text { is } l_{1} \\text { : } \\text { if } \\mu \\text { in } \\mu \\text { is } \\mu \\text { a s } \\mathcal{L} \\text { : } \\mu \\text { is } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\text { (LRTA ) } \\text { a } \\mathcal{L} \\mu \\mathcal{S} \\mathcal{L} \\text{ : } \\mu \\mathcal{S} \\mathcal{L} \\mu \\mathcal{S} \\text{ : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text { : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\mu \\text{ : } \\text{ } \\text { : } \\mu \\text { : } \\text { : } \\mu \\text { : } \\text { : } \\text { } \\text { : } \\text { } \\text { : } \\text { } \\text { : } \\text { } \\text { : } \\text { } \\text { \\text { } \\text { } \\text { } \\text { } \\text { \\text { } \\text { } \\text { } \\text { \\text { } \\text { } \\text { } \\text { \\text { } \\text { } \\text { \\text { } \\text { } \\text { \\text { } \\text { \\text { } \\text { } \\text { \\text { } \\text { \\text { } \\text { \\text { } \\text { \\text {  \\end{array}"
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.102,
+            0.476,
+            0.911,
+            0.658
+          ],
+          "content": "\\begin{array} { r l r } & { } & { \\tau _ { \\mathrm { c o u n l } } \\tau _ { \\mathrm { c o u n l } } \\mathrm { a r g } \\mathrm { a } ^ { 4 } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { a } \\mathrm { \\end{array}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.091,
+            0.663,
+            0.91,
+            0.757
+          ],
+          "content": "\\begin{aligned}\\mathrm{d}\\ \\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{d}\\mathrm{ \\end{aligned}"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.091,
+            0.762,
+            0.911,
+            0.897
+          ],
+          "content": "\\begin{array} { r l } { \\omega _ { 1 } ^ { \\mathrm { d } } \\mathcal { E } _ { 1 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 4 } ^ { \\mathrm { d } } \\omega _ { 5 } ^ { \\mathrm { d } } \\omega _ { 6 } ^ { \\mathrm { d } } \\omega _ { 6 } ^ { \\mathrm { d } } \\omega _ { 7 } ^ { \\mathrm { d } } \\omega _ { 8 } ^ { \\mathrm { d } } \\omega _ { 9 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 2 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _ { 3 } ^ { \\mathrm { d } } \\omega _ { 1 0 } ^ { \\mathrm { d } } \\omega _  \\end{array}"
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

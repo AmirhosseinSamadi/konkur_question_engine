@@ -1,0 +1,12 @@
+{
+  "status": "not_scored",
+  "question_number_precision": null,
+  "question_number_recall": null,
+  "boundary_accuracy": null,
+  "option_boundary_accuracy": null,
+  "option_association_accuracy": null,
+  "reading_order_errors": null,
+  "independently_verified_matches": [],
+  "scope": null,
+  "reason": "No independently verified reference supplied"
+}

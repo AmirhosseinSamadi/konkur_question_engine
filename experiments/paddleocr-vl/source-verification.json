@@ -1,0 +1,26 @@
+{
+  "pdf_hash_matches": true,
+  "full_crops": {
+    "q028.png": true,
+    "q037.png": true,
+    "q055.png": true,
+    "q076.png": true
+  },
+  "inputs": {
+    "q028-option1": true,
+    "q028": true,
+    "q037-only": true,
+    "q055": true,
+    "q076": true,
+    "q037-piecewise": true,
+    "q055-integral": true,
+    "q076-table": true
+  },
+  "figures": {
+    "q055-image-1.png": true,
+    "q076-image-1.png": true,
+    "q076-image-2.png": true,
+    "q076-image-3.png": true,
+    "q076-image-4.png": true
+  }
+}

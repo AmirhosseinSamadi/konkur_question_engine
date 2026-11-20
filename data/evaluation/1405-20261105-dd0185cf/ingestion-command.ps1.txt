@@ -1,0 +1,7 @@
+$env:PYTHONUTF8='1'
+$env:DATABASE_URL='postgresql+psycopg://konkur:konkur_local@127.0.0.1:5432/konkur'
+$env:STORAGE_DIR='D:\Test Engine\data\evaluation\1405-20261105-dd0185cf\evidence'
+$env:PREVIEW_DPI='100'
+$env:MIN_TEXT_CHARACTERS='20'
+$env:MAX_PAGES='2000'
+.\.venv\Scripts\konkur.exe ingest 'D:\Test Engine\data\raw\1405\exam.pdf' --metadata 'D:\Test Engine\data\evaluation\1405-20261105-dd0185cf\source-metadata.json' > 'D:\Test Engine\data\evaluation\1405-20261105-dd0185cf\ingestion-cli.stdout.json' 2> 'D:\Test Engine\data\evaluation\1405-20261105-dd0185cf\ingestion-cli.stderr.txt'

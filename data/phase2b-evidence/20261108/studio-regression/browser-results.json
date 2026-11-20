@@ -1,0 +1,27 @@
+{
+  "checks_passed": 8,
+  "checks": [
+    "115-question browser; Persian RTL; image-left/editor-right; source image; no overflow",
+    "All 115 source PNGs fetched and decoded by Chrome",
+    "Flag filtering (18), Q31 official answer/conflict, text search, navigation",
+    "Autosave and persistence after reload",
+    "Network failure retains local draft; explicit recovery restores and saves",
+    "Stale-tab conflict prevents overwrite; explicit server comparison/rebase saves a new draft",
+    "Local MathJax SVG rendering with literal comparisons; script content inert",
+    "Draft/needs-review/verified transitions and persistent audit history (TEST workspace only)"
+  ],
+  "page_errors": [],
+  "external_page_requests": [],
+  "command": [
+    "D:\\Test Engine\\.venv\\Scripts\\python.exe",
+    "-m",
+    "konkur.review",
+    "--port",
+    "7606",
+    "--workspace",
+    "D:\\Test Engine\\data\\phase2b-evidence\\20261108\\studio-regression\\TEST-ONLY-workspace"
+  ],
+  "test_workspace_only": true,
+  "content_accuracy_verified": false,
+  "browser_executable": ".cache\\review-browser-binaries\\chromium_headless_shell-1194\\chrome-win\\headless_shell.exe"
+}

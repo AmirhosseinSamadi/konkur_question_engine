@@ -1,0 +1,121 @@
+{
+  "$defs": {
+    "BookletRead": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "title"
+      ],
+      "title": "BookletRead",
+      "type": "object"
+    },
+    "ExamWithBooklets": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "year": {
+          "exclusiveMinimum": 0,
+          "title": "Year",
+          "type": "integer"
+        },
+        "calendar": {
+          "enum": [
+            "solar_hijri",
+            "gregorian"
+          ],
+          "title": "Calendar",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "level": {
+          "title": "Level",
+          "type": "string"
+        },
+        "organizer": {
+          "title": "Organizer",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "booklets": {
+          "items": {
+            "$ref": "#/$defs/BookletRead"
+          },
+          "title": "Booklets",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "year",
+        "calendar",
+        "field",
+        "level",
+        "organizer",
+        "title",
+        "booklets"
+      ],
+      "title": "ExamWithBooklets",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/ExamWithBooklets"
+      },
+      "title": "Items",
+      "type": "array"
+    },
+    "limit": {
+      "maximum": 100,
+      "minimum": 1,
+      "title": "Limit",
+      "type": "integer"
+    },
+    "offset": {
+      "minimum": 0,
+      "title": "Offset",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "items",
+    "limit",
+    "offset"
+  ],
+  "title": "ExamsResponse",
+  "type": "object"
+}

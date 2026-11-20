@@ -1,0 +1,23 @@
+[
+  {
+    "answer": 4,
+    "chapter": null,
+    "code": null,
+    "ctx": null,
+    "explanation": null,
+    "field": "ce",
+    "images": [],
+    "key_status": "official",
+    "level": "msc",
+    "note": "Corrected against original scan; cloze/reading questions require their associated passage.\nTEST-only approved overlay",
+    "number": 1,
+    "options": [
+      "successive",
+      "concerned",
+      "passionate",
+      "intelligent"
+    ],
+    "text": "One theory holds that humans became highly ............... because evolution selected those of our forefathers who were especially good at solving problems. Paired math \\(x^2\\)",
+    "year": 1404
+  }
+]

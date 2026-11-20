@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "ce-msc-1404-8",
+    "number": 8,
+    "printed_page": 3,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-8",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 3,
+        "pdf_page_one_based": 3,
+        "question_image": "source_images/questions/q008.png",
+        "question_image_sha256": "34e3df0908de6e8c10d5cf96e2da80c76f664ca032c2dcccdbefc43c5d911c61",
+        "page_image": "source_images/pages/page_03.png",
+        "page_image_sha256": "7b6a907013fb338dcdfe2628caa3c013402fd63d0b54135491066b7829da38aa"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-9",
+    "number": 9,
+    "printed_page": 3,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-9",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 3,
+        "pdf_page_one_based": 3,
+        "question_image": "source_images/questions/q009.png",
+        "question_image_sha256": "7a33c8bc632d057957c5f922c1a7c3c975377a744057d3554e3ce2188b0cbb9d",
+        "page_image": "source_images/pages/page_03.png",
+        "page_image_sha256": "7b6a907013fb338dcdfe2628caa3c013402fd63d0b54135491066b7829da38aa"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-10",
+    "number": 10,
+    "printed_page": 3,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-10",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 3,
+        "pdf_page_one_based": 3,
+        "question_image": "source_images/questions/q010.png",
+        "question_image_sha256": "2fbec1476edd0b25de2e59a698760743bd5f65599201f371e2e7e0557bb9136e",
+        "page_image": "source_images/pages/page_03.png",
+        "page_image_sha256": "7b6a907013fb338dcdfe2628caa3c013402fd63d0b54135491066b7829da38aa"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-11",
+    "number": 11,
+    "printed_page": 3,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-11",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 3,
+        "pdf_page_one_based": 3,
+        "question_image": "source_images/questions/q011.png",
+        "question_image_sha256": "a16d59e89945caea3eff80ee305c326ac9db46baef600bdd2c5e32db27c18a73",
+        "page_image": "source_images/pages/page_03.png",
+        "page_image_sha256": "7b6a907013fb338dcdfe2628caa3c013402fd63d0b54135491066b7829da38aa"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-12",
+    "number": 12,
+    "printed_page": 3,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-12",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 3,
+        "pdf_page_one_based": 3,
+        "question_image": "source_images/questions/q012.png",
+        "question_image_sha256": "7a333df0a5c1c52104aee6359b4ef1449c2c59e7933c5e9cd6650f888b1332f0",
+        "page_image": "source_images/pages/page_03.png",
+        "page_image_sha256": "7b6a907013fb338dcdfe2628caa3c013402fd63d0b54135491066b7829da38aa"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-13",
+    "number": 13,
+    "printed_page": 4,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-13",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 4,
+        "pdf_page_one_based": 4,
+        "question_image": "source_images/questions/q013.png",
+        "question_image_sha256": "c6b49d4599eb22eaff578126956b3bc85095d8c923413496246abf991e095315",
+        "page_image": "source_images/pages/page_04.png",
+        "page_image_sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-14",
+    "number": 14,
+    "printed_page": 4,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-14",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 4,
+        "pdf_page_one_based": 4,
+        "question_image": "source_images/questions/q014.png",
+        "question_image_sha256": "0882abcfb98ce77084d837aa147bc6532637896b9e56f1bb819670a80c8e7fdf",
+        "page_image": "source_images/pages/page_04.png",
+        "page_image_sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-15",
+    "number": 15,
+    "printed_page": 4,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-15",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 4,
+        "pdf_page_one_based": 4,
+        "question_image": "source_images/questions/q015.png",
+        "question_image_sha256": "841115290085f8e8490684b46e3d8ce606368740ef50a05374227244c467d842",
+        "page_image": "source_images/pages/page_04.png",
+        "page_image_sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-16",
+    "number": 16,
+    "printed_page": 4,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-16",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 4,
+        "pdf_page_one_based": 4,
+        "question_image": "source_images/questions/q016.png",
+        "question_image_sha256": "0dcfca3af00810d19738a2635ef3b8f6d9e024eb5d2c30aca10b25def7ce08b0",
+        "page_image": "source_images/pages/page_04.png",
+        "page_image_sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-17",
+    "number": 17,
+    "printed_page": 4,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-17",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 4,
+        "pdf_page_one_based": 4,
+        "question_image": "source_images/questions/q017.png",
+        "question_image_sha256": "e1fc143d56534bbb4292626d36daf2477886bd75cd057a7bd50ab87e18a35d5f",
+        "page_image": "source_images/pages/page_04.png",
+        "page_image_sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-18",
+    "number": 18,
+    "printed_page": 5,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-18",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 5,
+        "pdf_page_one_based": 5,
+        "question_image": "source_images/questions/q018.png",
+        "question_image_sha256": "75988c86961b088ac11b2926e9819a6da39b6a7267a84aba7f763dcd63dfcb45",
+        "page_image": "source_images/pages/page_05.png",
+        "page_image_sha256": "7e8e2fcde9fd0e48bc0c026fb342dd0c690021bbc330e1179d2a3e8dba73eb27"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-19",
+    "number": 19,
+    "printed_page": 5,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-19",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 5,
+        "pdf_page_one_based": 5,
+        "question_image": "source_images/questions/q019.png",
+        "question_image_sha256": "239218fedd42fd394dde9538d65a4938c864f9a7d25de1832e38b2c857bbd73a",
+        "page_image": "source_images/pages/page_05.png",
+        "page_image_sha256": "7e8e2fcde9fd0e48bc0c026fb342dd0c690021bbc330e1179d2a3e8dba73eb27"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-20",
+    "number": 20,
+    "printed_page": 5,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-20",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 5,
+        "pdf_page_one_based": 5,
+        "question_image": "source_images/questions/q020.png",
+        "question_image_sha256": "2e79ad36078d9ca4123562913eea0cb514d695d37e3f6be7dd5e58252840b75a",
+        "page_image": "source_images/pages/page_05.png",
+        "page_image_sha256": "7e8e2fcde9fd0e48bc0c026fb342dd0c690021bbc330e1179d2a3e8dba73eb27"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-21",
+    "number": 21,
+    "printed_page": 6,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-21",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 6,
+        "pdf_page_one_based": 6,
+        "question_image": "source_images/questions/q021.png",
+        "question_image_sha256": "5fbc84184804b3ccf57f61b948e230400eda0adde26fdd289898c6756059393a",
+        "page_image": "source_images/pages/page_06.png",
+        "page_image_sha256": "158e865cda3247f8f6d84909f79fb9f2ff7bc33a551daac08e9ac76104612e51"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-22",
+    "number": 22,
+    "printed_page": 6,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-22",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 6,
+        "pdf_page_one_based": 6,
+        "question_image": "source_images/questions/q022.png",
+        "question_image_sha256": "994d39e17cacc6b5509323a3eb76b1c0640d5e031c45d9b409e0e251c98d94d3",
+        "page_image": "source_images/pages/page_06.png",
+        "page_image_sha256": "158e865cda3247f8f6d84909f79fb9f2ff7bc33a551daac08e9ac76104612e51"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-23",
+    "number": 23,
+    "printed_page": 6,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-23",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 6,
+        "pdf_page_one_based": 6,
+        "question_image": "source_images/questions/q023.png",
+        "question_image_sha256": "059b0f4b033ee4126b6914ece9ad66672188374572e98bfca0ddf40e34c272f8",
+        "page_image": "source_images/pages/page_06.png",
+        "page_image_sha256": "158e865cda3247f8f6d84909f79fb9f2ff7bc33a551daac08e9ac76104612e51"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-24",
+    "number": 24,
+    "printed_page": 6,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-24",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 6,
+        "pdf_page_one_based": 6,
+        "question_image": "source_images/questions/q024.png",
+        "question_image_sha256": "8097177520766fede8f31cf17066765780720ed933810ad20a00fe542c35503a",
+        "page_image": "source_images/pages/page_06.png",
+        "page_image_sha256": "158e865cda3247f8f6d84909f79fb9f2ff7bc33a551daac08e9ac76104612e51"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-25",
+    "number": 25,
+    "printed_page": 6,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-25",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Shared passage/cloze is an unverified draft; retain original source references."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 6,
+        "pdf_page_one_based": 6,
+        "question_image": "source_images/questions/q025.png",
+        "question_image_sha256": "5dd3a9022124a6fdfe3da247451af796d34e245a59d7db33999c4366a4533278",
+        "page_image": "source_images/pages/page_06.png",
+        "page_image_sha256": "158e865cda3247f8f6d84909f79fb9f2ff7bc33a551daac08e9ac76104612e51"
+      },
+      "recommended_fixes": [
+        "Independent passage review remains pending."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Shared passage/cloze is an unverified draft; retain original source references.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-28",
+    "number": 28,
+    "printed_page": 7,
+    "review_status": "verified",
+    "assessment": {
+      "id": "ce-msc-1404-28",
+      "status": "content-incomplete",
+      "coverage_complete": false,
+      "audit_covered": true,
+      "classification": "Needs formula correction",
+      "severity": "high",
+      "review_kinds": [
+        "formula"
+      ],
+      "missing": [
+        "Source page 7 has y^3 sin z; stored equation has y^2 sin z."
+      ],
+      "human_review": [],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 7,
+        "pdf_page_one_based": 7,
+        "question_image": "source_images/questions/q028.png",
+        "question_image_sha256": "20a7f926745470f9e1c828f182bc48b6af6457ece0cbb8088eca2ff2d25bb227",
+        "page_image": "source_images/pages/page_07.png",
+        "page_image_sha256": "e03e5b3f8592acb367b91c14fb287726100cbb4dd782ecd83efb831e52d61471"
+      },
+      "recommended_fixes": [
+        "Source-compare and explicitly correct the flagged academic field in a new reviewer draft; preserve official answer."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "field": "text",
+        "bad_fragment": "y^2\\sin z",
+        "message": "Source page 7 has y^3 sin z; stored equation has y^2 sin z.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": {
+      "field": "text",
+      "before_fragment": "y^2\\sin z",
+      "after_fragment": "y^3\\sin z",
+      "independent_approval": false
+    }
+  },
+  {
+    "id": "ce-msc-1404-31",
+    "number": 31,
+    "printed_page": 7,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-31",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Existing official-key conflict retained; this visual audit does not solve or change the key."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 7,
+        "pdf_page_one_based": 7,
+        "question_image": "source_images/questions/q031.png",
+        "question_image_sha256": "a1fd6b97b581fcbd70b20a0aff8e25b00e8240690b65e35af23746dae944a7a4",
+        "page_image": "source_images/pages/page_07.png",
+        "page_image_sha256": "e03e5b3f8592acb367b91c14fb287726100cbb4dd782ecd83efb831e52d61471"
+      },
+      "recommended_fixes": [
+        "Existing official-key conflict retained; this visual audit does not solve or change the key."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Existing official-key conflict retained; this visual audit does not solve or change the key.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-33",
+    "number": 33,
+    "printed_page": 8,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-33",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs HTML table",
+      "severity": "medium",
+      "review_kinds": [
+        "table"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 8,
+        "pdf_page_one_based": 8,
+        "question_image": "source_images/questions/q033.png",
+        "question_image_sha256": "98736b9ea080a675bdac8dc28f726803661909856df1378207ff746a2a17700d",
+        "page_image": "source_images/pages/page_08.png",
+        "page_image_sha256": "02bb5b62b040554bc3da70732c2f330739afb34a6af9ab9517a3231f355bc652"
+      },
+      "recommended_fixes": [
+        "Use audited HTML tables; independently compare every cell with the source."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Genuine source table(s) require HTML with preserved cell order/values.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-34",
+    "number": 34,
+    "printed_page": 8,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-34",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs HTML table",
+      "severity": "medium",
+      "review_kinds": [
+        "table"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 8,
+        "pdf_page_one_based": 8,
+        "question_image": "source_images/questions/q034.png",
+        "question_image_sha256": "85f2d4f3da40eacc0a46408b4aa27a0341ba6951cb7b408e5c4aba6b6652464b",
+        "page_image": "source_images/pages/page_08.png",
+        "page_image_sha256": "02bb5b62b040554bc3da70732c2f330739afb34a6af9ab9517a3231f355bc652"
+      },
+      "recommended_fixes": [
+        "Use audited HTML tables; independently compare every cell with the source."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Genuine source table(s) require HTML with preserved cell order/values.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-38",
+    "number": 38,
+    "printed_page": 9,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-38",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs formula correction",
+      "severity": "medium",
+      "review_kinds": [
+        "formula"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source discrepancy changed; independent review pending"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 9,
+        "pdf_page_one_based": 9,
+        "question_image": "source_images/questions/q038.png",
+        "question_image_sha256": "ae226a1c34e84abe24cbf970f680b5a62532e7b377b4c541c7dcb1828b07abe2",
+        "page_image": "source_images/pages/page_09.png",
+        "page_image_sha256": "92baad1a6479b536051cb1e824481323b45fde1bdb8fd5a3902b698d5a8f14e0"
+      },
+      "recommended_fixes": [
+        "Source-compare and explicitly correct the flagged academic field in a new reviewer draft; preserve official answer."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "field": "text",
+        "bad_fragment": "X\\leq0.3",
+        "message": "Source page 9 prints X < 0.3, stored condition is non-strict.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": {
+      "field": "text",
+      "before_fragment": "X\\leq0.3",
+      "after_fragment": "X<0.3",
+      "independent_approval": false
+    }
+  },
+  {
+    "id": "ce-msc-1404-40",
+    "number": 40,
+    "printed_page": 9,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-40",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Complete text/math",
+      "severity": "medium",
+      "review_kinds": [
+        "structured"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 9,
+        "pdf_page_one_based": 9,
+        "question_image": "source_images/questions/q040.png",
+        "question_image_sha256": "fbed02945e93586d7e0e38555c9a1c2b81c29b5e8a1f0f04228847ecf3bd5e37",
+        "page_image": "source_images/pages/page_09.png",
+        "page_image_sha256": "92baad1a6479b536051cb1e824481323b45fde1bdb8fd5a3902b698d5a8f14e0"
+      },
+      "recommended_fixes": [
+        "Render literal code/trace LTR, without an image."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "message": "Source contains text/math only; no missing figure or genuine data table identified in this visual audit.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-43",
+    "number": 43,
+    "printed_page": 10,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-43",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual",
+        "wording"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source discrepancy changed; independent review pending",
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 10,
+        "pdf_page_one_based": 10,
+        "question_image": "source_images/questions/q043.png",
+        "question_image_sha256": "fdf5a2f393fe597b1dbb7576db44de96084148b0ea2fbba4f6a47d486fbce74d",
+        "page_image": "source_images/pages/page_10.png",
+        "page_image_sha256": "38e1eac3bca44a429ca19d9854684660aa2ddc4d4fe333e56d758c8d3e9318cd"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops.",
+        "Source-compare and explicitly correct the flagged academic field in a new reviewer draft; preserve official answer."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      },
+      {
+        "severity": "high",
+        "field": "text",
+        "bad_fragment": "از رابطهٔ",
+        "message": "Source page 10 says missing edge means no relation; stored parenthesis instead says a relation exists.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": {
+      "field": "text",
+      "before_fragment": "از رابطهٔ \\(R\\) دارد",
+      "after_fragment": "رابطهٔ \\(R\\) ندارد",
+      "independent_approval": false
+    }
+  },
+  {
+    "id": "ce-msc-1404-51",
+    "number": 51,
+    "printed_page": 12,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-51",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 12,
+        "pdf_page_one_based": 12,
+        "question_image": "source_images/questions/q051.png",
+        "question_image_sha256": "d7979df08d273a1f9d873f762e413b2093d564c170601b856fe4df384e717837",
+        "page_image": "source_images/pages/page_12.png",
+        "page_image_sha256": "803d440e95b0c6d5bc92e2f743161d1568adc988620e260af73772f8cac27057"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-73",
+    "number": 73,
+    "printed_page": 17,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-73",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 17,
+        "pdf_page_one_based": 17,
+        "question_image": "source_images/questions/q073.png",
+        "question_image_sha256": "93c6b2e10b7accb989cad65ab1749d32492a60a0e7b9f79af2005db6d8682f14",
+        "page_image": "source_images/pages/page_17.png",
+        "page_image_sha256": "4901483541f7b2575aa4a074058fe793680e6c9a11925adeab0dfda777f4db40"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-74",
+    "number": 74,
+    "printed_page": 17,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-74",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "table",
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 17,
+        "pdf_page_one_based": 17,
+        "question_image": "source_images/questions/q074.png",
+        "question_image_sha256": "6d847d934c5ce015dd126abe52b4efb0414501f326140131e3ae8e74b7a79462",
+        "page_image": "source_images/pages/page_17.png",
+        "page_image_sha256": "4901483541f7b2575aa4a074058fe793680e6c9a11925adeab0dfda777f4db40"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops.",
+        "Use audited HTML tables; independently compare every cell with the source."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      },
+      {
+        "severity": "high",
+        "message": "Genuine source table(s) require HTML with preserved cell order/values.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-77",
+    "number": 77,
+    "printed_page": 18,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-77",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 18,
+        "pdf_page_one_based": 18,
+        "question_image": "source_images/questions/q077.png",
+        "question_image_sha256": "7defaad3bb26d2a51a14d1b3d072515af5200ee8c96bcf37a2d7eae92aa18295",
+        "page_image": "source_images/pages/page_18.png",
+        "page_image_sha256": "caedea24657a5578dd1129c1031af1e7ccd8311661d9967993cb4bf92aa91c43"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-78",
+    "number": 78,
+    "printed_page": 18,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-78",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs HTML table",
+      "severity": "medium",
+      "review_kinds": [
+        "table"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 18,
+        "pdf_page_one_based": 18,
+        "question_image": "source_images/questions/q078.png",
+        "question_image_sha256": "aac81cf9c03cae8aafd88b9a5914e12eed18fd04da4f6f28bac685acc345701f",
+        "page_image": "source_images/pages/page_18.png",
+        "page_image_sha256": "caedea24657a5578dd1129c1031af1e7ccd8311661d9967993cb4bf92aa91c43"
+      },
+      "recommended_fixes": [
+        "Use audited HTML tables; independently compare every cell with the source."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Genuine source table(s) require HTML with preserved cell order/values.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-80",
+    "number": 80,
+    "printed_page": 19,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-80",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 19,
+        "pdf_page_one_based": 19,
+        "question_image": "source_images/questions/q080.png",
+        "question_image_sha256": "594a6cdc3b6989dd841cae6dd859373b08dc0b963eb97a410420f07becf9dc61",
+        "page_image": "source_images/pages/page_19.png",
+        "page_image_sha256": "27469fbcede71235741abae5885e9d15305f8ad54703a10d62a47a75205fcc3e"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-81",
+    "number": 81,
+    "printed_page": 19,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-81",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 19,
+        "pdf_page_one_based": 19,
+        "question_image": "source_images/questions/q081.png",
+        "question_image_sha256": "6ff3e19bf5de66c8567306363c99d4705f7109d438414f527bb772e047cd6af9",
+        "page_image": "source_images/pages/page_19.png",
+        "page_image_sha256": "27469fbcede71235741abae5885e9d15305f8ad54703a10d62a47a75205fcc3e"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-82",
+    "number": 82,
+    "printed_page": 19,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-82",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 19,
+        "pdf_page_one_based": 19,
+        "question_image": "source_images/questions/q082.png",
+        "question_image_sha256": "f8b65163e174be874fe9a58ce72239a18eab80204c8a55ad5cdf6c3ec74864dc",
+        "page_image": "source_images/pages/page_19.png",
+        "page_image_sha256": "27469fbcede71235741abae5885e9d15305f8ad54703a10d62a47a75205fcc3e"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-84",
+    "number": 84,
+    "printed_page": 20,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-84",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Complete text/math",
+      "severity": "medium",
+      "review_kinds": [
+        "structured"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 20,
+        "pdf_page_one_based": 20,
+        "question_image": "source_images/questions/q084.png",
+        "question_image_sha256": "42570ca0568da8d92ef6e08425055c111f6057d3538cf974a4f38b981750af3d",
+        "page_image": "source_images/pages/page_20.png",
+        "page_image_sha256": "7c2a889cec3afb8e9f60a28bca7949d0eb0b738bef2056ce5817207a8cf24f7b"
+      },
+      "recommended_fixes": [
+        "Render literal code/trace LTR, without an image."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "message": "Source contains text/math only; no missing figure or genuine data table identified in this visual audit.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-85",
+    "number": 85,
+    "printed_page": 20,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-85",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "table",
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 20,
+        "pdf_page_one_based": 20,
+        "question_image": "source_images/questions/q085.png",
+        "question_image_sha256": "b79d19e85a439008ac18916527d638d35a8f2c38888cb17ea922874b4b74fb97",
+        "page_image": "source_images/pages/page_20.png",
+        "page_image_sha256": "7c2a889cec3afb8e9f60a28bca7949d0eb0b738bef2056ce5817207a8cf24f7b"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops.",
+        "Use audited HTML tables; independently compare every cell with the source."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      },
+      {
+        "severity": "high",
+        "message": "Genuine source table(s) require HTML with preserved cell order/values.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-87",
+    "number": 87,
+    "printed_page": 21,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-87",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 21,
+        "pdf_page_one_based": 21,
+        "question_image": "source_images/questions/q087.png",
+        "question_image_sha256": "8e6f3cd40e357c43e5a735c9f4bbffa4d0c2c0ce125c4a90aa78f55fc64d5946",
+        "page_image": "source_images/pages/page_21.png",
+        "page_image_sha256": "3532cf194fe11a400472f897bf8100527d17ccadbd72702691cc4b197bcbebaf"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-88",
+    "number": 88,
+    "printed_page": 21,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-88",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [
+        "structured"
+      ],
+      "missing": [],
+      "human_review": [
+        "Printed trace read left-to-right, including literal 08. Archive metadata reverses the sequence. Independently confirm direction and the 08 token against page 21; no hit-count or answer inference.",
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 21,
+        "pdf_page_one_based": 21,
+        "question_image": "source_images/questions/q088.png",
+        "question_image_sha256": "5584b503d5d2114881f7c238d64f76f9ee36d78af2c77c2407c85827db31ca8d",
+        "page_image": "source_images/pages/page_21.png",
+        "page_image_sha256": "3532cf194fe11a400472f897bf8100527d17ccadbd72702691cc4b197bcbebaf"
+      },
+      "recommended_fixes": [
+        "Render literal code/trace LTR, without an image.",
+        "Printed trace read left-to-right, including literal 08. Archive metadata reverses the sequence. Independently confirm direction and the 08 token against page 21; no hit-count or answer inference."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Printed trace read left-to-right, including literal 08. Archive metadata reverses the sequence. Independently confirm direction and the 08 token against page 21; no hit-count or answer inference.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-89",
+    "number": 89,
+    "printed_page": 21,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-89",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Complete text/math",
+      "severity": "medium",
+      "review_kinds": [
+        "structured"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 21,
+        "pdf_page_one_based": 21,
+        "question_image": "source_images/questions/q089.png",
+        "question_image_sha256": "6dfefb2f040a97444d073f13da7dd425ec5fa820b9e5e6caa36aa1f4fe61ddbf",
+        "page_image": "source_images/pages/page_21.png",
+        "page_image_sha256": "3532cf194fe11a400472f897bf8100527d17ccadbd72702691cc4b197bcbebaf"
+      },
+      "recommended_fixes": [
+        "Render literal code/trace LTR, without an image."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "message": "Source contains text/math only; no missing figure or genuine data table identified in this visual audit.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-91",
+    "number": 91,
+    "printed_page": 22,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-91",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 22,
+        "pdf_page_one_based": 22,
+        "question_image": "source_images/questions/q091.png",
+        "question_image_sha256": "b9f3756d5a30f33c28298f93467c29dea7f7407f3501207053d620e6b0b8e7b6",
+        "page_image": "source_images/pages/page_22.png",
+        "page_image_sha256": "af5b7ab74087b6fe13c847a50adeb5b4953cf333049c203ebfb8823feacdbeed"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-92",
+    "number": 92,
+    "printed_page": 22,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-92",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 22,
+        "pdf_page_one_based": 22,
+        "question_image": "source_images/questions/q092.png",
+        "question_image_sha256": "a274191d61706acee282a8ed2e7cc57b48f5c226b7a9aa475d11c256e3ffb31e",
+        "page_image": "source_images/pages/page_22.png",
+        "page_image_sha256": "af5b7ab74087b6fe13c847a50adeb5b4953cf333049c203ebfb8823feacdbeed"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-93",
+    "number": 93,
+    "printed_page": 22,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-93",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Question crop cuts off lower A control label. Circuit recovered from full page 22, separately from waveform; reviewer should check boundary and all terminals.",
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 22,
+        "pdf_page_one_based": 22,
+        "question_image": "source_images/questions/q093.png",
+        "question_image_sha256": "2edd26ef103b6338b2623018e8a7c1674826b04af66f61c44e095131a0a373f2",
+        "page_image": "source_images/pages/page_22.png",
+        "page_image_sha256": "af5b7ab74087b6fe13c847a50adeb5b4953cf333049c203ebfb8823feacdbeed"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops.",
+        "Question crop cuts off lower A control label. Circuit recovered from full page 22, separately from waveform; reviewer should check boundary and all terminals."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      },
+      {
+        "severity": "medium",
+        "message": "Question crop cuts off lower A control label. Circuit recovered from full page 22, separately from waveform; reviewer should check boundary and all terminals.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-94",
+    "number": 94,
+    "printed_page": 22,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-94",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 22,
+        "pdf_page_one_based": 22,
+        "question_image": "source_images/questions/q094.png",
+        "question_image_sha256": "6ca818aee7c1615e8da80f6eb5b995bceae2208efb4d013a6fe3bdc3cbdc1eaa",
+        "page_image": "source_images/pages/page_22.png",
+        "page_image_sha256": "af5b7ab74087b6fe13c847a50adeb5b4953cf333049c203ebfb8823feacdbeed"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-95",
+    "number": 95,
+    "printed_page": 23,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-95",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs figure",
+      "severity": "medium",
+      "review_kinds": [
+        "visual"
+      ],
+      "missing": [],
+      "human_review": [
+        "Independently check RTL/LTR tuple ordering in the existing options against page 23; options were not changed.",
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 23,
+        "pdf_page_one_based": 23,
+        "question_image": "source_images/questions/q095.png",
+        "question_image_sha256": "63751a2fe302fbf289ebeb35b563b7876437b9e896c6194443f0a5fa2a69ab30",
+        "page_image": "source_images/pages/page_23.png",
+        "page_image_sha256": "e4b20a23a9de1a9c6fd0771351017d3ce4024e9a739a7b2db04f9d7106374313"
+      },
+      "recommended_fixes": [
+        "Attach exact traced source figure regions in their statement/option fields; independently review the crops.",
+        "Independently check RTL/LTR tuple ordering in the existing options against page 23; options were not changed."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Essential source figure/plot regions identified; source reference crops are not content assets.",
+        "requires_review": false
+      },
+      {
+        "severity": "medium",
+        "message": "Independently check RTL/LTR tuple ordering in the existing options against page 23; options were not changed.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-109",
+    "number": 109,
+    "printed_page": 25,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-109",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Complete text/math",
+      "severity": "medium",
+      "review_kinds": [
+        "structured"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 25,
+        "pdf_page_one_based": 25,
+        "question_image": "source_images/questions/q109.png",
+        "question_image_sha256": "a37fd9c45ef0255ec8a8b990f92cce1251d8d558a3044ecf9cc3879627c7aa11",
+        "page_image": "source_images/pages/page_25.png",
+        "page_image_sha256": "26be34114e192fc1024a00b4b4d82bd2da44f990893e6345ea8d50befe1b0496"
+      },
+      "recommended_fixes": [
+        "Render literal code/trace LTR, without an image."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "info",
+        "message": "Source contains text/math only; no missing figure or genuine data table identified in this visual audit.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-112",
+    "number": 112,
+    "printed_page": 25,
+    "review_status": "unreviewed",
+    "assessment": {
+      "id": "ce-msc-1404-112",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Uncertain, requiring human review",
+      "severity": "medium",
+      "review_kinds": [],
+      "missing": [],
+      "human_review": [
+        "Existing option/key ambiguity retained. Functional dependencies are text/math, not a missing image."
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 25,
+        "pdf_page_one_based": 25,
+        "question_image": "source_images/questions/q112.png",
+        "question_image_sha256": "87f651231f0ac965ae0bbcbdf478467d87c490385a6bbf55a1baf940b248ade3",
+        "page_image": "source_images/pages/page_25.png",
+        "page_image_sha256": "26be34114e192fc1024a00b4b4d82bd2da44f990893e6345ea8d50befe1b0496"
+      },
+      "recommended_fixes": [
+        "Existing option/key ambiguity retained. Functional dependencies are text/math, not a missing image."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "message": "Existing option/key ambiguity retained. Functional dependencies are text/math, not a missing image.",
+        "requires_review": true
+      }
+    ],
+    "source_correction": null
+  },
+  {
+    "id": "ce-msc-1404-113",
+    "number": 113,
+    "printed_page": 26,
+    "review_status": "draft",
+    "assessment": {
+      "id": "ce-msc-1404-113",
+      "status": "human-review-required",
+      "coverage_complete": true,
+      "audit_covered": true,
+      "classification": "Needs HTML table",
+      "severity": "medium",
+      "review_kinds": [
+        "table"
+      ],
+      "missing": [],
+      "human_review": [
+        "Source-derived visual/structured content awaits independent review"
+      ],
+      "human_review_required": true,
+      "source": {
+        "pdf": "Q335C.pdf",
+        "pdf_sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+        "printed_page": 26,
+        "pdf_page_one_based": 26,
+        "question_image": "source_images/questions/q113.png",
+        "question_image_sha256": "a1138d028d30b5a7fcf757910c4f429edc5151b291081ed63ca0d4591859b7b3",
+        "page_image": "source_images/pages/page_26.png",
+        "page_image_sha256": "15335b0a9a607cf15d179fd766344471a77669c8098d71d9f2d662209ea0d57b"
+      },
+      "recommended_fixes": [
+        "Use audited HTML tables; independently compare every cell with the source."
+      ],
+      "content_accuracy_verified": false
+    },
+    "findings": [
+      {
+        "severity": "high",
+        "message": "Genuine source table(s) require HTML with preserved cell order/values.",
+        "requires_review": false
+      }
+    ],
+    "source_correction": null
+  }
+]

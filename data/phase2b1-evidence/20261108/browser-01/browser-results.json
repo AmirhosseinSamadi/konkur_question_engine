@@ -1,0 +1,18 @@
+{
+  "status": "FAIL",
+  "checks_passed": 9,
+  "checks": [
+    "Visual pointer crop, numeric adjustment, preview, Persian alt and draft statement insertion",
+    "Actual Q69 tree appears once between statement and options; source reference retained",
+    "Crop/placeholder persist across reload; 390px Q69 preview has no page overflow",
+    "Unsaved canonical passage blocks navigation and retains local input",
+    "One draft passage save projects byte-identical text to Q11–15 and does not touch Q16–20",
+    "Reading paragraphs/emphasis/underlines render LTR on desktop/mobile with unverified source-page fallback available for comparison",
+    "Passage 2: UI save/reload, five identical English drafts, desktop/mobile LTR and expandable immutable page fallback",
+    "Passage 3: UI save/reload, five identical English drafts, desktop/mobile LTR and expandable immutable page fallback",
+    "Browser downloads valid 115-question standard package with array keys, Q69 PNG and D-12 draft policy"
+  ],
+  "page_errors": [],
+  "test_workspace_only": true,
+  "manual_passage_is_unverified_draft": true
+}

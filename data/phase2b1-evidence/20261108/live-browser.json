@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Live Q16: 1600px/390px LTR; four options; no overflow; two original panel images; expandable page fallback; saved text reload",
+    "Live Q21: 1600px/390px LTR; four options; no overflow; two original panel images; expandable page fallback; saved text reload"
+  ],
+  "page_errors": [],
+  "mutations_performed": false,
+  "screenshots": {
+    "q16-after-desktop-preview.png": "397c9d8c720b1e58c14a173dde3568b1c0f349c3a7088a48c2f8088ecb443775",
+    "q16-after-desktop.png": "5466a41751d75bc4c1ed111ffa91e7576eb4de21c69e5e45b9952baedbf588b1",
+    "q16-after-mobile-preview.png": "83087e35138a4b6e211a3f0ffa67bcc05339b6a54317f22ab640c1a1d6784a44",
+    "q16-after-mobile.png": "bf941df82c0f21a2ee693a23c54a9b2dd2760efae1f919437b89fd7570b5e18a",
+    "q16-before-desktop-preview.png": "0757ad04614011edac4b75961556aafc00571be4d9b08fe8d2497a9326e08889",
+    "q16-before-desktop.png": "72fed522d7a50469c1560676c3fc02aa312ff504d8679e3387ef975e630e0e11",
+    "q16-before-mobile-preview.png": "65d353571f9a38fe7c27170f1247dc2cfd20331f65b39fcc5b5e624c5b45af6c",
+    "q16-before-mobile.png": "aa7654ed806d7b8610188033706b1fc0867eb58b6fc944feae14d85c56087ab8",
+    "q21-after-desktop-preview.png": "ddf162c9718f46c2af76fb42c1d37df4499ef4e3e241b668a97135a465a431a5",
+    "q21-after-desktop.png": "ee567cf6eb26c495d5d0c05712849c9404296903c9c4a0bc432314930d742d4b",
+    "q21-after-mobile-preview.png": "958042fb2f297bb5a8cdbe94765bcb90eaea652076913ee38cbe956bdd0450f5",
+    "q21-after-mobile.png": "7061e27af80c36046256a13594b49fd387d1bfeff7d75c9a9a1387ce13045cd9",
+    "q21-before-desktop-preview.png": "ba10647d3c54f9eab737606ef4dc0e361fff04f9d64f20626566e8995d803ae0",
+    "q21-before-desktop.png": "2edef9359ee9c951976d99327e61731b9c1fe2762229a00bed80dae6cbf28d45",
+    "q21-before-mobile-preview.png": "ca1dabb4521155dc50f525c6d5ef1764dcea706e2ea8c1be589784ffce0b2d67",
+    "q21-before-mobile.png": "5e976a8e445519a44ce54c69443333b33e3e2a9244dea8cb8c0fcc470c7a773d"
+  }
+}

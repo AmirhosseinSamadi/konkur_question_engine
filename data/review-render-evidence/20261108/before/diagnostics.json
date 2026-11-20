@@ -1,0 +1,44 @@
+{
+  "text": "صورت سؤالبا توجه به مجموعهٔ وابستگی‌های تابعی داده‌شده برای r(A,B,C,D,E,F)، کدام مورد درست است؟\nA→BCD\nBC→DE\nB→D\nD→A\n۱A، کلید کاندیدا (candidate key) است.۲AF، ابرکلید (super key) است.۳B، صفت کلیدی است.۴D، صفت کلیدی است.",
+  "images": [
+    "/assets/books/1404/q112-source.png"
+  ],
+  "math": [
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18.241ex\" height=\"2.262ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -750 8062.3 1000\""
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"10.526ex\" height=\"1.67ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -716 4652.6 738\" x"
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"10.558ex\" height=\"1.645ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -705 4666.6 727\" "
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"7.11ex\" height=\"1.57ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -683 3142.6 694\" xml"
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"7.089ex\" height=\"1.645ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -716 3133.6 727\" x"
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1.697ex\" height=\"1.62ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -716 750 716\" xmlns"
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"3.391ex\" height=\"1.62ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -716 1499 716\" xmln"
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1.717ex\" height=\"1.545ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -683 759 683\" xmln"
+    },
+    {
+      "display": null,
+      "text": "<mjx-container class=\"MathJax\" jax=\"SVG\" style=\"position: relative;\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1.873ex\" height=\"1.545ex\" role=\"img\" focusable=\"false\" viewBox=\"0 -683 828 683\" xmln"
+    }
+  ]
+}

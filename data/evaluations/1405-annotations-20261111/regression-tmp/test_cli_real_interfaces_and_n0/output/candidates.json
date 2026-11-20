@@ -1,0 +1,335 @@
+{
+  "schema_version": "question-candidates/1",
+  "source": {
+    "pdf": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\source.pdf",
+    "sha256": "260fc3ab5cec047c3d98828c0613f37177360e95437f03a05142cfe3697b5922"
+  },
+  "candidates": [
+    {
+      "id": "candidate-p0001-p0001-r0000",
+      "number": 17,
+      "number_evidence": {
+        "region_id": "p0001-p0001-r0000",
+        "number": 17,
+        "strength": "punctuated",
+        "text": "Describe the synthetic computer architecture?",
+        "raw_label": "17- "
+      },
+      "boundary_method": "punctuated",
+      "region_ids": [
+        "p0001-p0001-r0000",
+        "p0001-p0001-r0001",
+        "p0001-p0001-r0002",
+        "p0001-p0001-r0003",
+        "p0001-p0001-r0004"
+      ],
+      "context_id": null,
+      "lane": 0,
+      "warnings": [
+        "source_visuals_and_reading_order_require_review",
+        "answer_key_not_processed"
+      ],
+      "statement": "Describe the synthetic computer architecture?",
+      "statement_regions": [
+        {
+          "region_id": "p0001-p0001-r0000",
+          "text": "Describe the synthetic computer architecture?"
+        }
+      ],
+      "options": [
+        {
+          "position": 1,
+          "text": "Option name 1",
+          "strength": "punctuated",
+          "label": "1) ",
+          "region_ids": [
+            "p0001-p0001-r0001"
+          ],
+          "source_spans": [
+            {
+              "page": 1,
+              "bbox_points": [
+                50,
+                125,
+                535,
+                141
+              ]
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "text": "Option name 2",
+          "strength": "punctuated",
+          "label": "2) ",
+          "region_ids": [
+            "p0001-p0001-r0002"
+          ],
+          "source_spans": [
+            {
+              "page": 1,
+              "bbox_points": [
+                50,
+                150,
+                535,
+                166
+              ]
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "text": "Option name 3",
+          "strength": "punctuated",
+          "label": "3) ",
+          "region_ids": [
+            "p0001-p0001-r0003"
+          ],
+          "source_spans": [
+            {
+              "page": 1,
+              "bbox_points": [
+                50,
+                175,
+                535,
+                191
+              ]
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "text": "Option name 4",
+          "strength": "punctuated",
+          "label": "4) ",
+          "region_ids": [
+            "p0001-p0001-r0004"
+          ],
+          "source_spans": [
+            {
+              "page": 1,
+              "bbox_points": [
+                50,
+                200,
+                535,
+                216
+              ]
+            }
+          ]
+        }
+      ],
+      "unassigned_content_region_ids": [],
+      "missing_option_positions": [],
+      "duplicate_option_positions": [],
+      "source_pages": [
+        1
+      ],
+      "source_regions": [
+        {
+          "id": "p0001-p0001-r0000",
+          "page": 1,
+          "bbox_points": [
+            40,
+            100,
+            550,
+            116
+          ]
+        },
+        {
+          "id": "p0001-p0001-r0001",
+          "page": 1,
+          "bbox_points": [
+            50,
+            125,
+            535,
+            141
+          ]
+        },
+        {
+          "id": "p0001-p0001-r0002",
+          "page": 1,
+          "bbox_points": [
+            50,
+            150,
+            535,
+            166
+          ]
+        },
+        {
+          "id": "p0001-p0001-r0003",
+          "page": 1,
+          "bbox_points": [
+            50,
+            175,
+            535,
+            191
+          ]
+        },
+        {
+          "id": "p0001-p0001-r0004",
+          "page": 1,
+          "bbox_points": [
+            50,
+            200,
+            535,
+            216
+          ]
+        }
+      ],
+      "confidence_signals": {
+        "segmentation": {
+          "boundary_method": "punctuated",
+          "number_label_strength": "punctuated",
+          "four_distinct_options": true,
+          "probability": null,
+          "calibrated": false
+        },
+        "ocr": {
+          "mean_native_confidence": 0.9,
+          "minimum_native_confidence": 0.9,
+          "text_accuracy": null,
+          "confidence_is_not_accuracy": true
+        }
+      },
+      "completeness_status": "human-review-required",
+      "review_status": "unreviewed",
+      "ready_for_import": false,
+      "contract_fragment": {
+        "number": 17,
+        "text": "Describe the synthetic computer architecture?",
+        "options": [
+          "Option name 1",
+          "Option name 2",
+          "Option name 3",
+          "Option name 4"
+        ],
+        "answer": [],
+        "key_status": "unresolved",
+        "explanation": null,
+        "lang": "english",
+        "passage": null,
+        "images": [],
+        "authored": false
+      },
+      "source_spans": [
+        {
+          "page": 1,
+          "bbox_points": [
+            0.0,
+            100,
+            600.0,
+            800.0
+          ],
+          "lane": 0,
+          "boundary_verified": false
+        }
+      ],
+      "source_evidence": [
+        {
+          "page": 1,
+          "bbox_points": [
+            0.0,
+            97,
+            600.0,
+            800.0
+          ],
+          "lane": 0,
+          "boundary_verified": false,
+          "role": "source_reference_only",
+          "possible_content": [
+            "equation",
+            "table",
+            "circuit",
+            "graph",
+            "diagram"
+          ],
+          "classification_verified": false,
+          "pdf_sha256": "260fc3ab5cec047c3d98828c0613f37177360e95437f03a05142cfe3697b5922",
+          "boundary_proposal_bbox_points": [
+            0.0,
+            100,
+            600.0,
+            800.0
+          ],
+          "path": "source-crops/candidate-p0001-p0001-r0000-p0001-lane0.png",
+          "sha256": "c0fa5a5671bb0160539abdbcfc47ff01af376c39387a6d5468beec4a56d5a1ca",
+          "width": 1199,
+          "height": 1406
+        }
+      ]
+    }
+  ],
+  "shared_contexts": [],
+  "region_assignments": {
+    "p0001-p0001-r0000": {
+      "role": "question",
+      "candidate_id": "candidate-p0001-p0001-r0000"
+    },
+    "p0001-p0001-r0001": {
+      "role": "question",
+      "candidate_id": "candidate-p0001-p0001-r0000"
+    },
+    "p0001-p0001-r0002": {
+      "role": "question",
+      "candidate_id": "candidate-p0001-p0001-r0000"
+    },
+    "p0001-p0001-r0003": {
+      "role": "question",
+      "candidate_id": "candidate-p0001-p0001-r0000"
+    },
+    "p0001-p0001-r0004": {
+      "role": "question",
+      "candidate_id": "candidate-p0001-p0001-r0000"
+    }
+  },
+  "boundary_decisions": [
+    {
+      "region_id": "p0001-p0001-r0000",
+      "decision": "question_start",
+      "number": 17,
+      "strength": "punctuated",
+      "text": "Describe the synthetic computer architecture?",
+      "raw_label": "17- "
+    }
+  ],
+  "page_layouts": [
+    {
+      "page": 1,
+      "columns": 1,
+      "direction": "ltr",
+      "lane_bounds": [
+        [
+          0.0,
+          600.0
+        ]
+      ],
+      "lane_y_bounds": [
+        [
+          0.0,
+          800.0
+        ]
+      ]
+    }
+  ],
+  "selected_pages": [
+    1
+  ],
+  "region_lanes": {
+    "p0001-p0001-r0000": 0,
+    "p0001-p0001-r0001": 0,
+    "p0001-p0001-r0002": 0,
+    "p0001-p0001-r0003": 0,
+    "p0001-p0001-r0004": 0
+  },
+  "review_status": "unreviewed",
+  "accuracy_verified": false,
+  "page_evidence": [
+    {
+      "page": 1,
+      "image": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\sample.png",
+      "sha256": "9612b21728745893814f18fbf5a5a2ddcc1947b6262c88c2d5cd5828f89337e6",
+      "role": "immutable_page_reference",
+      "within_segmentation_scope": true
+    }
+  ]
+}

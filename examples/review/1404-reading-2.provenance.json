@@ -1,0 +1,35 @@
+{
+  "group_id": "1404-reading-passage-2",
+  "members": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "pdf": {
+    "path": "C:\\Users\\p Lenovo\\Downloads\\Q335C.pdf",
+    "sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+    "physical_page_one_based": 4,
+    "printed_page": 4,
+    "booklet": "335C"
+  },
+  "source_image": {
+    "path": "D:\\Test Engine\\data\\handoff\\1404\\Konkur1404_Phase1\\export\\source_images\\pages\\page_04.png",
+    "sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+  },
+  "reference_pages": [
+    4,
+    5
+  ],
+  "method": "Assistant manual transcription from immutable handoff scan, then visual comparison against 240-DPI detail rendered from original PDF. This is the same assistant, not independent review.",
+  "paragraphs": 2,
+  "heading": "bold, italic, underlined",
+  "review_status": "draft",
+  "independently_verified": false,
+  "unreadable_words": [],
+  "transcription_sha256": "c7e4f5b71e9bf8632a0fd25440d1644009e931d19887ef97e9aa0477c63b12be",
+  "whitespace_policy": "Printed line wrapping/justification normalized to single spaces; paragraph boundaries retained as br/br; source punctuation/case/semantic hyphens retained. UTF-8 file newlines preserved on save/export.",
+  "notes": "Underlined required retained. Curly double quotes around computers and Difference Engine retained. Printed grammar and historical claims retained, including path to the planet Mars. No adjacent Q13–20 text included.",
+  "pending_review": "Independent reviewer must compare the complete passage on printed/PDF page 4; page 5 retained to check group boundaries. Not ground truth or content approval."
+}

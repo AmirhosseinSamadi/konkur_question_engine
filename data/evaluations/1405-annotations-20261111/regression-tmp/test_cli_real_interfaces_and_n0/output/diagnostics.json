@@ -1,0 +1,26 @@
+{
+  "candidate_count": 1,
+  "numbered_candidates": 1,
+  "unique_observed_numbers": [
+    17
+  ],
+  "unnumbered_candidates": 0,
+  "missing_expected_numbers": [],
+  "out_of_expected_range": null,
+  "duplicate_observed_numbers": {},
+  "four_option_candidates": 1,
+  "four_option_coverage": 1.0,
+  "content_status_counts": {
+    "human-review-required": 1
+  },
+  "human_review_required": 1,
+  "autoapproved_count": 0,
+  "region_assignment_counts": {
+    "question": 5
+  },
+  "source_traceability_coverage": 1.0,
+  "meaning": "Machine coverage only; OCR numbers can be truncated/wrong. No accuracy claim.",
+  "candidates_with_native_order_changed": 0,
+  "reading_order_error_count": null,
+  "failed_ocr_pages": []
+}

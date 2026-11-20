@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "2b7cedb8-fdf2-456c-8e27-5ed78b793636",
+  "page_number": 1,
+  "source_document_id": "753be53b-6621-41bf-b741-7102122e276e",
+  "run_id": "c3ad9e48-5bf5-4d95-96f6-89968a3b1cbd",
+  "sha256": "d10dc38cd6690f63dfca52abcb014c587c59aa2c0cc4204b4b2b48061e05cb5a",
+  "raw_text": "Page one: synthetic question text with enough characte",
+  "text_blocks": [
+    {
+      "block_number": 0,
+      "bbox": [
+        30.0,
+        48.17499923706055,
+        299.6539611816406,
+        63.28900146484375
+      ],
+      "text": "Page one: synthetic question text with enough characte",
+      "lines": [
+        {
+          "bbox": [
+            30.0,
+            48.17499923706055,
+            299.6539611816406,
+            63.28900146484375
+          ],
+          "direction": [
+            1.0,
+            0.0
+          ],
+          "writing_mode": 0,
+          "spans": [
+            {
+              "text": "Page one: synthetic question text with enough characte",
+              "bbox": [
+                30.0,
+                48.17499923706055,
+                299.6539611816406,
+                63.28900146484375
+              ],
+              "font": "Helvetica",
+              "size": 11.0,
+              "flags": 0,
+              "origin": [
+                30.0,
+                60.0
+              ]
+            }
+          ],
+          "text": "Page one: synthetic question text with enough characte"
+        }
+      ]
+    }
+  ],
+  "image_metadata": [],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 0,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "rotation_matrix": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview_dpi": 72,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [],
+  "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\c3ad9e48-5bf5-4d95-96f6-89968a3b1cbd\\page-0001.png",
+  "status": "successful",
+  "database_omitted_fields": []
+}

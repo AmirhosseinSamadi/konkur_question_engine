@@ -1,0 +1,210 @@
+{
+  "pdf": {
+    "path": "D:\\Test Engine\\data\\raw\\1405\\exam.pdf",
+    "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c"
+  },
+  "samples": [
+    {
+      "number": 28,
+      "input": "q028.png",
+      "sha256": "c27d59b49bbd3f68ac38e91f400d0d52ccba1ca12b580404ba7ae8b95363690f",
+      "source": {
+        "id": "q028_300dpi",
+        "page_number": 6,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\benchmarks\\1405-phase3d1-20261118\\samples\\q028-locator-300dpi.png",
+        "image_sha256": "c27d59b49bbd3f68ac38e91f400d0d52ccba1ca12b580404ba7ae8b95363690f",
+        "width_pixels": 1806,
+        "height_pixels": 670,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.24,
+          0,
+          0,
+          0.24,
+          109.44,
+          314.4
+        ],
+        "source_bbox_points": [
+          109.5999984741211,
+          314.55999755859375,
+          542.719970703125,
+          475.1999816894531
+        ],
+        "rendered_bbox_points": [
+          109.44,
+          314.4,
+          542.88,
+          475.2
+        ],
+        "requested_printed_number": 28,
+        "candidate_id": "candidate-p0006-r0016",
+        "original_candidate_number": null
+      },
+      "figures": []
+    },
+    {
+      "number": 37,
+      "input": "q037.png",
+      "sha256": "7a0ba90605547d26702e0c6cdae17e0a4c2979b6c4763cc017274a100079ad1d",
+      "source": {
+        "id": "q037_300dpi",
+        "page_number": 8,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\benchmarks\\1405-phase3d1-20261118\\samples\\q037-locator-300dpi.png",
+        "image_sha256": "7a0ba90605547d26702e0c6cdae17e0a4c2979b6c4763cc017274a100079ad1d",
+        "width_pixels": 2095,
+        "height_pixels": 1827,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.24,
+          0,
+          0,
+          0.24,
+          52.32,
+          386.88
+        ],
+        "source_bbox_points": [
+          52.47999954223633,
+          386.9599914550781,
+          555.0,
+          825.2799682617188
+        ],
+        "rendered_bbox_points": [
+          52.32,
+          386.88,
+          555.12,
+          825.36
+        ],
+        "requested_printed_number": 37,
+        "candidate_id": "candidate-p0008-r0023",
+        "original_candidate_number": 3
+      },
+      "figures": []
+    },
+    {
+      "number": 55,
+      "input": "q055.png",
+      "sha256": "ff9540d1c25d472dd5d76608780c6aae04e2c64db1828545e8f2e56f827ffc3e",
+      "source": {
+        "id": "q055_300dpi",
+        "page_number": 12,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\benchmarks\\1405-phase3d1-20261118\\samples\\q055-locator-300dpi.png",
+        "image_sha256": "ff9540d1c25d472dd5d76608780c6aae04e2c64db1828545e8f2e56f827ffc3e",
+        "width_pixels": 2006,
+        "height_pixels": 607,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.24,
+          0,
+          0,
+          0.24,
+          60.96,
+          400.8
+        ],
+        "source_bbox_points": [
+          61.0,
+          401.0,
+          542.239990234375,
+          546.47998046875
+        ],
+        "rendered_bbox_points": [
+          60.96,
+          400.8,
+          542.4,
+          546.48
+        ],
+        "requested_printed_number": 55,
+        "candidate_id": "candidate-p0012-r0026",
+        "original_candidate_number": null
+      },
+      "figures": [
+        {
+          "file": "q055-image-1.png",
+          "sha256": "68a469394603199d2bda5686b437bac01739d694e14a97cb6d968ac57fb3091b"
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "input": "q076.png",
+      "sha256": "dc2fe2147d40dc5409a80566a3235f84a7a16366316a0612ffebe630eb57d1cc",
+      "source": {
+        "id": "q076_300dpi",
+        "page_number": 16,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\benchmarks\\1405-phase3d1-20261118\\samples\\q076-locator-300dpi.png",
+        "image_sha256": "dc2fe2147d40dc5409a80566a3235f84a7a16366316a0612ffebe630eb57d1cc",
+        "width_pixels": 1953,
+        "height_pixels": 1616,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.24,
+          0,
+          0,
+          0.24,
+          72.0,
+          117.36
+        ],
+        "source_bbox_points": [
+          72.0,
+          117.5199966430664,
+          540.5599975585938,
+          505.0
+        ],
+        "rendered_bbox_points": [
+          72.0,
+          117.36,
+          540.72,
+          505.2
+        ],
+        "requested_printed_number": 76,
+        "candidate_id": "candidate-p0016-r0004",
+        "original_candidate_number": null
+      },
+      "figures": [
+        {
+          "file": "q076-image-1.png",
+          "sha256": "a4fbbe0d88481f73778bded99d39b0a045d5a4022243caf57a757bf8d6e49350"
+        },
+        {
+          "file": "q076-image-2.png",
+          "sha256": "42adf4bd6178a91f3fbb2c54e14b844652443e24aaaa4187d4c1a31a6aada4de"
+        },
+        {
+          "file": "q076-image-3.png",
+          "sha256": "ab640192f186359df5f7330d25999e91647f6015ae01f60e904e07e3a7eb300e"
+        },
+        {
+          "file": "q076-image-4.png",
+          "sha256": "9f1fad77f4cd70aaa0ac2112d85c351e081cf0542037053b4a0217b67bf7ac31"
+        }
+      ]
+    }
+  ]
+}

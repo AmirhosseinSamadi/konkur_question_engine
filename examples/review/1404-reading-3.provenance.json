@@ -1,0 +1,35 @@
+{
+  "group_id": "1404-reading-passage-3",
+  "members": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "pdf": {
+    "path": "C:\\Users\\p Lenovo\\Downloads\\Q335C.pdf",
+    "sha256": "77571882b3b42565f82e7bc67fefd3ee42b6dacb39a0a8ed77b95ccb823d9e06",
+    "physical_page_one_based": 5,
+    "printed_page": 5,
+    "booklet": "335C"
+  },
+  "source_image": {
+    "path": "D:\\Test Engine\\data\\handoff\\1404\\Konkur1404_Phase1\\export\\source_images\\pages\\page_05.png",
+    "sha256": "7e8e2fcde9fd0e48bc0c026fb342dd0c690021bbc330e1179d2a3e8dba73eb27"
+  },
+  "reference_pages": [
+    5,
+    6
+  ],
+  "method": "Assistant manual transcription from immutable handoff scan, then visual comparison against 240-DPI detail rendered from original PDF. This is the same assistant, not independent review.",
+  "paragraphs": 3,
+  "heading": "bold, italic, underlined",
+  "review_status": "draft",
+  "independently_verified": false,
+  "unreadable_words": [],
+  "transcription_sha256": "29fc67ab2c6536397a22206abfd261c0e995df4be180fd13af99ac247785ef76",
+  "whitespace_policy": "Printed line wrapping/justification normalized to single spaces; paragraph boundaries retained as br/br; source punctuation/case/semantic hyphens retained. UTF-8 file newlines preserved on save/export.",
+  "notes": "Insertion markers [1]–[4], Shor’s apostrophe, single quotes around deterministically disordered, and periods inside coherence time./fidelity. quotation marks retained. Printed error- at line end + correction joined as error-correction, preserving the hyphen. No adjacent Q18–25 text included.",
+  "pending_review": "Independent reviewer must compare the complete passage on printed/PDF page 5; page 6 retained to check group boundaries. Not ground truth or content approval."
+}

@@ -1,0 +1,29 @@
+{
+  "annotation_id_semantics": "Original opaque sequential IDs, not printed exam question numbers",
+  "new_spatial_matches": [
+    8,
+    9,
+    10,
+    12,
+    27
+  ],
+  "lost_spatial_matches": [],
+  "questions_with_four_spatially_detected_options": {
+    "baseline": 5,
+    "improved": 5
+  },
+  "questions_with_four_end_to_end_correct_options": {
+    "baseline": 5,
+    "improved": 5
+  },
+  "page_counts": {
+    "2": 7,
+    "6": 5,
+    "11": 4,
+    "12": 5,
+    "16": 2,
+    "20": 2,
+    "23": 3,
+    "26": 4
+  }
+}

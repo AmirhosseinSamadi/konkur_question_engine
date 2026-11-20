@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "a346c06f-b996-40db-8717-242fd669bb7d",
+  "page_number": 3,
+  "source_document_id": "d7092aef-2a93-4ada-a612-89a9f4b0cc20",
+  "run_id": "dbe8083f-b0e2-461d-85a0-2b5a56d0616f",
+  "sha256": "a1e03c331c3fc1601ff84d7440f5225dff734ec2e8e5ac2973f6d9e3d00b665c",
+  "raw_text": "",
+  "text_blocks": [],
+  "image_metadata": [
+    {
+      "number": 0,
+      "bbox": [
+        20.0,
+        20.0,
+        280.0,
+        380.0
+      ],
+      "transform": [
+        260.0,
+        0.0,
+        -0.0,
+        360.0,
+        20.0,
+        20.0
+      ],
+      "width": 16,
+      "height": 16,
+      "colorspace": 3,
+      "cs-name": "ICCBased(RGB,Artifex Software sRGB ICC Profile)",
+      "xres": 96,
+      "yres": 96,
+      "bpc": 8,
+      "size": 1081,
+      "has-mask": false,
+      "xref": 13,
+      "digest_md5": "431df6e02170b6aaa6f0d6097e6b5ac4"
+    }
+  ],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 0,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "rotation_matrix": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview_dpi": 72,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [
+    {
+      "code": "preview_failed",
+      "stage": "preview",
+      "severity": "error",
+      "message": "OSError: synthetic preview write failure"
+    },
+    {
+      "code": "embedded_images",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Image content requires visual review."
+    },
+    {
+      "code": "ocr_candidate",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Sparse or absent text with images: candidate for future OCR/vision."
+    }
+  ],
+  "preview_path": null,
+  "status": "failed",
+  "database_omitted_fields": []
+}

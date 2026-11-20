@@ -1,0 +1,1088 @@
+{
+  "recorded_at": "2026-11-04T18:43:18.637010+00:00",
+  "database": {
+    "identity": {
+      "database": "konkur",
+      "username": "konkur",
+      "server_version": "17.6 (Debian 17.6-2.pgdg12+1)",
+      "encoding": "UTF8"
+    },
+    "tables": {
+      "public.alembic_version": {
+        "row_count": 1,
+        "sha256": "3a85c6b7d0140ad3296e9e0c7a2388ec9d737c264155d453491fbe08f5b94041"
+      },
+      "public.exams": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.exam_booklets": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.subjects": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.topics": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.source_documents": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.extraction_runs": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.extraction_pages": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.questions": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.answer_keys": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_assets": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_options": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_topics": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.review_records": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "files": {
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/input.pdf": {
+      "size": 8042,
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0001.json": {
+      "size": 3262,
+      "sha256": "8346890d2861b4436e152c7c23d087fda274feb1037a63efd78c852ab9b95979"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0001.png": {
+      "size": 10983,
+      "sha256": "4b9209c31dc43062d6b79868298eb2e715ffbede5dc4edc5615c3f68dd5a61be"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0002.json": {
+      "size": 3266,
+      "sha256": "d976fcf7e430aabfa06c1f81bbc9d991df0a21d6183b901f1f8a1c8ff2c5aef3"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0002.png": {
+      "size": 13108,
+      "sha256": "fea4c3f510f51814f95bc23c2ab7f7f08a5d8a6405a2a64dcafb068ee15bed6d"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0003.json": {
+      "size": 1947,
+      "sha256": "0a48ad3601ca9d7d491b3f036bf2d1e8a562e5fc4973dd098268e8ecd7d9aa0f"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/page-0003.png": {
+      "size": 4234,
+      "sha256": "4207b14600bb5e04b61f628967f9a9654e96266e0fb4777fc7f8ba3007c77d5a"
+    },
+    "data/demo/runs/ae86b08c-9a28-4e9c-8f90-a29f5e25410a/report.json": {
+      "size": 4266,
+      "sha256": "97c64d94504171623d31062e7f9a09b7eaece74420b2b5d015ea6cdb131ec7d1"
+    },
+    "data/demo/runs/f3f39893-64e5-4e57-ae27-9454ae6971f9/input.pdf": {
+      "size": 8042,
+      "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84"
+    },
+    "data/demo/runs/f3f39893-64e5-4e57-ae27-9454ae6971f9/report.json": {
+      "size": 1946,
+      "sha256": "e49403a4a4b46af4daa851f4c2a9ff9287679250401c8ba915c3676f35aa53f4"
+    },
+    "data/demo-duplicate.json": {
+      "size": 2006,
+      "sha256": "2069fa8aadf7937c08f3681a42802f757d77ef702a31a6490dc9b98af11d6e24"
+    },
+    "data/demo-first.json": {
+      "size": 4383,
+      "sha256": "79991ffa61635187ff2405352a0e09973ce2b5d1f5c86c6008b849a181866f16"
+    },
+    "data/demo.db": {
+      "size": 249856,
+      "sha256": "fbbb85ff14f2ea558a7e258a7afaff19fda7374a11e67dfc93cba205f70ef011"
+    }
+  },
+  "baseline_preserved": true,
+  "catalog": {
+    "exams": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_exams",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "year",
+            "calendar",
+            "field",
+            "level",
+            "organizer"
+          ],
+          "name": "uq_exams_year",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [],
+      "check_constraints": [
+        {
+          "name": "ck_exams_calendar",
+          "sqltext": "calendar::text = ANY (ARRAY['solar_hijri'::character varying, 'gregorian'::character varying]::text[])",
+          "comment": null
+        },
+        {
+          "name": "ck_exams_positive_year",
+          "sqltext": "year > 0",
+          "comment": null
+        }
+      ],
+      "indexes": []
+    },
+    "exam_booklets": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_exam_booklets",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "exam_id",
+            "code"
+          ],
+          "name": "uq_exam_booklets_exam_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        },
+        {
+          "column_names": [
+            "id",
+            "exam_id"
+          ],
+          "name": "uq_exam_booklets_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_exam_booklets_exam_id_exams",
+          "constrained_columns": [
+            "exam_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "exams",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [],
+      "indexes": [
+        {
+          "name": "ix_exam_booklets_exam_id",
+          "unique": false,
+          "column_names": [
+            "exam_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "subjects": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_subjects",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "code"
+          ],
+          "name": "uq_subjects_code",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [],
+      "check_constraints": [],
+      "indexes": []
+    },
+    "topics": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_topics",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "subject_id",
+            "code"
+          ],
+          "name": "uq_topics_subject_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_topics_subject_id_subjects",
+          "constrained_columns": [
+            "subject_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "subjects",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [],
+      "indexes": [
+        {
+          "name": "ix_topics_subject_id",
+          "unique": false,
+          "column_names": [
+            "subject_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "source_documents": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_source_documents",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "id",
+            "booklet_id"
+          ],
+          "name": "uq_source_documents_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        },
+        {
+          "column_names": [
+            "sha256"
+          ],
+          "name": "uq_source_documents_sha256",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_source_documents_booklet_id_exam_booklets",
+          "constrained_columns": [
+            "booklet_id",
+            "exam_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "exam_booklets",
+          "referred_columns": [
+            "id",
+            "exam_id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_source_documents_byte_size",
+          "sqltext": "byte_size >= 0",
+          "comment": null
+        },
+        {
+          "name": "ck_source_documents_checksum_length",
+          "sqltext": "length(sha256::text) = 64",
+          "comment": null
+        },
+        {
+          "name": "ck_source_documents_type",
+          "sqltext": "document_type::text = ANY (ARRAY['question_booklet'::character varying, 'answer_key'::character varying, 'other'::character varying]::text[])",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_source_documents_booklet_id",
+          "unique": false,
+          "column_names": [
+            "booklet_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        },
+        {
+          "name": "ix_source_documents_exam_id",
+          "unique": false,
+          "column_names": [
+            "exam_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "extraction_runs": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_extraction_runs",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "id",
+            "source_document_id"
+          ],
+          "name": "uq_extraction_runs_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_extraction_runs_source_document_id_source_documents",
+          "constrained_columns": [
+            "source_document_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "source_documents",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_extraction_runs_status",
+          "sqltext": "status::text = ANY (ARRAY['running'::character varying, 'completed'::character varying, 'completed_with_errors'::character varying, 'failed'::character varying, 'skipped'::character varying]::text[])",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_extraction_runs_source_document_id",
+          "unique": false,
+          "column_names": [
+            "source_document_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "extraction_pages": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_extraction_pages",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "id",
+            "source_document_id"
+          ],
+          "name": "uq_extraction_pages_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        },
+        {
+          "column_names": [
+            "run_id",
+            "page_number"
+          ],
+          "name": "uq_extraction_pages_run_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_extraction_pages_run_id_extraction_runs",
+          "constrained_columns": [
+            "run_id",
+            "source_document_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "extraction_runs",
+          "referred_columns": [
+            "id",
+            "source_document_id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_extraction_pages_source_document_id_source_documents",
+          "constrained_columns": [
+            "source_document_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "source_documents",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_extraction_pages_page_number",
+          "sqltext": "page_number > 0",
+          "comment": null
+        },
+        {
+          "name": "ck_extraction_pages_status",
+          "sqltext": "status::text = ANY (ARRAY['pending'::character varying, 'successful'::character varying, 'review_required'::character varying, 'failed'::character varying]::text[])",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_extraction_pages_run_id",
+          "unique": false,
+          "column_names": [
+            "run_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        },
+        {
+          "name": "ix_extraction_pages_source_document_id",
+          "unique": false,
+          "column_names": [
+            "source_document_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "questions": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_questions",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "booklet_id",
+            "question_number"
+          ],
+          "name": "uq_questions_booklet_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_questions_booklet_id_exam_booklets",
+          "constrained_columns": [
+            "booklet_id",
+            "exam_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "exam_booklets",
+          "referred_columns": [
+            "id",
+            "exam_id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_questions_source_document_id_source_documents",
+          "constrained_columns": [
+            "source_document_id",
+            "booklet_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "source_documents",
+          "referred_columns": [
+            "id",
+            "booklet_id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_questions_source_page_id_extraction_pages",
+          "constrained_columns": [
+            "source_page_id",
+            "source_document_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "extraction_pages",
+          "referred_columns": [
+            "id",
+            "source_document_id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_questions_subject_id_subjects",
+          "constrained_columns": [
+            "subject_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "subjects",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_questions_approval_evidence",
+          "sqltext": "review_status::text <> 'approved'::text OR approved_at IS NOT NULL AND approved_by IS NOT NULL AND content_markdown IS NOT NULL AND subject_id IS NOT NULL",
+          "comment": null
+        },
+        {
+          "name": "ck_questions_question_number",
+          "sqltext": "question_number > 0",
+          "comment": null
+        },
+        {
+          "name": "ck_questions_review_status",
+          "sqltext": "review_status::text = ANY (ARRAY['pending'::character varying, 'approved'::character varying, 'rejected'::character varying]::text[])",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_questions_booklet_id",
+          "unique": false,
+          "column_names": [
+            "booklet_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        },
+        {
+          "name": "ix_questions_exam_id",
+          "unique": false,
+          "column_names": [
+            "exam_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        },
+        {
+          "name": "ix_questions_subject_id",
+          "unique": false,
+          "column_names": [
+            "subject_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "question_topics": {
+      "primary_key": {
+        "constrained_columns": [
+          "question_id",
+          "topic_id"
+        ],
+        "name": "pk_question_topics",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [],
+      "foreign_keys": [
+        {
+          "name": "fk_question_topics_question_id_questions",
+          "constrained_columns": [
+            "question_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "questions",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_question_topics_topic_id_topics",
+          "constrained_columns": [
+            "topic_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "topics",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [],
+      "indexes": []
+    },
+    "question_options": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_question_options",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "question_id",
+            "position"
+          ],
+          "name": "uq_question_options_question_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_question_options_question_id_questions",
+          "constrained_columns": [
+            "question_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "questions",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_question_options_position",
+          "sqltext": "\"position\" >= 1 AND \"position\" <= 4",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_question_options_question_id",
+          "unique": false,
+          "column_names": [
+            "question_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "question_assets": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_question_assets",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [],
+      "foreign_keys": [
+        {
+          "name": "fk_question_assets_question_id_questions",
+          "constrained_columns": [
+            "question_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "questions",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_question_assets_source_page_id_extraction_pages",
+          "constrained_columns": [
+            "source_page_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "extraction_pages",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_question_assets_kind",
+          "sqltext": "kind::text = ANY (ARRAY['image'::character varying, 'formula'::character varying, 'diagram'::character varying]::text[])",
+          "comment": null
+        },
+        {
+          "name": "ck_question_assets_option",
+          "sqltext": "option_position IS NULL OR option_position >= 1 AND option_position <= 4",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_question_assets_question_id",
+          "unique": false,
+          "column_names": [
+            "question_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    },
+    "answer_keys": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_answer_keys",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [
+        {
+          "column_names": [
+            "question_id"
+          ],
+          "name": "uq_answer_keys_question_id",
+          "comment": null,
+          "dialect_options": {
+            "postgresql_include": [],
+            "postgresql_nulls_not_distinct": false
+          }
+        }
+      ],
+      "foreign_keys": [
+        {
+          "name": "fk_answer_keys_question_id_questions",
+          "constrained_columns": [
+            "question_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "questions",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_answer_keys_source_document_id_source_documents",
+          "constrained_columns": [
+            "source_document_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "source_documents",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_answer_keys_source_page_id_extraction_pages",
+          "constrained_columns": [
+            "source_page_id",
+            "source_document_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "extraction_pages",
+          "referred_columns": [
+            "id",
+            "source_document_id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_answer_keys_official_evidence",
+          "sqltext": "status::text <> 'official'::text OR option_position IS NOT NULL AND verified_by IS NOT NULL AND verified_at IS NOT NULL AND source_page_id IS NOT NULL",
+          "comment": null
+        },
+        {
+          "name": "ck_answer_keys_option",
+          "sqltext": "option_position IS NULL OR option_position >= 1 AND option_position <= 4",
+          "comment": null
+        },
+        {
+          "name": "ck_answer_keys_status",
+          "sqltext": "status::text = ANY (ARRAY['unmatched'::character varying, 'official'::character varying, 'disputed'::character varying, 'withdrawn'::character varying]::text[])",
+          "comment": null
+        }
+      ],
+      "indexes": []
+    },
+    "review_records": {
+      "primary_key": {
+        "constrained_columns": [
+          "id"
+        ],
+        "name": "pk_review_records",
+        "comment": null,
+        "dialect_options": {
+          "postgresql_include": []
+        }
+      },
+      "unique_constraints": [],
+      "foreign_keys": [
+        {
+          "name": "fk_review_records_extraction_page_id_extraction_pages",
+          "constrained_columns": [
+            "extraction_page_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "extraction_pages",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        },
+        {
+          "name": "fk_review_records_question_id_questions",
+          "constrained_columns": [
+            "question_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "questions",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ],
+      "check_constraints": [
+        {
+          "name": "ck_review_records_decision",
+          "sqltext": "decision::text = ANY (ARRAY['approved'::character varying, 'rejected'::character varying, 'needs_changes'::character varying]::text[])",
+          "comment": null
+        },
+        {
+          "name": "ck_review_records_one_target",
+          "sqltext": "question_id IS NOT NULL AND extraction_page_id IS NULL OR question_id IS NULL AND extraction_page_id IS NOT NULL",
+          "comment": null
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_review_records_question_id",
+          "unique": false,
+          "column_names": [
+            "question_id"
+          ],
+          "include_columns": [],
+          "dialect_options": {
+            "postgresql_include": []
+          }
+        }
+      ]
+    }
+  },
+  "api": {
+    "/health": {
+      "status_code": 200,
+      "schema_valid": true,
+      "body": {
+        "schema_version": "1.0",
+        "status": "ok",
+        "database": "ok"
+      }
+    },
+    "/api/v1/exams": {
+      "status_code": 200,
+      "schema_valid": true,
+      "body": {
+        "schema_version": "1.0",
+        "items": [],
+        "limit": 50,
+        "offset": 0
+      }
+    },
+    "/api/v1/subjects": {
+      "status_code": 200,
+      "schema_valid": true,
+      "body": {
+        "schema_version": "1.0",
+        "items": [],
+        "limit": 50,
+        "offset": 0
+      }
+    },
+    "/openapi.json": {
+      "status_code": 200,
+      "matches_committed": true
+    },
+    "/docs": {
+      "status_code": 200
+    },
+    "/api/v1/questions": {
+      "status_code": 404
+    },
+    "/api/v1/exams?limit=0": {
+      "status_code": 422
+    },
+    "/api/v1/subjects?offset=-1": {
+      "status_code": 422
+    }
+  },
+  "issues": []
+}

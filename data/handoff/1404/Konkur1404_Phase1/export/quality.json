@@ -1,0 +1,232 @@
+{
+  "issues": [
+    {
+      "number": 11,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-1"
+    },
+    {
+      "number": 12,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-1"
+    },
+    {
+      "number": 13,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-1"
+    },
+    {
+      "number": 14,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-1"
+    },
+    {
+      "number": 15,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-1"
+    },
+    {
+      "number": 16,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-2"
+    },
+    {
+      "number": 17,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-2"
+    },
+    {
+      "number": 18,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-2"
+    },
+    {
+      "number": 19,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-2"
+    },
+    {
+      "number": 20,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-2"
+    },
+    {
+      "number": 21,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-3"
+    },
+    {
+      "number": 22,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-3"
+    },
+    {
+      "number": 23,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-3"
+    },
+    {
+      "number": 24,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-3"
+    },
+    {
+      "number": 25,
+      "kind": "passage_scan_fallback",
+      "detail": "reading-passage-3"
+    },
+    {
+      "number": 31,
+      "kind": "content_review",
+      "detail": {
+        "flags": [
+          "official_key_vs_mathematical_calculation_discrepancy_unresolved"
+        ],
+        "validation": null,
+        "visual_review": false,
+        "source_note": "Transcribed from scanned booklet page and four answer options verified visually. Correct option is from the official answer key, not independently derived. FLAG: printed option 3 (5π/4) in official key; independent basic integration appears to yield option 4 (3π/2). Needs expert verification; official key is preserved."
+      }
+    },
+    {
+      "number": 33,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 34,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 43,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 51,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 69,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 73,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 74,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 77,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 78,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 79,
+      "kind": "content_review",
+      "detail": {
+        "flags": [],
+        "validation": null,
+        "visual_review": true,
+        "source_note": "نمادهای متمم در فرمول پیچیده‌اند؛ رونویسی بر پایهٔ اسکن است و بازبینی ثانویهٔ ریاضی پیش از انتشار توصیه می‌شود."
+      }
+    },
+    {
+      "number": 80,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 81,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 82,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 84,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 85,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 87,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 88,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 91,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 92,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 93,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 94,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 95,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 109,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 112,
+      "kind": "content_review",
+      "detail": {
+        "flags": [],
+        "validation": "requires_independent_subject_matter_review",
+        "visual_review": false,
+        "source_note": "صورت و گزینه‌ها از اسکن رونویسی شده‌اند؛ کلید رسمی گزینهٔ ۲ است. برداشت از اصطلاح «صفت کلیدی» در گزینه‌های ۳ و ۴ برای بازبینی محتوایی مستقل علامت‌گذاری شده و متن رسمی تغییر نکرده است."
+      }
+    },
+    {
+      "number": 112,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    },
+    {
+      "number": 113,
+      "kind": "source_crop_used",
+      "detail": "Full source crop retained for essential figure/table context; no inferred crop boundaries."
+    }
+  ],
+  "warning": "Structural validity does not certify transcription or mathematical correctness. Passage page scans and full question crops need editorial review."
+}

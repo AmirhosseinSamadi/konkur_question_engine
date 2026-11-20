@@ -1,0 +1,90 @@
+{
+  "exit": 0,
+  "cpu_logical": 8,
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "ram_bytes": 16952647680,
+  "peak_process_wset_bytes": 4448256,
+  "peak_device_vram_MiB": 2371,
+  "stages": {
+    "startup": {
+      "sampled_peak_process_rss_bytes": 4448256,
+      "min_system_available_bytes": 2191142912,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 20.57,
+      "peak_device_gpu_percent": 71,
+      "peak_device_vram_MiB": 1853
+    },
+    "q028-option1": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2991661056,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 16.67,
+      "peak_device_gpu_percent": 41,
+      "peak_device_vram_MiB": 1903
+    },
+    "q028": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2935517184,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 79.13,
+      "peak_device_gpu_percent": 99,
+      "peak_device_vram_MiB": 2361
+    },
+    "q037-only": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2920493056,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 77.67,
+      "peak_device_gpu_percent": 99,
+      "peak_device_vram_MiB": 2345
+    },
+    "q055": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2921312256,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 79.0,
+      "peak_device_gpu_percent": 99,
+      "peak_device_vram_MiB": 2353
+    },
+    "q076": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2886197248,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 80.29,
+      "peak_device_gpu_percent": 99,
+      "peak_device_vram_MiB": 2371
+    },
+    "q037-piecewise": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2941751296,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 50.0,
+      "peak_device_gpu_percent": 79,
+      "peak_device_vram_MiB": 1929
+    },
+    "q055-integral": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2942656512,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 37.0,
+      "peak_device_gpu_percent": 39,
+      "peak_device_vram_MiB": 1911
+    },
+    "q076-table": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2893258752,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 49.43,
+      "peak_device_gpu_percent": 87,
+      "peak_device_vram_MiB": 1993
+    },
+    "finished": {
+      "sampled_peak_process_rss_bytes": 4423680,
+      "min_system_available_bytes": 2921304064,
+      "mean_process_cpu_percent_of_machine": 0.0,
+      "mean_device_gpu_percent": 17.0,
+      "peak_device_gpu_percent": 51,
+      "peak_device_vram_MiB": 1883
+    }
+  }
+}

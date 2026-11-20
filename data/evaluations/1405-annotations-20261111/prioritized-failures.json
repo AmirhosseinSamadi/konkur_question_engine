@@ -1,0 +1,992 @@
+{
+  "scope": "individually annotated question interiors only; no exhaustive-page assumption",
+  "causal_limit": "Observed geometric failures are verified against source overlays; OCR/marker root causes remain hypotheses without reviewed text.",
+  "priorities": [
+    {
+      "priority": 1,
+      "category": "merged_question_boundaries",
+      "observed": "Five improved candidates cover at least half of multiple annotated questions (baseline eight). No potential split met the declared rule.",
+      "annotation_ids": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        17,
+        18,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "recommendation": "Improve reusable boundary evidence and column/lane limits; preserve OCR fragments. Do not split from annotation IDs or copy reference text.",
+      "evidence": [
+        {
+          "annotation_id": 1,
+          "source_spans": [
+            {
+              "page": 11,
+              "bbox_points": [
+                115.803,
+                302.594,
+                552.668,
+                399.863
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0011-r0014",
+          "best_iou": 0.2041701748524445,
+          "overlay": "final-results/overlays/annotation-row-01-span-0-improved.png"
+        },
+        {
+          "annotation_id": 2,
+          "source_spans": [
+            {
+              "page": 11,
+              "bbox_points": [
+                47.167,
+                400.188,
+                552.993,
+                516.651
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0011-r0014",
+          "best_iou": 0.2883523477857361,
+          "overlay": "final-results/overlays/annotation-row-02-span-0-improved.png"
+        },
+        {
+          "annotation_id": 3,
+          "source_spans": [
+            {
+              "page": 11,
+              "bbox_points": [
+                47.818,
+                518.278,
+                553.644,
+                646.452
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0011-r0014",
+          "best_iou": 0.3173477741865566,
+          "overlay": "final-results/overlays/annotation-row-03-span-0-improved.png"
+        },
+        {
+          "annotation_id": 5,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                49.119,
+                83.657,
+                547.138,
+                207.277
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0003",
+          "best_iou": 0.30791414247472854,
+          "overlay": "final-results/overlays/annotation-row-05-span-0-improved.png"
+        },
+        {
+          "annotation_id": 6,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                48.143,
+                206.626,
+                548.114,
+                399.538
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0003",
+          "best_iou": 0.4942239280560219,
+          "overlay": "final-results/overlays/annotation-row-06-span-0-improved.png"
+        },
+        {
+          "annotation_id": 17,
+          "source_spans": [
+            {
+              "page": 26,
+              "bbox_points": [
+                49.119,
+                228.747,
+                553.319,
+                366.356
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0026-r0012",
+          "best_iou": 0.49615439298408065,
+          "overlay": "final-results/overlays/annotation-row-17-span-0-improved.png"
+        },
+        {
+          "annotation_id": 18,
+          "source_spans": [
+            {
+              "page": 26,
+              "bbox_points": [
+                47.492,
+                366.356,
+                553.644,
+                462.324
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0026-r0012",
+          "best_iou": 0.3490750741686735,
+          "overlay": "final-results/overlays/annotation-row-18-span-0-improved.png"
+        },
+        {
+          "annotation_id": 28,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                227.703,
+                112.285,
+                548.439,
+                222.241
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0004",
+          "best_iou": 0.2656369080887013,
+          "overlay": "final-results/overlays/annotation-row-28-span-0-improved.png"
+        },
+        {
+          "annotation_id": 29,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                178.91,
+                220.94,
+                548.439,
+                315.281
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0004",
+          "best_iou": 0.2788761440862956,
+          "overlay": "final-results/overlays/annotation-row-29-span-0-improved.png"
+        },
+        {
+          "annotation_id": 30,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                108.647,
+                315.281,
+                549.09,
+                476.312
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.14806464041396059,
+          "overlay": "final-results/overlays/annotation-row-30-span-0-improved.png"
+        },
+        {
+          "annotation_id": 31,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                242.341,
+                475.662,
+                549.74,
+                616.198
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.09101657775867503,
+          "overlay": "final-results/overlays/annotation-row-31-span-0-improved.png"
+        },
+        {
+          "annotation_id": 32,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                46.842,
+                614.246,
+                548.439,
+                786.337
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.18186266539467863,
+          "overlay": "final-results/overlays/annotation-row-32-span-0-improved.png"
+        }
+      ]
+    },
+    {
+      "priority": 1,
+      "category": "spurious_cross_page_continuation",
+      "observed": "Candidate bands continue beyond single-page annotated questions into extra pages. All extra-page area is included in IoU, not clipped away.",
+      "annotation_ids": [
+        11,
+        20,
+        30,
+        31,
+        32
+      ],
+      "recommendation": "Require corroborating continuation evidence and cap region attachment at independently supported next boundaries.",
+      "evidence": [
+        {
+          "annotation_id": 11,
+          "source_spans": [
+            {
+              "page": 16,
+              "bbox_points": [
+                43.264,
+                627.258,
+                551.692,
+                776.253
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0016-r0101",
+          "best_iou": 0.1183141945884761,
+          "overlay": "final-results/overlays/annotation-row-11-span-0-improved.png"
+        },
+        {
+          "annotation_id": 20,
+          "source_spans": [
+            {
+              "page": 23,
+              "bbox_points": [
+                40.661,
+                586.919,
+                541.283,
+                781.458
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0023-r0033",
+          "best_iou": 0.10862780858131678,
+          "overlay": "final-results/overlays/annotation-row-20-span-0-improved.png"
+        },
+        {
+          "annotation_id": 30,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                108.647,
+                315.281,
+                549.09,
+                476.312
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.14806464041396059,
+          "overlay": "final-results/overlays/annotation-row-30-span-0-improved.png"
+        },
+        {
+          "annotation_id": 31,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                242.341,
+                475.662,
+                549.74,
+                616.198
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.09101657775867503,
+          "overlay": "final-results/overlays/annotation-row-31-span-0-improved.png"
+        },
+        {
+          "annotation_id": 32,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                46.842,
+                614.246,
+                548.439,
+                786.337
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.18186266539467863,
+          "overlay": "final-results/overlays/annotation-row-32-span-0-improved.png"
+        }
+      ]
+    },
+    {
+      "priority": 1,
+      "category": "option_detection_and_extent",
+      "observed": "83 of 128 annotated options are unmatched at IoU 0.5 in the improved version; 13 predicted option regions are unmatched in scope. This measures geometry, not character accuracy.",
+      "annotation_ids": [
+        5,
+        6,
+        7,
+        13,
+        14,
+        15,
+        16,
+        30,
+        31,
+        32
+      ],
+      "recommendation": "Inspect marker recognition, line joining and RTL/LTR option rows separately. Distinguish missing labels from too-small/too-large source extents before changing extraction.",
+      "evidence": [
+        {
+          "annotation_id": 5,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                49.119,
+                83.657,
+                547.138,
+                207.277
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0003",
+          "best_iou": 0.30791414247472854,
+          "overlay": "final-results/overlays/annotation-row-05-span-0-improved.png"
+        },
+        {
+          "annotation_id": 6,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                48.143,
+                206.626,
+                548.114,
+                399.538
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0003",
+          "best_iou": 0.4942239280560219,
+          "overlay": "final-results/overlays/annotation-row-06-span-0-improved.png"
+        },
+        {
+          "annotation_id": 7,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                41.312,
+                400.188,
+                548.114,
+                547.556
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0026",
+          "best_iou": 0.8288011769896437,
+          "overlay": "final-results/overlays/annotation-row-07-span-0-improved.png"
+        },
+        {
+          "annotation_id": 13,
+          "source_spans": [
+            {
+              "page": 20,
+              "bbox_points": [
+                33.83,
+                551.785,
+                547.138,
+                703.382
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0020-r0047",
+          "best_iou": 0.41908528297599146,
+          "overlay": "final-results/overlays/annotation-row-13-span-0-improved.png"
+        },
+        {
+          "annotation_id": 14,
+          "source_spans": [
+            {
+              "page": 23,
+              "bbox_points": [
+                35.131,
+                287.629,
+                542.584,
+                449.962
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0023-r0017",
+          "best_iou": 0.8286367929766729,
+          "overlay": "final-results/overlays/annotation-row-14-span-0-improved.png"
+        },
+        {
+          "annotation_id": 15,
+          "source_spans": [
+            {
+              "page": 23,
+              "bbox_points": [
+                27.65,
+                450.287,
+                543.56,
+                585.618
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0023-r0026",
+          "best_iou": 0.8328316535124277,
+          "overlay": "final-results/overlays/annotation-row-15-span-0-improved.png"
+        },
+        {
+          "annotation_id": 16,
+          "source_spans": [
+            {
+              "page": 26,
+              "bbox_points": [
+                49.769,
+                80.729,
+                553.319,
+                228.747
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0026-r0003",
+          "best_iou": 0.8158203978393725,
+          "overlay": "final-results/overlays/annotation-row-16-span-0-improved.png"
+        },
+        {
+          "annotation_id": 30,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                108.647,
+                315.281,
+                549.09,
+                476.312
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.14806464041396059,
+          "overlay": "final-results/overlays/annotation-row-30-span-0-improved.png"
+        },
+        {
+          "annotation_id": 31,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                242.341,
+                475.662,
+                549.74,
+                616.198
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.09101657775867503,
+          "overlay": "final-results/overlays/annotation-row-31-span-0-improved.png"
+        },
+        {
+          "annotation_id": 32,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                46.842,
+                614.246,
+                548.439,
+                786.337
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.18186266539467863,
+          "overlay": "final-results/overlays/annotation-row-32-span-0-improved.png"
+        }
+      ]
+    },
+    {
+      "priority": 2,
+      "category": "over_wide_or_over_long_question_bands",
+      "observed": "Only 6 of 32 questions reach strict IoU 0.8 (16 reach IoU 0.5). Generous full-column bands and end-of-page whitespace reduce overlap.",
+      "annotation_ids": [
+        4,
+        9,
+        12,
+        19,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27
+      ],
+      "recommendation": "Keep source-reference padding separate from the proposed question boundary; retain genuine figures and formulas when tightening bounds.",
+      "evidence": [
+        {
+          "annotation_id": 4,
+          "source_spans": [
+            {
+              "page": 11,
+              "bbox_points": [
+                46.191,
+                647.428,
+                554.945,
+                791.542
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0011-r0037",
+          "best_iou": 0.6063951891839903,
+          "overlay": "final-results/overlays/annotation-row-04-span-0-improved.png"
+        },
+        {
+          "annotation_id": 9,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                40.336,
+                687.442,
+                545.837,
+                798.049
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0045",
+          "best_iou": 0.5719040400011659,
+          "overlay": "final-results/overlays/annotation-row-09-span-0-improved.png"
+        },
+        {
+          "annotation_id": 12,
+          "source_spans": [
+            {
+              "page": 20,
+              "bbox_points": [
+                47.167,
+                455.492,
+                549.74,
+                561.219
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0020-r0042",
+          "best_iou": 0.7992880467971143,
+          "overlay": "final-results/overlays/annotation-row-12-span-0-improved.png"
+        },
+        {
+          "annotation_id": 19,
+          "source_spans": [
+            {
+              "page": 26,
+              "bbox_points": [
+                47.818,
+                461.998,
+                554.294,
+                643.199
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0026-r0024",
+          "best_iou": 0.39497995032123906,
+          "overlay": "final-results/overlays/annotation-row-19-span-0-improved.png"
+        },
+        {
+          "annotation_id": 21,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                54.649,
+                296.413,
+                537.705,
+                328.944
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0014",
+          "best_iou": 0.6993811142461942,
+          "overlay": "final-results/overlays/annotation-row-21-span-0-improved.png"
+        },
+        {
+          "annotation_id": 22,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.673,
+                326.667,
+                542.259,
+                369.934
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0021",
+          "best_iou": 0.7781462119939752,
+          "overlay": "final-results/overlays/annotation-row-22-span-0-improved.png"
+        },
+        {
+          "annotation_id": 23,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.998,
+                367.006,
+                544.211,
+                407.996
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0027",
+          "best_iou": 0.7803291342784786,
+          "overlay": "final-results/overlays/annotation-row-23-span-0-improved.png"
+        },
+        {
+          "annotation_id": 24,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.348,
+                405.393,
+                547.789,
+                446.383
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0035",
+          "best_iou": 0.7959053922816056,
+          "overlay": "final-results/overlays/annotation-row-24-span-0-improved.png"
+        },
+        {
+          "annotation_id": 26,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                52.697,
+                482.493,
+                546.488,
+                523.808
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0051",
+          "best_iou": 0.7966912021243076,
+          "overlay": "final-results/overlays/annotation-row-26-span-0-improved.png"
+        },
+        {
+          "annotation_id": 27,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                52.046,
+                522.507,
+                547.138,
+                570.654
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0059",
+          "best_iou": 0.7584071913850459,
+          "overlay": "final-results/overlays/annotation-row-27-span-0-improved.png"
+        }
+      ]
+    },
+    {
+      "priority": 2,
+      "category": "annotation_border_uncertainty",
+      "observed": "23 option rectangles extend slightly outside their question rectangle; maximum 2.278 PDF points. Original coordinates are retained. No material overlap or missing/invalid rectangles was found.",
+      "annotation_ids": [
+        2,
+        6,
+        8,
+        10,
+        15,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        31
+      ],
+      "recommendation": "Allow optional targeted edge review of these saved boxes if strict-boundary scoring becomes a release gate. Do not renumber or require all 115 questions.",
+      "evidence": [
+        {
+          "annotation_id": 2,
+          "source_spans": [
+            {
+              "page": 11,
+              "bbox_points": [
+                47.167,
+                400.188,
+                552.993,
+                516.651
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0011-r0014",
+          "best_iou": 0.2883523477857361,
+          "overlay": "final-results/overlays/annotation-row-02-span-0-improved.png"
+        },
+        {
+          "annotation_id": 6,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                48.143,
+                206.626,
+                548.114,
+                399.538
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0003",
+          "best_iou": 0.4942239280560219,
+          "overlay": "final-results/overlays/annotation-row-06-span-0-improved.png"
+        },
+        {
+          "annotation_id": 8,
+          "source_spans": [
+            {
+              "page": 12,
+              "bbox_points": [
+                44.565,
+                573.907,
+                546.162,
+                686.791
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0012-r0038",
+          "best_iou": 0.773115754325563,
+          "overlay": "final-results/overlays/annotation-row-08-span-0-improved.png"
+        },
+        {
+          "annotation_id": 10,
+          "source_spans": [
+            {
+              "page": 16,
+              "bbox_points": [
+                44.89,
+                503.964,
+                551.692,
+                627.584
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0016-r0095",
+          "best_iou": 0.808668683729037,
+          "overlay": "final-results/overlays/annotation-row-10-span-0-improved.png"
+        },
+        {
+          "annotation_id": 15,
+          "source_spans": [
+            {
+              "page": 23,
+              "bbox_points": [
+                27.65,
+                450.287,
+                543.56,
+                585.618
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0023-r0026",
+          "best_iou": 0.8328316535124277,
+          "overlay": "final-results/overlays/annotation-row-15-span-0-improved.png"
+        },
+        {
+          "annotation_id": 16,
+          "source_spans": [
+            {
+              "page": 26,
+              "bbox_points": [
+                49.769,
+                80.729,
+                553.319,
+                228.747
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0026-r0003",
+          "best_iou": 0.8158203978393725,
+          "overlay": "final-results/overlays/annotation-row-16-span-0-improved.png"
+        },
+        {
+          "annotation_id": 17,
+          "source_spans": [
+            {
+              "page": 26,
+              "bbox_points": [
+                49.119,
+                228.747,
+                553.319,
+                366.356
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0026-r0012",
+          "best_iou": 0.49615439298408065,
+          "overlay": "final-results/overlays/annotation-row-17-span-0-improved.png"
+        },
+        {
+          "annotation_id": 20,
+          "source_spans": [
+            {
+              "page": 23,
+              "bbox_points": [
+                40.661,
+                586.919,
+                541.283,
+                781.458
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0023-r0033",
+          "best_iou": 0.10862780858131678,
+          "overlay": "final-results/overlays/annotation-row-20-span-0-improved.png"
+        },
+        {
+          "annotation_id": 21,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                54.649,
+                296.413,
+                537.705,
+                328.944
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0014",
+          "best_iou": 0.6993811142461942,
+          "overlay": "final-results/overlays/annotation-row-21-span-0-improved.png"
+        },
+        {
+          "annotation_id": 22,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.673,
+                326.667,
+                542.259,
+                369.934
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0021",
+          "best_iou": 0.7781462119939752,
+          "overlay": "final-results/overlays/annotation-row-22-span-0-improved.png"
+        },
+        {
+          "annotation_id": 23,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.998,
+                367.006,
+                544.211,
+                407.996
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0027",
+          "best_iou": 0.7803291342784786,
+          "overlay": "final-results/overlays/annotation-row-23-span-0-improved.png"
+        },
+        {
+          "annotation_id": 24,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.348,
+                405.393,
+                547.789,
+                446.383
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0035",
+          "best_iou": 0.7959053922816056,
+          "overlay": "final-results/overlays/annotation-row-24-span-0-improved.png"
+        },
+        {
+          "annotation_id": 25,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                53.673,
+                444.431,
+                546.813,
+                485.096
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0043",
+          "best_iou": 0.802658015987616,
+          "overlay": "final-results/overlays/annotation-row-25-span-0-improved.png"
+        },
+        {
+          "annotation_id": 26,
+          "source_spans": [
+            {
+              "page": 2,
+              "bbox_points": [
+                52.697,
+                482.493,
+                546.488,
+                523.808
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0002-r0051",
+          "best_iou": 0.7966912021243076,
+          "overlay": "final-results/overlays/annotation-row-26-span-0-improved.png"
+        },
+        {
+          "annotation_id": 31,
+          "source_spans": [
+            {
+              "page": 6,
+              "bbox_points": [
+                242.341,
+                475.662,
+                549.74,
+                616.198
+              ]
+            }
+          ],
+          "candidate_id": "candidate-p0006-r0016",
+          "best_iou": 0.09101657775867503,
+          "overlay": "final-results/overlays/annotation-row-31-span-0-improved.png"
+        }
+      ]
+    }
+  ]
+}

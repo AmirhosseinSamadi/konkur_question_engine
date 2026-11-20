@@ -1,0 +1,128 @@
+{
+  "source_sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "annotation_ids_unchanged": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "matching_uses_question_number_equality": false,
+  "metrics": {
+    "question_detection_precision_scoped": {
+      "baseline": 0.5,
+      "improved": 0.64
+    },
+    "question_detection_recall_annotated": {
+      "baseline": 0.34375,
+      "improved": 0.5
+    },
+    "strict_question_boundary_accuracy": {
+      "baseline": 0.125,
+      "improved": 0.1875
+    },
+    "option_detection_precision_scoped": {
+      "baseline": 0.7111111111111111,
+      "improved": 0.7758620689655172
+    },
+    "option_detection_recall_annotated": {
+      "baseline": 0.25,
+      "improved": 0.3515625
+    },
+    "strict_option_boundary_accuracy": {
+      "baseline": 0.0546875,
+      "improved": 0.078125
+    },
+    "option_parent_association_given_question_and_option_detected": {
+      "baseline": 1.0,
+      "improved": 1.0
+    },
+    "option_label_accuracy_given_detected": {
+      "baseline": 1.0,
+      "improved": 1.0
+    },
+    "end_to_end_correct_parent_and_position": {
+      "baseline": 0.1796875,
+      "improved": 0.2734375
+    },
+    "whole_exam_precision": {
+      "baseline": null,
+      "improved": null
+    },
+    "whole_exam_recall": {
+      "baseline": null,
+      "improved": null
+    }
+  },
+  "counts": {
+    "baseline": {
+      "annotated_questions": 32,
+      "annotated_options": 128,
+      "predictions_in_scope": 22,
+      "predictions_outside_scope_not_errors": 60,
+      "confirmed_question_matches": 11,
+      "ambiguous_question_pairs": 0,
+      "unmatched_annotations_at_threshold": 21,
+      "unmatched_candidates_in_scope": 11,
+      "option_predictions_in_scope": 45,
+      "option_predictions_outside_scope": 107,
+      "confirmed_option_matches": 32,
+      "ambiguous_option_pairs": 0,
+      "unmatched_annotated_options": 96,
+      "extra_option_predictions_in_scope": 13,
+      "conditional_parent_denominator": 23,
+      "correct_parent_and_position": 23,
+      "potential_merge_candidates": 8,
+      "potential_split_annotations": 0
+    },
+    "improved": {
+      "annotated_questions": 32,
+      "annotated_options": 128,
+      "predictions_in_scope": 25,
+      "predictions_outside_scope_not_errors": 62,
+      "confirmed_question_matches": 16,
+      "ambiguous_question_pairs": 0,
+      "unmatched_annotations_at_threshold": 16,
+      "unmatched_candidates_in_scope": 9,
+      "option_predictions_in_scope": 58,
+      "option_predictions_outside_scope": 117,
+      "confirmed_option_matches": 45,
+      "ambiguous_option_pairs": 0,
+      "unmatched_annotated_options": 83,
+      "extra_option_predictions_in_scope": 13,
+      "conditional_parent_denominator": 35,
+      "correct_parent_and_position": 35,
+      "potential_merge_candidates": 5,
+      "potential_split_annotations": 0
+    }
+  },
+  "verification_basis": "separate explicit user attestation",
+  "scope": "individually annotated question interiors only; no exhaustive-page assumption"
+}

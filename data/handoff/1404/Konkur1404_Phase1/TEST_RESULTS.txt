@@ -1,0 +1,19 @@
+test_answer (test_engine.EngineTests) ... ok
+test_conflict (test_engine.EngineTests) ... ok
+test_count (test_engine.EngineTests) ... ok
+test_duplicate (test_engine.EngineTests) ... ok
+test_image (test_engine.EngineTests) ... ok
+test_math (test_engine.EngineTests) ... ok
+test_missing_options (test_engine.EngineTests) ... ok
+test_real_115 (test_engine.EngineTests) ... ok
+test_traversal (test_engine.EngineTests) ... ok
+test_unavailable_key (test_engine.EngineTests) ... ok
+test_valid (test_engine.EngineTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.094s
+
+OK
+
+Reproduction: all original export artifacts byte-identical on second run.
+Standalone negative integration: 115 examined, 25 ready, 90 null-option records excluded, exit 1.

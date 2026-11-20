@@ -1,0 +1,565 @@
+{
+  "$defs": {
+    "BookletRead": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "title"
+      ],
+      "title": "BookletRead",
+      "type": "object"
+    },
+    "BoundingBox": {
+      "additionalProperties": false,
+      "description": "Unrotated PyMuPDF points, top-left origin, x right and y down.",
+      "properties": {
+        "x0": {
+          "title": "X0",
+          "type": "number"
+        },
+        "y0": {
+          "title": "Y0",
+          "type": "number"
+        },
+        "x1": {
+          "title": "X1",
+          "type": "number"
+        },
+        "y1": {
+          "title": "Y1",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x0",
+        "y0",
+        "x1",
+        "y1"
+      ],
+      "title": "BoundingBox",
+      "type": "object"
+    },
+    "ExamRead": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "year": {
+          "exclusiveMinimum": 0,
+          "title": "Year",
+          "type": "integer"
+        },
+        "calendar": {
+          "enum": [
+            "solar_hijri",
+            "gregorian"
+          ],
+          "title": "Calendar",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "level": {
+          "title": "Level",
+          "type": "string"
+        },
+        "organizer": {
+          "title": "Organizer",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "year",
+        "calendar",
+        "field",
+        "level",
+        "organizer",
+        "title"
+      ],
+      "title": "ExamRead",
+      "type": "object"
+    },
+    "MediaAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "image",
+            "formula",
+            "diagram"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "uri": {
+          "minLength": 1,
+          "title": "Uri",
+          "type": "string"
+        },
+        "media_type": {
+          "minLength": 1,
+          "title": "Media Type",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "alt_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Alt Text"
+        },
+        "option_position": {
+          "anyOf": [
+            {
+              "maximum": 4,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Option Position"
+        },
+        "source_page": {
+          "$ref": "#/$defs/PageReference"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "uri",
+        "media_type",
+        "sha256",
+        "source_page"
+      ],
+      "title": "MediaAsset",
+      "type": "object"
+    },
+    "OfficialAnswer": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "unmatched",
+            "official",
+            "disputed",
+            "withdrawn"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "option_position": {
+          "anyOf": [
+            {
+              "maximum": 4,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Option Position"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "verified_by": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verified By"
+        },
+        "verified_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verified At"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "OfficialAnswer",
+      "type": "object"
+    },
+    "OptionRead": {
+      "additionalProperties": false,
+      "properties": {
+        "position": {
+          "maximum": 4,
+          "minimum": 1,
+          "title": "Position",
+          "type": "integer"
+        },
+        "original_label": {
+          "minLength": 1,
+          "title": "Original Label",
+          "type": "string"
+        },
+        "content_markdown": {
+          "minLength": 1,
+          "title": "Content Markdown",
+          "type": "string"
+        }
+      },
+      "required": [
+        "position",
+        "original_label",
+        "content_markdown"
+      ],
+      "title": "OptionRead",
+      "type": "object"
+    },
+    "PageReference": {
+      "additionalProperties": false,
+      "properties": {
+        "extraction_page_id": {
+          "format": "uuid",
+          "title": "Extraction Page Id",
+          "type": "string"
+        },
+        "page_number": {
+          "minimum": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "extraction_page_id",
+        "page_number"
+      ],
+      "title": "PageReference",
+      "type": "object"
+    },
+    "ReviewStatus": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reviewer": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewer"
+        },
+        "reviewed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewed At"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "title": "ReviewStatus",
+      "type": "object"
+    },
+    "SourceReference": {
+      "additionalProperties": false,
+      "properties": {
+        "source_document_id": {
+          "format": "uuid",
+          "title": "Source Document Id",
+          "type": "string"
+        },
+        "extraction_run_id": {
+          "format": "uuid",
+          "title": "Extraction Run Id",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "pages": {
+          "items": {
+            "$ref": "#/$defs/PageReference"
+          },
+          "minItems": 1,
+          "title": "Pages",
+          "type": "array"
+        },
+        "coordinate_system": {
+          "const": "pymupdf_unrotated_points_top_left",
+          "default": "pymupdf_unrotated_points_top_left",
+          "title": "Coordinate System",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_document_id",
+        "extraction_run_id",
+        "sha256",
+        "pages"
+      ],
+      "title": "SourceReference",
+      "type": "object"
+    },
+    "SubjectRead": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "name_fa": {
+          "title": "Name Fa",
+          "type": "string"
+        },
+        "name_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name En"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "name_fa"
+      ],
+      "title": "SubjectRead",
+      "type": "object"
+    },
+    "TopicRead": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "name_fa": {
+          "title": "Name Fa",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "name_fa"
+      ],
+      "title": "TopicRead",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "id": {
+      "format": "uuid",
+      "title": "Id",
+      "type": "string"
+    },
+    "exam": {
+      "$ref": "#/$defs/ExamRead"
+    },
+    "booklet": {
+      "$ref": "#/$defs/BookletRead"
+    },
+    "question_number": {
+      "exclusiveMinimum": 0,
+      "title": "Question Number",
+      "type": "integer"
+    },
+    "original_number": {
+      "minLength": 1,
+      "title": "Original Number",
+      "type": "string"
+    },
+    "subject": {
+      "$ref": "#/$defs/SubjectRead"
+    },
+    "topics": {
+      "items": {
+        "$ref": "#/$defs/TopicRead"
+      },
+      "title": "Topics",
+      "type": "array"
+    },
+    "content_markdown": {
+      "minLength": 1,
+      "title": "Content Markdown",
+      "type": "string"
+    },
+    "options": {
+      "items": {
+        "$ref": "#/$defs/OptionRead"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "title": "Options",
+      "type": "array"
+    },
+    "media_assets": {
+      "items": {
+        "$ref": "#/$defs/MediaAsset"
+      },
+      "title": "Media Assets",
+      "type": "array"
+    },
+    "official_answer": {
+      "$ref": "#/$defs/OfficialAnswer"
+    },
+    "source_reference": {
+      "$ref": "#/$defs/SourceReference"
+    },
+    "review": {
+      "$ref": "#/$defs/ReviewStatus"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "exam",
+    "booklet",
+    "question_number",
+    "original_number",
+    "subject",
+    "content_markdown",
+    "options",
+    "official_answer",
+    "source_reference",
+    "review",
+    "created_at"
+  ],
+  "title": "QuestionV1",
+  "type": "object"
+}

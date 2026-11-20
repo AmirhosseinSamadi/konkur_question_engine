@@ -1,0 +1,214 @@
+{
+  "ce-msc-1404-2": [
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nStale tab content retained",
+        "year": 1404
+      },
+      "reviewer": "AUTOMATED BROWSER TEST — NOT HUMAN APPROVAL",
+      "reviewer_notes": "",
+      "revision": 7,
+      "status": "verified",
+      "updated_at": "2026-11-07T19:10:53.211656+00:00"
+    },
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nStale tab content retained",
+        "year": 1404
+      },
+      "reviewer": "AUTOMATED BROWSER TEST — NOT HUMAN APPROVAL",
+      "reviewer_notes": "",
+      "revision": 6,
+      "status": "needs_review",
+      "updated_at": "2026-11-07T19:10:53.068936+00:00"
+    },
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nStale tab content retained",
+        "year": 1404
+      },
+      "reviewer": "AUTOMATED BROWSER TEST — NOT HUMAN APPROVAL",
+      "reviewer_notes": "",
+      "revision": 5,
+      "status": "draft",
+      "updated_at": "2026-11-07T19:10:52.937499+00:00"
+    },
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nStale tab content retained",
+        "year": 1404
+      },
+      "reviewer": "AUTOMATED BROWSER TEST — NOT HUMAN APPROVAL",
+      "reviewer_notes": "",
+      "revision": 4,
+      "status": "draft",
+      "updated_at": "2026-11-07T19:10:52.637313+00:00"
+    },
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nSecond tab content",
+        "year": 1404
+      },
+      "reviewer": "SECOND TEST TAB",
+      "reviewer_notes": "",
+      "revision": 3,
+      "status": "draft",
+      "updated_at": "2026-11-07T19:10:50.545775+00:00"
+    },
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check",
+        "year": 1404
+      },
+      "reviewer": "AUTOMATED BROWSER TEST — NOT HUMAN APPROVAL",
+      "reviewer_notes": "",
+      "revision": 2,
+      "status": "draft",
+      "updated_at": "2026-11-07T19:10:50.411611+00:00"
+    },
+    {
+      "acknowledged_flags": false,
+      "question_id": "ce-msc-1404-2",
+      "record": {
+        "answer": 1,
+        "chapter": null,
+        "code": null,
+        "ctx": null,
+        "explanation": null,
+        "field": "ce",
+        "images": [],
+        "key_status": "official",
+        "level": "msc",
+        "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+        "number": 2,
+        "options": [
+          "effect",
+          "energy",
+          "force",
+          "warmth"
+        ],
+        "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft",
+        "year": 1404
+      },
+      "reviewer": "AUTOMATED BROWSER TEST — NOT HUMAN APPROVAL",
+      "reviewer_notes": "",
+      "revision": 1,
+      "status": "draft",
+      "updated_at": "2026-11-07T19:10:47.814120+00:00"
+    }
+  ]
+}

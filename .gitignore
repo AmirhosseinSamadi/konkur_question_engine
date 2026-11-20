@@ -1,0 +1,42 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AI models and caches
+models/
+checkpoints/
+*.gguf
+*.safetensors
+*.pth
+*.pt
+*.onnx
+.cache/
+huggingface/
+
+# Local data
+data/raw/
+data/benchmarks/
+data/acceptance/
+data/review-studio/
+*.sqlite
+*.sqlite3
+*.db
+
+# Experiment outputs
+experiments/*/results-measured/
+experiments/*/benchmark.json
+
+# Logs
+*.log
+logs/

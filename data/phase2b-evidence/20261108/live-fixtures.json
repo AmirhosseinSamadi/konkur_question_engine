@@ -1,0 +1,25 @@
+{
+  "q69_crop": {
+    "path": "1404/ce-msc-1404-69-f92106205839f41cc832.png",
+    "sha256": "f92106205839f41cc8323d2885d3966942b46a33876c12d816fb90efe98d15e9",
+    "width": 566,
+    "height": 430,
+    "alt": "درخت جستجوی سؤال ۶۹",
+    "source": "source_images/questions/q069.png",
+    "source_sha256": "19293713b7a58bdb42ac24fe19aabdf983d4aef472c8d74e04169fcc704e1b0a",
+    "source_rect_pixels": [
+      24,
+      136,
+      566,
+      430
+    ],
+    "created_by": "Phase 2B source-asset draft (NOT independent content verification)",
+    "created_at": "2026-11-08T12:16:43.307849+00:00"
+  },
+  "q69_placeholder": "{{img:0}}",
+  "question_review_status": "draft",
+  "passage_action": "saved_unverified_manual_draft",
+  "passage_status": "draft",
+  "official_answers_or_options_modified": false,
+  "auto_approval": false
+}

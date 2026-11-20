@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "instructions": "Transcribe independently from source imagery. Never copy an engine output as verified truth. Preserve Persian characters, ZWNJ, digits, all printed choices/deletions/ambiguous cells. Do not infer answers.",
+  "pages": [
+    {
+      "page_number": 3,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p3-text-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p6-text-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        },
+        {
+          "id": "p6-math-001",
+          "kind": "math",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p15-text-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 20,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p20-text-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        },
+        {
+          "id": "p20-math-001",
+          "kind": "math",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 27,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p27-answer_cell-001",
+          "kind": "answer_cell",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": " ",
+          "notes": null,
+          "question_number_as_printed": null,
+          "ambiguity_notes": null
+        }
+      ]
+    }
+  ],
+  "region_kinds": [
+    "text",
+    "math",
+    "answer_cell"
+  ]
+}

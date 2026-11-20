@@ -1,0 +1,1 @@
+<fcel>حالت فعلي<fcel>حالت بعدي x=0 x=1<fcel>خروجی x=0 x=1<nl><fcel>a<fcel>f e<fcel>1 0<nl><fcel>b<fcel>f e<fcel>1 0<nl><fcel>c<fcel>b c<fcel>1 0<nl><fcel>d<fcel>f g<fcel>1 0<nl><fcel>e<fcel>a e<fcel>0 1<nl><fcel>f<fcel>f e<fcel>0 1<nl><fcel>g<fcel>b g<fcel>0 1<nl>

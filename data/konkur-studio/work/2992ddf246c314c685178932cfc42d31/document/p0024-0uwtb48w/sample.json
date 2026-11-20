@@ -1,0 +1,24 @@
+{
+  "id": "p0024_300dpi",
+  "page_number": 24,
+  "dpi": 300,
+  "image_path": "D:\\Test Engine\\data\\konkur-studio\\work\\2992ddf246c314c685178932cfc42d31\\document\\p0024-0uwtb48w\\page-0024.png",
+  "image_sha256": "16228396e7e74b3fdd776bdc441ef785d767b9e7b6ed260cbea4b77a455e3a16",
+  "width_pixels": 3100,
+  "height_pixels": 4363,
+  "page_rect_points": [
+    0.0,
+    0.0,
+    744.0,
+    1047.0
+  ],
+  "rotation": 0,
+  "pixel_to_unrotated_points": [
+    0.23999999463558197,
+    0.0,
+    0.0,
+    0.23999999463558197,
+    0.0,
+    0.0
+  ]
+}

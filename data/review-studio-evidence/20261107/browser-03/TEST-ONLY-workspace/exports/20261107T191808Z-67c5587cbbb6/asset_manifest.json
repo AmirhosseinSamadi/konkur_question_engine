@@ -1,0 +1,142 @@
+[
+  {
+    "source": "pages/page_03.png",
+    "destination": "books/1404/page_03.png",
+    "sha256": "7b6a907013fb338dcdfe2628caa3c013402fd63d0b54135491066b7829da38aa"
+  },
+  {
+    "source": "pages/page_04.png",
+    "destination": "books/1404/page_04.png",
+    "sha256": "01f2ac80098f547d78f10438ebca5e29b06a46dddfbca8f38b82c6845712da6a"
+  },
+  {
+    "source": "pages/page_05.png",
+    "destination": "books/1404/page_05.png",
+    "sha256": "7e8e2fcde9fd0e48bc0c026fb342dd0c690021bbc330e1179d2a3e8dba73eb27"
+  },
+  {
+    "source": "pages/page_06.png",
+    "destination": "books/1404/page_06.png",
+    "sha256": "158e865cda3247f8f6d84909f79fb9f2ff7bc33a551daac08e9ac76104612e51"
+  },
+  {
+    "source": "questions/q033.png",
+    "destination": "books/1404/q033-source.png",
+    "sha256": "98736b9ea080a675bdac8dc28f726803661909856df1378207ff746a2a17700d"
+  },
+  {
+    "source": "questions/q034.png",
+    "destination": "books/1404/q034-source.png",
+    "sha256": "85f2d4f3da40eacc0a46408b4aa27a0341ba6951cb7b408e5c4aba6b6652464b"
+  },
+  {
+    "source": "questions/q043.png",
+    "destination": "books/1404/q043-source.png",
+    "sha256": "fdf5a2f393fe597b1dbb7576db44de96084148b0ea2fbba4f6a47d486fbce74d"
+  },
+  {
+    "source": "questions/q051.png",
+    "destination": "books/1404/q051-source.png",
+    "sha256": "d7979df08d273a1f9d873f762e413b2093d564c170601b856fe4df384e717837"
+  },
+  {
+    "source": "questions/q069.png",
+    "destination": "books/1404/q069-source.png",
+    "sha256": "19293713b7a58bdb42ac24fe19aabdf983d4aef472c8d74e04169fcc704e1b0a"
+  },
+  {
+    "source": "questions/q073.png",
+    "destination": "books/1404/q073-source.png",
+    "sha256": "93c6b2e10b7accb989cad65ab1749d32492a60a0e7b9f79af2005db6d8682f14"
+  },
+  {
+    "source": "questions/q074.png",
+    "destination": "books/1404/q074-source.png",
+    "sha256": "6d847d934c5ce015dd126abe52b4efb0414501f326140131e3ae8e74b7a79462"
+  },
+  {
+    "source": "questions/q077.png",
+    "destination": "books/1404/q077-source.png",
+    "sha256": "7defaad3bb26d2a51a14d1b3d072515af5200ee8c96bcf37a2d7eae92aa18295"
+  },
+  {
+    "source": "questions/q078.png",
+    "destination": "books/1404/q078-source.png",
+    "sha256": "aac81cf9c03cae8aafd88b9a5914e12eed18fd04da4f6f28bac685acc345701f"
+  },
+  {
+    "source": "questions/q080.png",
+    "destination": "books/1404/q080-source.png",
+    "sha256": "594a6cdc3b6989dd841cae6dd859373b08dc0b963eb97a410420f07becf9dc61"
+  },
+  {
+    "source": "questions/q081.png",
+    "destination": "books/1404/q081-source.png",
+    "sha256": "6ff3e19bf5de66c8567306363c99d4705f7109d438414f527bb772e047cd6af9"
+  },
+  {
+    "source": "questions/q082.png",
+    "destination": "books/1404/q082-source.png",
+    "sha256": "f8b65163e174be874fe9a58ce72239a18eab80204c8a55ad5cdf6c3ec74864dc"
+  },
+  {
+    "source": "questions/q084.png",
+    "destination": "books/1404/q084-source.png",
+    "sha256": "42570ca0568da8d92ef6e08425055c111f6057d3538cf974a4f38b981750af3d"
+  },
+  {
+    "source": "questions/q085.png",
+    "destination": "books/1404/q085-source.png",
+    "sha256": "b79d19e85a439008ac18916527d638d35a8f2c38888cb17ea922874b4b74fb97"
+  },
+  {
+    "source": "questions/q087.png",
+    "destination": "books/1404/q087-source.png",
+    "sha256": "8e6f3cd40e357c43e5a735c9f4bbffa4d0c2c0ce125c4a90aa78f55fc64d5946"
+  },
+  {
+    "source": "questions/q088.png",
+    "destination": "books/1404/q088-source.png",
+    "sha256": "5584b503d5d2114881f7c238d64f76f9ee36d78af2c77c2407c85827db31ca8d"
+  },
+  {
+    "source": "questions/q091.png",
+    "destination": "books/1404/q091-source.png",
+    "sha256": "b9f3756d5a30f33c28298f93467c29dea7f7407f3501207053d620e6b0b8e7b6"
+  },
+  {
+    "source": "questions/q092.png",
+    "destination": "books/1404/q092-source.png",
+    "sha256": "a274191d61706acee282a8ed2e7cc57b48f5c226b7a9aa475d11c256e3ffb31e"
+  },
+  {
+    "source": "questions/q093.png",
+    "destination": "books/1404/q093-source.png",
+    "sha256": "2edd26ef103b6338b2623018e8a7c1674826b04af66f61c44e095131a0a373f2"
+  },
+  {
+    "source": "questions/q094.png",
+    "destination": "books/1404/q094-source.png",
+    "sha256": "6ca818aee7c1615e8da80f6eb5b995bceae2208efb4d013a6fe3bdc3cbdc1eaa"
+  },
+  {
+    "source": "questions/q095.png",
+    "destination": "books/1404/q095-source.png",
+    "sha256": "63751a2fe302fbf289ebeb35b563b7876437b9e896c6194443f0a5fa2a69ab30"
+  },
+  {
+    "source": "questions/q109.png",
+    "destination": "books/1404/q109-source.png",
+    "sha256": "a37fd9c45ef0255ec8a8b990f92cce1251d8d558a3044ecf9cc3879627c7aa11"
+  },
+  {
+    "source": "questions/q112.png",
+    "destination": "books/1404/q112-source.png",
+    "sha256": "87f651231f0ac965ae0bbcbdf478467d87c490385a6bbf55a1baf940b248ade3"
+  },
+  {
+    "source": "questions/q113.png",
+    "destination": "books/1404/q113-source.png",
+    "sha256": "a1138d028d30b5a7fcf757910c4f429edc5151b291081ed63ca0d4591859b7b3"
+  }
+]

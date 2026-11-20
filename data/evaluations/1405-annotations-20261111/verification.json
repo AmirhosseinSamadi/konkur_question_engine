@@ -1,0 +1,110 @@
+{
+  "recorded_at": "2026-11-11T07:14:44.458804+00:00",
+  "preservation": {
+    "existing_files_checked": 381,
+    "changed_or_missing_existing_files": [],
+    "added_protected_files": [
+      "D:\\Test Engine\\src\\konkur\\segmentation\\spatial_evaluation.py"
+    ],
+    "review_database_logically_unchanged": true,
+    "review_database_tables": {
+      "history": 39,
+      "phase2b_history": 32,
+      "phase2b_state": 25,
+      "reviews": 31,
+      "workspace": 2
+    },
+    "original_annotations": {
+      "path": "C:\\Users\\p Lenovo\\Downloads\\reference.draft.json",
+      "sha256": "cdd5aa6139cc7995f4a83cb722ea37eb69f5ab0e5f33b900d084b4ce7370fe1c",
+      "byte_identical_to_snapshot": true,
+      "hash_size_mtime_unchanged": true,
+      "ids_and_order_unchanged": true,
+      "original_verified_flag": false,
+      "original_verified_at": null
+    },
+    "production_database_contacted": false,
+    "extraction_engine_changed": false,
+    "unchanged_existing_extractor_files": [
+      "src\\konkur\\segmentation\\annotate.py",
+      "src\\konkur\\segmentation\\annotation.html",
+      "src\\konkur\\segmentation\\engine.py",
+      "src\\konkur\\segmentation\\evaluation.py",
+      "src\\konkur\\segmentation\\evidence.py",
+      "src\\konkur\\segmentation\\regions.py",
+      "src\\konkur\\segmentation\\__init__.py",
+      "src\\konkur\\segmentation\\__main__.py"
+    ],
+    "frozen_baseline_files_verified": 7,
+    "unchanged_phase3a_manifest_files": 391
+  },
+  "artifacts": {
+    "result_manifest_verified_files": 90,
+    "valid_pngs": 80,
+    "full_page_overlays": 16,
+    "focused_overlays": 64,
+    "local_html_links_verified": 32,
+    "repeated_evaluation_identical": true
+  },
+  "source_trace": {
+    "baseline": {
+      "candidates": 82,
+      "question_spans_checked": 93,
+      "source_region_references_checked": 1239,
+      "source_crops_verified": 93,
+      "candidate_and_region_files_byte_identical_to_previous_release": true
+    },
+    "improved": {
+      "candidates": 87,
+      "question_spans_checked": 94,
+      "source_region_references_checked": 1215,
+      "source_crops_verified": 94,
+      "candidate_and_region_files_byte_identical_to_previous_release": true
+    }
+  },
+  "tests": {
+    "tests": 153,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "passed": 150,
+    "seconds": 80.569,
+    "skips": [
+      {
+        "test": "test_postgresql_backend_is_used",
+        "reason": "TEST_DATABASE_URL is not set"
+      },
+      {
+        "test": "test_postgresql_json_default_drift_is_detected",
+        "reason": "TEST_DATABASE_URL is not set"
+      },
+      {
+        "test": "test_postgresql_registration_rolls_back_without_orphans",
+        "reason": "TEST_DATABASE_URL is not set"
+      }
+    ]
+  },
+  "ruff": [
+    {
+      "check": "ruff-check",
+      "argv": [
+        "D:\\Test Engine\\.venv\\Scripts\\ruff.exe",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "output": "All checks passed!\n"
+    },
+    {
+      "check": "ruff-format",
+      "argv": [
+        "D:\\Test Engine\\.venv\\Scripts\\ruff.exe",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "output": "77 files already formatted\n"
+    }
+  ]
+}

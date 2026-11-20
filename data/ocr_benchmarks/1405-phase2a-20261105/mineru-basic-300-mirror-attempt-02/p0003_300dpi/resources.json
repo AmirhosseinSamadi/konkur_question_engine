@@ -1,0 +1,37 @@
+{
+  "process_wall_seconds": 11.39450409996789,
+  "peak_process_tree_rss_bytes": 1127686144,
+  "sampled_process_tree_cpu_seconds": 21.5,
+  "rss_sampling_interval_seconds": 0.1,
+  "gpu_sampling_interval_seconds": 2,
+  "gpu_measurement_scope": "device-wide, shared; not process-attributable",
+  "gpu_start": {
+    "device_utilization_percent": 0.0,
+    "device_memory_mib": 0.0
+  },
+  "gpu_samples": [
+    {
+      "device_utilization_percent": 0.0,
+      "device_memory_mib": 0.0
+    },
+    {
+      "device_utilization_percent": 0.0,
+      "device_memory_mib": 0.0
+    },
+    {
+      "device_utilization_percent": 0.0,
+      "device_memory_mib": 0.0
+    },
+    {
+      "device_utilization_percent": 0.0,
+      "device_memory_mib": 0.0
+    },
+    {
+      "device_utilization_percent": 0.0,
+      "device_memory_mib": 0.0
+    }
+  ],
+  "execution_device": "cpu",
+  "exit_code": 0,
+  "timed_out": false
+}

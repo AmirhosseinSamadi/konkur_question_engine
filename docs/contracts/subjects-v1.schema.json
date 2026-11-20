@@ -1,0 +1,108 @@
+{
+  "$defs": {
+    "SubjectWithTopics": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "name_fa": {
+          "title": "Name Fa",
+          "type": "string"
+        },
+        "name_en": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name En"
+        },
+        "topics": {
+          "items": {
+            "$ref": "#/$defs/TopicRead"
+          },
+          "title": "Topics",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "name_fa",
+        "topics"
+      ],
+      "title": "SubjectWithTopics",
+      "type": "object"
+    },
+    "TopicRead": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "format": "uuid",
+          "title": "Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "name_fa": {
+          "title": "Name Fa",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "code",
+        "name_fa"
+      ],
+      "title": "TopicRead",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/SubjectWithTopics"
+      },
+      "title": "Items",
+      "type": "array"
+    },
+    "limit": {
+      "maximum": 100,
+      "minimum": 1,
+      "title": "Limit",
+      "type": "integer"
+    },
+    "offset": {
+      "minimum": 0,
+      "title": "Offset",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "items",
+    "limit",
+    "offset"
+  ],
+  "title": "SubjectsResponse",
+  "type": "object"
+}

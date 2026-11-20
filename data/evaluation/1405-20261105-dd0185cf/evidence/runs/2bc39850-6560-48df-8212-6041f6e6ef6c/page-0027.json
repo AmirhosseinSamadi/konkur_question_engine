@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "bce8158f-dfd5-4274-95e6-47f78086a548",
+  "page_number": 27,
+  "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+  "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+  "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "raw_text": "",
+  "text_blocks": [],
+  "image_metadata": [
+    {
+      "number": 0,
+      "bbox": [
+        0.0,
+        0.0,
+        577.9199829101562,
+        593.0399780273438
+      ],
+      "transform": [
+        577.9199829101562,
+        0.0,
+        -0.0,
+        593.0399780273438,
+        0.0,
+        0.0
+      ],
+      "width": 2408,
+      "height": 2471,
+      "colorspace": 3,
+      "cs-name": "DeviceRGB",
+      "xres": 96,
+      "yres": 96,
+      "bpc": 8,
+      "size": 738863,
+      "has-mask": true,
+      "xref": 1017,
+      "digest_md5": "d19c2961e62f7138b5155f99f81d7b33"
+    }
+  ],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 0,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      577.9199829101562,
+      593.0399780273438
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      577.9199829101562,
+      593.0399780273438
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      577.9199829101562,
+      593.0399780273438
+    ],
+    "rotation_matrix": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview_dpi": 100,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [
+    {
+      "code": "embedded_images",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Image content requires visual review."
+    },
+    {
+      "code": "ocr_candidate",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Sparse or absent text with images: candidate for future OCR/vision."
+    }
+  ],
+  "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0027.png",
+  "status": "review_required",
+  "database_omitted_fields": []
+}

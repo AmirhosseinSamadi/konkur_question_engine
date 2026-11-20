@@ -1,0 +1,192 @@
+[
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl"
+    ],
+    "allMathLTR": true,
+    "dependencies": [
+      [
+        "\\(A\\to BCD\\)",
+        "\\(BC\\to DE\\)",
+        "\\(B\\to D\\)",
+        "\\(D\\to A\\)"
+      ]
+    ],
+    "question": 112,
+    "width": 1600
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 31,
+    "width": 1600
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 79,
+    "width": 1600
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 43,
+    "width": 1600
+  },
+  {
+    "imageRoles": [
+      "shared_passage",
+      "shared_passage"
+    ],
+    "proseDirections": [
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 11,
+    "width": 1600
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 2,
+    "width": 1600
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl"
+    ],
+    "allMathLTR": true,
+    "dependencies": [
+      [
+        "\\(A\\to BCD\\)",
+        "\\(BC\\to DE\\)",
+        "\\(B\\to D\\)",
+        "\\(D\\to A\\)"
+      ]
+    ],
+    "question": 112,
+    "width": 390
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 31,
+    "width": 390
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 79,
+    "width": 390
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl",
+      "rtl"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 43,
+    "width": 390
+  },
+  {
+    "imageRoles": [
+      "shared_passage",
+      "shared_passage"
+    ],
+    "proseDirections": [
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 11,
+    "width": 390
+  },
+  {
+    "imageRoles": [],
+    "proseDirections": [
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr",
+      "ltr"
+    ],
+    "allMathLTR": true,
+    "dependencies": [],
+    "question": 2,
+    "width": 390
+  }
+]

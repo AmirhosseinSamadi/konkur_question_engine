@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "cacafa17-42e0-442a-8c7b-56c1a77f5ad5",
+  "page_number": 3,
+  "source_document_id": "d0c0db13-ac0a-4dac-a3a1-ec689fbbee7d",
+  "run_id": "ae86b08c-9a28-4e9c-8f90-a29f5e25410a",
+  "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84",
+  "raw_text": "",
+  "text_blocks": [],
+  "image_metadata": [
+    {
+      "number": 0,
+      "bbox": [
+        30.0,
+        30.0,
+        370.0,
+        470.0
+      ],
+      "transform": [
+        340.0,
+        0.0,
+        -0.0,
+        440.0,
+        30.0,
+        30.0
+      ],
+      "width": 32,
+      "height": 32,
+      "colorspace": 3,
+      "cs-name": "ICCBased(RGB,Artifex Software sRGB ICC Profile)",
+      "xres": 96,
+      "yres": 96,
+      "bpc": 8,
+      "size": 3129,
+      "has-mask": false,
+      "xref": 15,
+      "digest_md5": "4ced4d83e0cafa5ab80c22f4e4ee274c"
+    }
+  ],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 0,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      400.0,
+      500.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      400.0,
+      500.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      400.0,
+      500.0
+    ],
+    "rotation_matrix": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview_dpi": 100,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [
+    {
+      "code": "embedded_images",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Image content requires visual review."
+    },
+    {
+      "code": "ocr_candidate",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Sparse or absent text with images: candidate for future OCR/vision."
+    }
+  ],
+  "preview_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0003.png",
+  "status": "review_required"
+}

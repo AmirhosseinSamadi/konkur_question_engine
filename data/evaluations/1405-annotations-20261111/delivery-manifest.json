@@ -1,0 +1,14 @@
+{
+  "docs/phase3b2-existing-annotations-evaluation.md": "b87372dc3bedd39771a9294d04cc05d5b14c47039fa5a38bd7f860bffe72ffe7",
+  "data/evaluations/1405-annotations-20261111/verification.json": "49fb22d10ec0c29751feb8adbd749a2053be76ab7db2a2ed81ff75e2c9122ac3",
+  "data/evaluations/1405-annotations-20261111/prioritized-failures.json": "fcfb82d2a05777ef732fe882a1563ed672c58743ea7350bf05f40925797ec101",
+  "data/evaluations/1405-annotations-20261111/per-question-diagnostics.json": "a52090aba47d04ed7294bb3567c694e7be1f235580ac770854cde6534923c236",
+  "data/evaluations/1405-annotations-20261111/sample-summary.json": "8f439b9461bc031dce5378c63df8002f46a3f5df7a640b4253b37747fa90a6e1",
+  "data/evaluations/1405-annotations-20261111/original-annotations.json": "cdd5aa6139cc7995f4a83cb722ea37eb69f5ab0e5f33b900d084b4ce7370fe1c",
+  "data/evaluations/1405-annotations-20261111/user-attestation.json": "425852fe2a8746a1e32ca22a573453391c50a52319f07ff5c98df41f1ca8e0dc",
+  "data/evaluations/1405-annotations-20261111/version-replays.json": "67e40c72793afa840ced837c0e9dacb934d707985412984f742eb7191cc55c7c",
+  "data/evaluations/1405-annotations-20261111/regression.xml": "a6b38ba98cbcbe6d5b1575353c22472f9457307bb50432b4f216bf47ec058159",
+  "src/konkur/segmentation/spatial_evaluation.py": "898e8f268879692f7d6e11fb507564593351051012b62e18af734e77a5aa7df6",
+  "scripts/evaluate_spatial_annotations.py": "da80c26aa061f087168e5ce3c725c1e63ca4100e2e1dc4f2136bb85b892f05b4",
+  "tests/test_spatial_evaluation.py": "24ac8ece7c9a46c877e69913ffc929f626df0f01d12b9e2efca240c9792acaf4"
+}

@@ -1,0 +1,14 @@
+{
+  "checked_at": null,
+  "project_id": null,
+  "reviewer": null,
+  "tier": null,
+  "billing_enabled": null,
+  "api_key_project_confirmed": false,
+  "model": null,
+  "remaining_free_requests": null,
+  "free_requests_per_minute": null,
+  "source_url": "https://aistudio.google.com/usage?tab=rate-limit",
+  "evidence_file": null,
+  "evidence_sha256": null
+}

@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-11-05T06:21:08.978772+00:00",
+  "events": [
+    {
+      "run": "paddle-300-attempt-01",
+      "event": "native_process_exit",
+      "exit_code": 3221225477,
+      "cause": "undetermined; no Python exception or native crash stack available",
+      "recovery": "mobile detector, detector max edge 1536, recognition batch one, one CPU thread"
+    },
+    {
+      "run": "mineru-basic-300-attempt-01",
+      "page_number": 6,
+      "event": "operator_stopped_own_worker_after_stalled_formula_weight_download",
+      "elapsed_seconds": 604.53,
+      "source": "official Hugging Face model repository",
+      "recovery": "new output directory using official ModelScope mirror; previous outputs and logs retained"
+    }
+  ]
+}

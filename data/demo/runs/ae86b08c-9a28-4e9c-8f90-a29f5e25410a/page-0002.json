@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "a62a3537-6982-4a1c-8ded-d5f126fec02a",
+  "page_number": 2,
+  "source_document_id": "d0c0db13-ac0a-4dac-a3a1-ec689fbbee7d",
+  "run_id": "ae86b08c-9a28-4e9c-8f90-a29f5e25410a",
+  "sha256": "ac2b545f7d1cbad32497fe38857140954bfc42612c7f6010d3917a33a195be84",
+  "raw_text": "SYNTHETIC SAMPLE PAGE 2. Not an official exam.\n\nOnly PDF inspection is implemented in Phase 1.",
+  "text_blocks": [
+    {
+      "block_number": 0,
+      "bbox": [
+        30.0,
+        48.17499923706055,
+        288.5880126953125,
+        63.28900146484375
+      ],
+      "text": "SYNTHETIC SAMPLE PAGE 2. Not an official exam.",
+      "lines": [
+        {
+          "bbox": [
+            30.0,
+            48.17499923706055,
+            288.5880126953125,
+            63.28900146484375
+          ],
+          "direction": [
+            1.0,
+            0.0
+          ],
+          "writing_mode": 0,
+          "spans": [
+            {
+              "text": "SYNTHETIC SAMPLE PAGE 2. Not an official exam.",
+              "bbox": [
+                30.0,
+                48.17499923706055,
+                288.5880126953125,
+                63.28900146484375
+              ],
+              "font": "Helvetica",
+              "size": 11.0,
+              "flags": 0,
+              "origin": [
+                30.0,
+                60.0
+              ]
+            }
+          ],
+          "text": "SYNTHETIC SAMPLE PAGE 2. Not an official exam."
+        }
+      ]
+    },
+    {
+      "block_number": 1,
+      "bbox": [
+        30.0,
+        78.17500305175781,
+        265.3669738769531,
+        93.28900146484375
+      ],
+      "text": "Only PDF inspection is implemented in Phase 1.",
+      "lines": [
+        {
+          "bbox": [
+            30.0,
+            78.17500305175781,
+            265.3669738769531,
+            93.28900146484375
+          ],
+          "direction": [
+            1.0,
+            0.0
+          ],
+          "writing_mode": 0,
+          "spans": [
+            {
+              "text": "Only PDF inspection is implemented in Phase 1.",
+              "bbox": [
+                30.0,
+                78.17500305175781,
+                265.3669738769531,
+                93.28900146484375
+              ],
+              "font": "Helvetica",
+              "size": 11.0,
+              "flags": 0,
+              "origin": [
+                30.0,
+                90.0
+              ]
+            }
+          ],
+          "text": "Only PDF inspection is implemented in Phase 1."
+        }
+      ]
+    }
+  ],
+  "image_metadata": [],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 90,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      400.0,
+      500.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      400.0,
+      500.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      400.0,
+      500.0
+    ],
+    "rotation_matrix": [
+      0.0,
+      1.0,
+      -1.0,
+      0.0,
+      500.0,
+      0.0
+    ],
+    "preview_dpi": 100,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [],
+  "preview_path": "D:\\Test Engine\\data\\demo\\runs\\ae86b08c-9a28-4e9c-8f90-a29f5e25410a\\page-0002.png",
+  "status": "successful"
+}

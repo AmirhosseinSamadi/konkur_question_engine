@@ -1,0 +1,178 @@
+{
+  "formula_svgs": [
+    {
+      "file": "001.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 0,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "002.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 1,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "003.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 2,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "004.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 3,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "005.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 4,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "006.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 5,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "007.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 6,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "008.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 7,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "009.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 8,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "010.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 0,
+      "expression_index": 9,
+      "raw_field": "کدام است؟ [-\\(\\frac{2}{3}\\), \\(\\sqrt{3}\\), \\(\\sqrt{2}\\), \\(\\sqrt{3}\\)] در بازه \\(y = \\frac{\\Lambda}{x^2 + y}\\) و \\(x^2 = \\frac{3}{2}y\\) مساحت ناحیه محصور به منحنی‌های\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} + \\frac{2}{3})\\) (1)\n\n\\(\\frac{\\sqrt{3}\\pi}{3} + \\frac{3}{4}(\\sqrt{3} - \\frac{2}{3})\\) (2)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} + \\frac{2}{3}\\) (3)\n\n\\(\\frac{\\Delta\\pi}{5} + \\sqrt{3} - \\frac{2}{3}\\) (4)"
+    },
+    {
+      "file": "011.svg",
+      "question": "سؤال 28 · صفحهٔ 6",
+      "output_field": 1,
+      "expression_index": 0,
+      "raw_field": "\\[\\frac{\\xi\\pi}{\\xi}+\\xi(\\sqrt{\\xi}+\\frac{\\gamma}{\\xi})\\quad(1)\\]"
+    },
+    {
+      "file": "012.svg",
+      "question": "سؤال 37 · صفحهٔ 8",
+      "output_field": 1,
+      "expression_index": 0,
+      "raw_field": "\\[\\mathbf{f}_{\\mathbf{X},\\mathbf{Y}}(\\mathbf{x},\\mathbf{y})=\\left\\{\\begin{aligned}&\\mathbf{y}\\mathbf{e}^{-\\mathbf{y}(\\mathbf{x}+1)}&\\quad&\\mathbf{x}>\\circ,\\mathbf{y}>\\circ\\\\ &\\circ&\\quad&{}&\\\\ &&&{}&\\\\ &&{}&{}\\\\ &&{}&{}\\\\ &&{}&{}\\end{aligned}\\right.\\\\]"
+    },
+    {
+      "file": "013.svg",
+      "question": "سؤال 37 · صفحهٔ 8",
+      "output_field": 1,
+      "expression_index": 1,
+      "raw_field": "\\[\\mathbf{f}_{\\mathbf{X},\\mathbf{Y}}(\\mathbf{x},\\mathbf{y})=\\left\\{\\begin{aligned}&\\mathbf{y}\\mathbf{e}^{-\\mathbf{y}(\\mathbf{x}+1)}&\\quad&\\mathbf{x}>\\circ,\\mathbf{y}>\\circ\\\\ &\\circ&\\quad&{}&\\\\ &&&{}&\\\\ &&{}&{}\\\\ &&{}&{}\\\\ &&{}&{}\\end{aligned}\\right.\\\\]"
+    },
+    {
+      "file": "014.svg",
+      "question": "سؤال 37 · صفحهٔ 8",
+      "output_field": 1,
+      "expression_index": 2,
+      "raw_field": "\\[\\mathbf{f}_{\\mathbf{X},\\mathbf{Y}}(\\mathbf{x},\\mathbf{y})=\\left\\{\\begin{aligned}&\\mathbf{y}\\mathbf{e}^{-\\mathbf{y}(\\mathbf{x}+1)}&\\quad&\\mathbf{x}>\\circ,\\mathbf{y}>\\circ\\\\ &\\circ&\\quad&{}&\\\\ &&&{}&\\\\ &&{}&{}\\\\ &&{}&{}\\\\ &&{}&{}\\end{aligned}\\right.\\\\]"
+    },
+    {
+      "file": "015.svg",
+      "question": "سؤال 55 · صفحهٔ 12",
+      "output_field": 0,
+      "expression_index": 0,
+      "raw_field": "اکر تبدیل فوریه سیگنال \\(x(t)\\) در شکل زیر را \\(X(j\\infty)\\) در شکل زیر ا\n\n۱) صفر\n۱ (۲)\n۲ (۳)\n۴ (۴)\n\n-۲\n-۴"
+    },
+    {
+      "file": "016.svg",
+      "question": "سؤال 55 · صفحهٔ 12",
+      "output_field": 0,
+      "expression_index": 1,
+      "raw_field": "اکر تبدیل فوریه سیگنال \\(x(t)\\) در شکل زیر را \\(X(j\\infty)\\) در شکل زیر ا\n\n۱) صفر\n۱ (۲)\n۲ (۳)\n۴ (۴)\n\n-۲\n-۴"
+    },
+    {
+      "file": "017.svg",
+      "question": "سؤال 55 · صفحهٔ 12",
+      "output_field": 1,
+      "expression_index": 0,
+      "raw_field": "\\[\\frac{1}{\\gamma\\pi}\\int_{-\\infty}^{\\infty}X^{\\gamma}(\\mathrm{j}\\omega)\\mathrm{d}\\omega\\]"
+    }
+  ],
+  "render_errors": [],
+  "sources_loaded": [
+    {
+      "src": "inputs/q028.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q028-option1.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q037-only.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q037-piecewise.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q055.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q055-integral.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q055-image-1.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q076.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q076-table.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q076-image-3.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q076-image-1.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q076-image-4.png",
+      "loaded": true
+    },
+    {
+      "src": "inputs/q076-image-2.png",
+      "loaded": true
+    }
+  ]
+}

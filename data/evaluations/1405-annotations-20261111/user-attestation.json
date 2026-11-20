@@ -1,0 +1,13 @@
+{
+  "annotation_sha256": "cdd5aa6139cc7995f4a83cb722ea37eb69f5ab0e5f33b900d084b4ce7370fe1c",
+  "basis": "Explicit user confirmation in this chat after being told the file says verified=false and verified_at=null.",
+  "user_confirmation": "همین ۳۲ مورد را بازبینی و تأیید کرده‌ام",
+  "annotation_id_semantics": "User-entered numbers are sequential annotation IDs, NOT printed exam question numbers.",
+  "independent_of_ocr": true,
+  "reviewed": true,
+  "scope": "These 32 annotated questions and their options only; not exhaustive pages or whole exam.",
+  "recorded_at": "2026-11-11T06:56:40.818287+00:00",
+  "original_verified_flag_preserved": false,
+  "original_verified_at_preserved": null,
+  "original_file_modified": false
+}

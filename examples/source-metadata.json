@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "year": 1403,
+    "calendar": "solar_hijri",
+    "field": "computer_engineering",
+    "level": "msc",
+    "organizer": "synthetic_fixture",
+    "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+  },
+  "booklet": {
+    "code": "synthetic-a",
+    "title": "دفترچه آزمایشی"
+  },
+  "document_type": "question_booklet",
+  "title": "Synthetic development PDF; not an official exam",
+  "publisher": "Konkur development fixtures",
+  "source_url": null,
+  "acquired_at": "2026-11-04T00:00:00Z"
+}

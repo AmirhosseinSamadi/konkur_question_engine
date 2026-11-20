@@ -1,0 +1,1 @@
+\[\frac{1}{\gamma\pi}\int_{-\infty}^{\infty}X^{\gamma}(\mathrm{j}\omega)\mathrm{d}\omega\]

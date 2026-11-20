@@ -1,0 +1,869 @@
+{
+  "schema_version": "1.0",
+  "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+  "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+  "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "status": "completed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\raw\\1405\\exam.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1405,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "sanjesh",
+      "title": "آزمون ورودی کارشناسی ارشد ناپیوسته ۱۴۰۵ — مهندسی کامپیوتر (۱۲۷۷)"
+    },
+    "booklet": {
+      "code": "135A",
+      "title": "دفترچه مهندسی کامپیوتر، کد کنترل 135A"
+    },
+    "document_type": "question_booklet",
+    "title": "Computer Engineering MSc 1405, 135A; bundled unverified answer-key page",
+    "publisher": "User-supplied copy; cover credits سازمان سنجش آموزش کشور; distribution unverified",
+    "source_url": null,
+    "acquired_at": "2026-11-05T05:39:35.109594Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 100,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-05T05:40:01.608941+00:00",
+  "finished_at": "2026-11-05T05:40:09.901747+00:00",
+  "expected_page_count": 27,
+  "pages": [
+    {
+      "extraction_page_id": "3983cdd2-06d6-4540-9652-8e0d11d533f4",
+      "page_number": 1,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0001.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0001.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "74b712d0-c98c-4c9c-bf14-1804ce8aade0",
+      "page_number": 2,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0002.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0002.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "08fcdbe1-41f1-43ad-9bfd-0939f3d83c29",
+      "page_number": 3,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0003.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0003.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "1768beb9-a55b-4911-9273-a2f7d50c2659",
+      "page_number": 4,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0004.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0004.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "01c0f40a-325a-4550-a6f4-0248b4d0cfa5",
+      "page_number": 5,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0005.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0005.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "8f3dfee4-e92e-4f3d-b75a-51bb57e4df1c",
+      "page_number": 6,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0006.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0006.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "efcc4ad3-9a96-447f-84a6-709d4ae7010e",
+      "page_number": 7,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0007.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0007.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "a1b0f71f-589c-419e-94b6-91128a9bb1b5",
+      "page_number": 8,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0008.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0008.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "a90d4a20-65fa-4c6b-9b5a-6c72201cb47f",
+      "page_number": 9,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0009.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0009.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "227acc09-2a27-4ff6-9e8b-fc469e8f9045",
+      "page_number": 10,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0010.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0010.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "dca4aa1e-cbd2-4c9b-b9b7-cadd1cb6ba72",
+      "page_number": 11,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0011.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0011.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "bc275a86-5aed-4e86-a498-f205460cccea",
+      "page_number": 12,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0012.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0012.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "731d1ce7-c3ca-43ed-be7e-55c02effef86",
+      "page_number": 13,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0013.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0013.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "e1bfdd4d-9616-4b89-b157-f0611042a563",
+      "page_number": 14,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0014.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0014.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "4b05585c-c303-442f-9572-eb6d57a4a0ca",
+      "page_number": 15,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0015.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0015.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "6cf64aed-1be9-4469-a135-3e250fb93e97",
+      "page_number": 16,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0016.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0016.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "e6c36269-36c9-4d7e-af3c-3595c0966cf9",
+      "page_number": 17,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0017.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0017.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "b42cef2b-562e-4ba3-aaae-35fce7fbb42c",
+      "page_number": 18,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0018.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0018.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "0363f42a-0254-43be-8d60-dcfdfb240bce",
+      "page_number": 19,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0019.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0019.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "77925cc1-79a3-42c2-bb75-e205aae4fdd8",
+      "page_number": 20,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0020.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0020.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "ab6403d5-19c9-4e27-a79e-8107d3e1ec5a",
+      "page_number": 21,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0021.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0021.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "465454c7-4c18-4321-b28a-89f0817d675b",
+      "page_number": 22,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0022.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0022.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "c909264b-a756-4bee-a664-9bf33b5b67ee",
+      "page_number": 23,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0023.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0023.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "a363d146-b33f-4517-b9d2-694b4ec40e21",
+      "page_number": 24,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0024.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0024.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "edd18312-c0f4-4ba2-aedd-501cb81998f7",
+      "page_number": 25,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0025.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0025.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    },
+    {
+      "extraction_page_id": "0281b6df-76c1-495d-888d-43487ac64154",
+      "page_number": 26,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "vector_content",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Vector drawings require visual review."
+        },
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0026.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0026.png",
+      "text_character_count": 75,
+      "text_block_count": 6,
+      "image_count": 2
+    },
+    {
+      "extraction_page_id": "bce8158f-dfd5-4274-95e6-47f78086a548",
+      "page_number": 27,
+      "source_document_id": "a16460f1-68dd-458d-b5d9-aef8bf0879de",
+      "run_id": "2bc39850-6560-48df-8212-6041f6e6ef6c",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0027.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\page-0027.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    }
+  ],
+  "counts": {
+    "successful": 0,
+    "review_required": 27,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [],
+  "report_path": "D:\\Test Engine\\data\\evaluation\\1405-20261105-dd0185cf\\evidence\\runs\\2bc39850-6560-48df-8212-6041f6e6ef6c\\report.json",
+  "publication_status": "unreviewed",
+  "pdf_metadata": {
+    "format": "PDF 1.6",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "Adobe Acrobat 11.0",
+    "producer": "PDF Annotator 10.0.0.1011 [A-PDF Watermark 4.7.6 ]",
+    "creationDate": "D:20260608095330+04'30'",
+    "modDate": "D:20261029122249+03'30'",
+    "trapped": "",
+    "encryption": null
+  }
+}

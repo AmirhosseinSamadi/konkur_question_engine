@@ -1,0 +1,1 @@
+\[\mathbf{f}_{\mathbf{X},\mathbf{Y}}(\mathbf{x},\mathbf{y})=\left\{\begin{aligned}&\mathbf{y}\mathbf{e}^{-\mathbf{y}(\mathbf{x}+1)}&\quad&\mathbf{x}>\circ,\mathbf{y}>\circ\\ &\circ&\quad&{}&\\ &&&{}&\\ &&{}&{}\\ &&{}&{}\\ &&{}&{}\end{aligned}\right.\\]

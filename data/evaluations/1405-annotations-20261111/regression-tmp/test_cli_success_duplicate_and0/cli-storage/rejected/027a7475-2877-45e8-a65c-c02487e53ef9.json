@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "run_id": "027a7475-2877-45e8-a65c-c02487e53ef9",
+  "status": "failed",
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\synthetic.pdf",
+  "metadata_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\metadata.json",
+  "finished_at": "2026-11-11T07:08:06.833834+00:00",
+  "diagnostics": [
+    {
+      "code": "request_rejected",
+      "stage": "cli",
+      "severity": "error",
+      "message": "ValidationError: 6 validation errors for SourceMetadata\nexam\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nbooklet\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\ndocument_type\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\ntitle\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\npublisher\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nacquired_at\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\cli-storage\\rejected\\027a7475-2877-45e8-a65c-c02487e53ef9.json"
+}

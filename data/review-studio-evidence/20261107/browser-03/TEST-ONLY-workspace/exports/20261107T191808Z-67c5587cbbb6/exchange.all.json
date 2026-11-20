@@ -1,0 +1,23 @@
+[
+  {
+    "answer": 1,
+    "chapter": null,
+    "code": null,
+    "ctx": null,
+    "explanation": null,
+    "field": "ce",
+    "images": [],
+    "key_status": "official",
+    "level": "msc",
+    "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+    "number": 2,
+    "options": [
+      "effect",
+      "energy",
+      "force",
+      "warmth"
+    ],
+    "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nStale tab content retained",
+    "year": 1404
+  }
+]

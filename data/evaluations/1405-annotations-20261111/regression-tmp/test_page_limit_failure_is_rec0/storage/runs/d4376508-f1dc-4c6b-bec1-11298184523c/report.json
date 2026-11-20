@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "run_id": "d4376508-f1dc-4c6b-bec1-11298184523c",
+  "source_document_id": "9a8b8acf-bbec-4847-8dfa-ea28ab0a193b",
+  "sha256": "f01b4b3107ff4d3591bd9d58384b7a24fd79053b2941e0ecc217deafe85efe47",
+  "status": "failed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_page_limit_failure_is_rec0\\synthetic.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 72,
+    "min_text_characters": 20,
+    "max_pages": 2
+  },
+  "started_at": "2026-11-11T07:08:14.426723+00:00",
+  "finished_at": "2026-11-11T07:08:14.482991+00:00",
+  "expected_page_count": null,
+  "pages": [],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [
+    {
+      "code": "ingestion_failed",
+      "stage": "ingestion",
+      "severity": "error",
+      "message": "ValueError: page count must be between 1 and 2"
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_page_limit_failure_is_rec0\\storage\\runs\\d4376508-f1dc-4c6b-bec1-11298184523c\\report.json",
+  "publication_status": "unreviewed"
+}

@@ -1,0 +1,9 @@
+{
+  "content-question.schema.json": "d89120adbaef14209cc8226205b038d7c61f38407ebb84ca72f1eb3fc3dae5f1",
+  "exchange.import-ready.json": "8905dafef88c63ef30e29cd91733f6167c19da1f68dc08c61f00abfacf8bca66",
+  "import-policy.json": "b0b5f1b642c51026281a142b4f7ddd846ef876c3122a92daab43d7b4103e4527",
+  "provenance.json": "50bf8c589931e2fc374d13059c8a0707ef2575e203071a0b1409d47d86cdb127",
+  "questions.json": "8905dafef88c63ef30e29cd91733f6167c19da1f68dc08c61f00abfacf8bca66",
+  "README.txt": "99effce4c4d385683842c4424044d6b4688926fcb114a5a7f9629e4aa2e27a54",
+  "validation.json": "71e42a6f6ec500860834707480aefdf723c5b909ab27b75b193e5a84cbd26906"
+}

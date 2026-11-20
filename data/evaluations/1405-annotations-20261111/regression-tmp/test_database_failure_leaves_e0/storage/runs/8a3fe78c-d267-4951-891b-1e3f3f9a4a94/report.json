@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "run_id": "8a3fe78c-d267-4951-891b-1e3f3f9a4a94",
+  "source_document_id": null,
+  "sha256": null,
+  "status": "failed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_database_failure_leaves_e0\\synthetic.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 72,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:14.936560+00:00",
+  "finished_at": "2026-11-11T07:08:14.939597+00:00",
+  "expected_page_count": null,
+  "pages": [],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [
+    {
+      "code": "ingestion_failed",
+      "stage": "ingestion",
+      "severity": "error",
+      "message": "OperationalError: (sqlite3.OperationalError) no such table: extraction_runs\n[SQL: INSERT INTO extraction_runs (source_document_id, input_path, submitted_metadata, status, engine_version, settings, diagnostics, report_path, finished_at, id, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]\n[parameters: (None, 'D:\\\\Test Engine\\\\data\\\\evaluations\\\\1405-annotations-20261111\\\\regression-tmp\\\\test_database_failure_leaves_e0\\\\synthetic.pdf', '{\"schema_version\": \"1.0\", \"exam\": {\"year\": 1403, \"calendar\": \"solar_hijri\", \"field\": \"computer_engineering\", \"level\": \"msc\", \"organizer\": \"synthetic_ ... (445 characters truncated) ... thetic development PDF; not an official exam\", \"publisher\": \"Konkur development fixtures\", \"source_url\": null, \"acquired_at\": \"2026-11-04T00:00:00Z\"}', 'running', 'konkur/0.1.0;pymupdf/1.26.6', '{\"preview_dpi\": 72, \"min_text_characters\": 20, \"max_pages\": 2000}', '[]', 'D:\\\\Test Engine\\\\data\\\\evaluations\\\\1405-annotations-20261111\\\\regression-tmp\\\\test_database_failure_leaves_e0\\\\storage\\\\runs\\\\8a3fe78c-d267-4951-891b-1e3f3f9a4a94\\\\report.json', None, '8a3fe78cd2674951891b1e3f3f9a4a94', '2026-11-11 07:08:14.937563')]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+    },
+    {
+      "code": "audit_persistence_failed",
+      "stage": "database",
+      "severity": "error",
+      "message": "OperationalError: (sqlite3.OperationalError) no such table: extraction_runs\n[SQL: SELECT extraction_runs.source_document_id AS extraction_runs_source_document_id, extraction_runs.input_path AS extraction_runs_input_path, extraction_runs.submitted_metadata AS extraction_runs_submitted_metadata, extraction_runs.status AS extraction_runs_status, extraction_runs.engine_version AS extraction_runs_engine_version, extraction_runs.settings AS extraction_runs_settings, extraction_runs.diagnostics AS extraction_runs_diagnostics, extraction_runs.report_path AS extraction_runs_report_path, extraction_runs.finished_at AS extraction_runs_finished_at, extraction_runs.id AS extraction_runs_id, extraction_runs.created_at AS extraction_runs_created_at \nFROM extraction_runs \nWHERE extraction_runs.id = ?]\n[parameters: ('8a3fe78cd2674951891b1e3f3f9a4a94',)]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_database_failure_leaves_e0\\storage\\runs\\8a3fe78c-d267-4951-891b-1e3f3f9a4a94\\report.json",
+  "publication_status": "unreviewed"
+}

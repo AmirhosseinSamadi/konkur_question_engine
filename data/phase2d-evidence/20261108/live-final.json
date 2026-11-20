@@ -1,0 +1,14 @@
+{
+  "health": {
+    "status": "ok",
+    "questions": 115,
+    "workspace": "D:\\Test Engine\\data\\review-studio\\1404"
+  },
+  "quality_summary": {
+    "content-complete": 69,
+    "human-review-required": 45,
+    "content-incomplete": 1
+  },
+  "source_page_link_verified": "/assets/source_images/pages/page_07.png",
+  "read_only": true
+}

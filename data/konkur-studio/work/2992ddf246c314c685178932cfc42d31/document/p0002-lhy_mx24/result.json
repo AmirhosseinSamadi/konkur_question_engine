@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "sample": {
+    "id": "p0002_300dpi",
+    "page_number": 2,
+    "dpi": 300,
+    "image_path": "D:\\Test Engine\\data\\konkur-studio\\work\\2992ddf246c314c685178932cfc42d31\\document\\p0002-lhy_mx24\\page-0002.png",
+    "image_sha256": "99244094de17056796e0bbf86b0f5b64a0889bf43cec376912bee316cb5f46e7",
+    "width_pixels": 3100,
+    "height_pixels": 4384,
+    "page_rect_points": [
+      0.0,
+      0.0,
+      744.0,
+      1052.0
+    ],
+    "rotation": 0,
+    "pixel_to_unrotated_points": [
+      0.23999999463558197,
+      0.0,
+      0.0,
+      0.23999999463558197,
+      0.0,
+      0.0
+    ]
+  },
+  "engine": "paddle",
+  "started_at": "2026-11-19T11:57:25.049944+00:00",
+  "status": "completed",
+  "regions": [
+    {
+      "id": "r0000",
+      "reading_order": 0,
+      "text": "مسترتست؛ وب سايت تخصصی آزمون كارشناسی ارشد",
+      "confidence": 0.9061211943626404,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          860,
+          6
+        ],
+        [
+          2237,
+          6
+        ],
+        [
+          2237,
+          91
+        ],
+        [
+          860,
+          91
+        ]
+      ],
+      "polygon_points": [
+        [
+          206.39999389648438,
+          1.4399999380111694
+        ],
+        [
+          536.8800048828125,
+          1.4399999380111694
+        ],
+        [
+          536.8800048828125,
+          21.84000015258789
+        ],
+        [
+          206.39999389648438,
+          21.84000015258789
+        ]
+      ],
+      "bbox_points": [
+        206.39999389648438,
+        1.4399999380111694,
+        536.8800048828125,
+        21.84000015258789
+      ]
+    },
+    {
+      "id": "r0001",
+      "reading_order": 1,
+      "text": "PardazeshPub.com",
+      "confidence": 0.9988402128219604,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          66,
+          414
+        ],
+        [
+          2132,
+          423
+        ],
+        [
+          2131,
+          634
+        ],
+        [
+          65,
+          625
+        ]
+      ],
+      "polygon_points": [
+        [
+          15.839999198913574,
+          99.36000061035156
+        ],
+        [
+          511.67999267578125,
+          101.5199966430664
+        ],
+        [
+          511.44000244140625,
+          152.16000366210938
+        ],
+        [
+          15.59999942779541,
+          150.0
+        ]
+      ],
+      "bbox_points": [
+        15.59999942779541,
+        99.36000061035156,
+        511.67999267578125,
+        152.16000366210938
+      ]
+    },
+    {
+      "id": "r0002",
+      "reading_order": 2,
+      "text": "PardazeshPub.com",
+      "confidence": 0.9988130927085876,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          929,
+          3768
+        ],
+        [
+          2997,
+          3768
+        ],
+        [
+          2997,
+          3982
+        ],
+        [
+          929,
+          3982
+        ]
+      ],
+      "polygon_points": [
+        [
+          222.95999145507812,
+          904.3200073242188
+        ],
+        [
+          719.2799682617188,
+          904.3200073242188
+        ],
+        [
+          719.2799682617188,
+          955.6799926757812
+        ],
+        [
+          222.95999145507812,
+          955.6799926757812
+        ]
+      ],
+      "bbox_points": [
+        222.95999145507812,
+        904.3200073242188,
+        719.2799682617188,
+        955.6799926757812
+      ]
+    },
+    {
+      "id": "r0003",
+      "reading_order": 3,
+      "text": "آخرين اخبار و اطلاعات كارشناسى ارشد دروب سايت مسترتست",
+      "confidence": 0.9471786618232727,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          724,
+          4298
+        ],
+        [
+          2365,
+          4298
+        ],
+        [
+          2365,
+          4375
+        ],
+        [
+          724,
+          4375
+        ]
+      ],
+      "polygon_points": [
+        [
+          173.75999450683594,
+          1031.52001953125
+        ],
+        [
+          567.5999755859375,
+          1031.52001953125
+        ],
+        [
+          567.5999755859375,
+          1050.0
+        ],
+        [
+          173.75999450683594,
+          1050.0
+        ]
+      ],
+      "bbox_points": [
+        173.75999450683594,
+        1031.52001953125,
+        567.5999755859375,
+        1050.0
+      ]
+    }
+  ],
+  "accuracy_verified": false,
+  "answer_key_verified": false,
+  "configuration": {
+    "initialization_seconds": 1.5390640000114217,
+    "inference_seconds": 3.6355136999918614,
+    "language": "fa",
+    "detector": "PP-OCRv5_mobile_det",
+    "detector_max_side_pixels": 1536,
+    "recognition_batch_size": 1,
+    "recognizer": "arabic_PP-OCRv5_mobile_rec",
+    "device": "cpu",
+    "confidence_threshold": 0.0,
+    "cpu_threads": 4,
+    "mkldnn": false,
+    "reading_order": "native PaddleOCR output sequence, unverified"
+  },
+  "text": "مسترتست؛ وب سايت تخصصی آزمون كارشناسی ارشد\nPardazeshPub.com\nPardazeshPub.com\nآخرين اخبار و اطلاعات كارشناسى ارشد دروب سايت مسترتست",
+  "finished_at": "2026-11-19T11:57:32.190993+00:00",
+  "worker_wall_seconds": 7.048140400002012,
+  "worker_cpu_seconds": 15.640625,
+  "versions": {
+    "aiohappyeyeballs": "2.7.1",
+    "aiohttp": "3.14.5",
+    "aiosignal": "1.4.0",
+    "aistudio_sdk": "0.3.9",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "bce-python-sdk": "0.9.79",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "chardet": "7.7.0",
+    "charset-normalizer": "3.5.2",
+    "click": "8.5.0",
+    "colorama": "0.4.6",
+    "colorlog": "6.12.0",
+    "crc32c": "2.9.post0",
+    "cryptography": "50.0.2",
+    "filelock": "4.2.9",
+    "frozenlist": "1.8.0",
+    "fsspec": "2026.9.0",
+    "future": "1.0.0",
+    "h11": "0.16.0",
+    "hf-xet": "1.8.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "huggingface_hub": "2.4.0",
+    "idna": "3.20",
+    "imagesize": "2.0.1",
+    "konkur-ocr-eval": "0.1.0",
+    "modelscope": "1.40.2",
+    "modelscope-hub": "0.6.1",
+    "multidict": "7.2.1",
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "opencv-contrib-python": "4.10.0.84",
+    "opt-einsum": "3.3.0",
+    "packaging": "26.3",
+    "paddleocr": "3.7.0",
+    "paddlepaddle": "3.3.1",
+    "paddlex": "3.7.2",
+    "pandas": "3.1.1",
+    "pillow": "12.0.0",
+    "prettytable": "3.18.0",
+    "propcache": "0.5.4",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pyclipper": "1.4.0",
+    "pycparser": "3.12",
+    "pycryptodome": "4.3.0",
+    "pydantic": "2.14.2",
+    "pydantic_core": "2.50.2",
+    "PyMuPDF": "1.26.6",
+    "pypdfium2": "5.14.0",
+    "python-bidi": "0.6.12",
+    "python-dateutil": "4.0.0",
+    "PyYAML": "6.0.2",
+    "py-cpuinfo": "9.0.0",
+    "RapidFuzz": "3.14.6",
+    "requests": "2.34.2",
+    "ruamel.yaml": "0.19.1",
+    "safetensors": "0.8.0",
+    "setuptools": "84.2.1",
+    "shapely": "2.2.0",
+    "six": "1.17.0",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "ujson": "6.1.0",
+    "urllib3": "2.8.0",
+    "wcwidth": "0.9.4",
+    "yarl": "1.25.1",
+    "autocommand": "2.2.2",
+    "backports.tarfile": "1.2.0",
+    "importlib_metadata": "8.7.1",
+    "jaraco.text": "4.0.0",
+    "jaraco.context": "6.1.0",
+    "jaraco.functools": "4.4.0",
+    "more-itertools": "10.8.0",
+    "platformdirs": "4.4.0",
+    "tomli": "2.4.0",
+    "wheel": "0.46.3",
+    "zipp": "3.23.0"
+  },
+  "python_executable": "D:\\Test Engine\\benchmarks\\ocr_eval\\environments\\paddle\\.venv\\Scripts\\python.exe"
+}

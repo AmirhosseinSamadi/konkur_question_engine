@@ -1,0 +1,120 @@
+کدامکی از نمودارهای حالت، متناظر با ساده شده جدول حالت زیر است؟
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e a e
+f f e
+g b g
+
+حالت فعلی
+حالت بعدی
+x=0 x=1
+f e
+b f e
+c b c
+d f g
+e

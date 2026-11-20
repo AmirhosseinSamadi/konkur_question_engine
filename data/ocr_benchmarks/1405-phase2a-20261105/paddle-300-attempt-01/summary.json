@@ -1,0 +1,986 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-11-05T06:06:47.395096+00:00",
+  "engine": "paddle",
+  "dpi": 300,
+  "manifest_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\manifest.json",
+  "manifest": {
+    "schema_version": "1.0",
+    "created_at": "2026-11-05T06:01:44.598731+00:00",
+    "source": {
+      "path": "D:\\Test Engine\\data\\raw\\1405\\exam.pdf",
+      "sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+      "bytes": 27543523,
+      "mtime_ns": 1793818750339663100,
+      "page_count": 27
+    },
+    "selection": [
+      {
+        "page_number": 3,
+        "reason": "English prose, Persian header, reading-comprehension options"
+      },
+      {
+        "page_number": 6,
+        "reason": "Persian mathematics: integrals, radicals, exponents, inline Latin"
+      },
+      {
+        "page_number": 15,
+        "reason": "Dense Persian technical prose, embedded English terms and options"
+      },
+      {
+        "page_number": 20,
+        "reason": "Circuit/block diagrams, formula labels, Persian question/options"
+      },
+      {
+        "page_number": 27,
+        "reason": "Unverified answer-key table, Persian digits, ambiguous/deleted cells and watermark"
+      }
+    ],
+    "hardware": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "logical_cpus": 8,
+      "physical_cpus": 4,
+      "ram_bytes": 16952647680
+    },
+    "samples": [
+      {
+        "id": "p0003_150dpi",
+        "page_number": 3,
+        "dpi": 150,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0003-150dpi.png",
+        "image_sha256": "58e1dd5a53ac97d7d84336760be33dc5d46c664facfe8ef72ac7731719ffd832",
+        "width_pixels": 1241,
+        "height_pixels": 1772,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.47999998927116394,
+          0.0,
+          0.0,
+          0.47999998927116394,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 8,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0003_300dpi",
+        "page_number": 3,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0003-300dpi.png",
+        "image_sha256": "339545849f9882c6fb28fc05d1736a5f8f92432a81327f12eec9c9811d87a8e8",
+        "width_pixels": 2481,
+        "height_pixels": 3544,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.23999999463558197,
+          0.0,
+          0.0,
+          0.23999999463558197,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 8,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0006_150dpi",
+        "page_number": 6,
+        "dpi": 150,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0006-150dpi.png",
+        "image_sha256": "4cf362bc8d9028fc0dfa4be1aeacafcdcce2fc613b1bece568be9a69c6396f78",
+        "width_pixels": 1241,
+        "height_pixels": 1772,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.47999998927116394,
+          0.0,
+          0.0,
+          0.47999998927116394,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 20,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          },
+          {
+            "xref": 766,
+            "width_pixels": 266,
+            "height_pixels": 70,
+            "bbox_points": [
+              474.7030334472656,
+              824.6773681640625,
+              561.92578125,
+              847.6657104492188
+            ],
+            "effective_dpi_x": 219.57582377749802,
+            "effective_dpi_y": 219.2415953191493,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0006_300dpi",
+        "page_number": 6,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0006-300dpi.png",
+        "image_sha256": "2eb1918321a46d8631c13365db3b370a0422a0dc6ba3b477a65f976327c27a4e",
+        "width_pixels": 2481,
+        "height_pixels": 3544,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.23999999463558197,
+          0.0,
+          0.0,
+          0.23999999463558197,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 20,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          },
+          {
+            "xref": 766,
+            "width_pixels": 266,
+            "height_pixels": 70,
+            "bbox_points": [
+              474.7030334472656,
+              824.6773681640625,
+              561.92578125,
+              847.6657104492188
+            ],
+            "effective_dpi_x": 219.57582377749802,
+            "effective_dpi_y": 219.2415953191493,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0015_150dpi",
+        "page_number": 15,
+        "dpi": 150,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0015-150dpi.png",
+        "image_sha256": "67797d3cec02ba5c46d07e614f10258bf550c8802d6c6a6c422030787f169a91",
+        "width_pixels": 1241,
+        "height_pixels": 1772,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.47999998927116394,
+          0.0,
+          0.0,
+          0.47999998927116394,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 56,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0015_300dpi",
+        "page_number": 15,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0015-300dpi.png",
+        "image_sha256": "bd8104835db3e9795f2e4a09c14ff14f48c94ad54b6d8bc961d7a58a3bc80c93",
+        "width_pixels": 2481,
+        "height_pixels": 3544,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.23999999463558197,
+          0.0,
+          0.0,
+          0.23999999463558197,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 56,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0020_150dpi",
+        "page_number": 20,
+        "dpi": 150,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0020-150dpi.png",
+        "image_sha256": "fa071655fc146d021aa98d9028200e039ff5e47b2506c8919436cdd0ec1d213e",
+        "width_pixels": 1241,
+        "height_pixels": 1772,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.47999998927116394,
+          0.0,
+          0.0,
+          0.47999998927116394,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 76,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          },
+          {
+            "xref": 766,
+            "width_pixels": 266,
+            "height_pixels": 70,
+            "bbox_points": [
+              474.7030334472656,
+              824.6773681640625,
+              561.92578125,
+              847.6657104492188
+            ],
+            "effective_dpi_x": 219.57582377749802,
+            "effective_dpi_y": 219.2415953191493,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0020_300dpi",
+        "page_number": 20,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0020-300dpi.png",
+        "image_sha256": "97bbed41f7ca09e497cd4bdaf03affb6cf5ad1d7bc1033972bf5eaf4c4db1c11",
+        "width_pixels": 2481,
+        "height_pixels": 3544,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.23999999463558197,
+          0.0,
+          0.0,
+          0.23999999463558197,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 76,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          },
+          {
+            "xref": 766,
+            "width_pixels": 266,
+            "height_pixels": 70,
+            "bbox_points": [
+              474.7030334472656,
+              824.6773681640625,
+              561.92578125,
+              847.6657104492188
+            ],
+            "effective_dpi_x": 219.57582377749802,
+            "effective_dpi_y": 219.2415953191493,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0027_150dpi",
+        "page_number": 27,
+        "dpi": 150,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0027-150dpi.png",
+        "image_sha256": "15566072a7302b0a309166c3ee2a21733051746558827a342fe886f451bfc0d8",
+        "width_pixels": 1204,
+        "height_pixels": 1236,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          577.9199829101562,
+          593.0399780273438
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.47999998927116394,
+          0.0,
+          0.0,
+          0.47999998927116394,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 1017,
+            "width_pixels": 2408,
+            "height_pixels": 2471,
+            "bbox_points": [
+              0.0,
+              0.0,
+              577.9199829101562,
+              593.0399780273438
+            ],
+            "effective_dpi_x": 300.00000887138924,
+            "effective_dpi_y": 300.00001111526564,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      {
+        "id": "p0027_300dpi",
+        "page_number": 27,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0027-300dpi.png",
+        "image_sha256": "1538f9e1a48766c571f337c6dcc323e1b22c4f97e8e71fea3b61627041803b54",
+        "width_pixels": 2408,
+        "height_pixels": 2471,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          577.9199829101562,
+          593.0399780273438
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.23999999463558197,
+          0.0,
+          0.0,
+          0.23999999463558197,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 1017,
+            "width_pixels": 2408,
+            "height_pixels": 2471,
+            "bbox_points": [
+              0.0,
+              0.0,
+              577.9199829101562,
+              593.0399780273438
+            ],
+            "effective_dpi_x": 300.00000887138924,
+            "effective_dpi_y": 300.00001111526564,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      }
+    ],
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "ground_truth_status": "missing_independently_verified_references"
+  },
+  "wall_seconds": 293.45019250002224,
+  "results": [
+    {
+      "engine": "paddle",
+      "sample": {
+        "id": "p0003_300dpi",
+        "page_number": 3,
+        "dpi": 300,
+        "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0003-300dpi.png",
+        "image_sha256": "339545849f9882c6fb28fc05d1736a5f8f92432a81327f12eec9c9811d87a8e8",
+        "width_pixels": 2481,
+        "height_pixels": 3544,
+        "page_rect_points": [
+          0.0,
+          0.0,
+          595.2760009765625,
+          850.3939819335938
+        ],
+        "rotation": 0,
+        "pixel_to_unrotated_points": [
+          0.23999999463558197,
+          0.0,
+          0.0,
+          0.23999999463558197,
+          0.0,
+          0.0
+        ],
+        "embedded_images": [
+          {
+            "xref": 8,
+            "width_pixels": 4961,
+            "height_pixels": 7017,
+            "bbox_points": [
+              0.0,
+              0.0009765625,
+              595.2783203125,
+              850.3939819335938
+            ],
+            "effective_dpi_x": 600.0420102860237,
+            "effective_dpi_y": 594.1064858353707,
+            "declared_xres": 96,
+            "declared_yres": 96
+          }
+        ]
+      },
+      "status": "failed",
+      "regions": [],
+      "error": {
+        "type": "WorkerProcessFailure",
+        "message": "worker exited 3221225477; inspect stderr.log"
+      },
+      "resources": {
+        "process_wall_seconds": 292.12434239999857,
+        "peak_process_tree_rss_bytes": 5884547072,
+        "sampled_process_tree_cpu_seconds": 398.484375,
+        "rss_sampling_interval_seconds": 0.1,
+        "gpu_sampling_interval_seconds": 2,
+        "gpu_measurement_scope": "device-wide, shared; not process-attributable",
+        "gpu_start": {
+          "device_utilization_percent": 0.0,
+          "device_memory_mib": 0.0
+        },
+        "gpu_samples": [
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          },
+          {
+            "device_utilization_percent": 0.0,
+            "device_memory_mib": 0.0
+          }
+        ],
+        "execution_device": "cpu",
+        "exit_code": 3221225477,
+        "timed_out": false
+      },
+      "output_directory": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\paddle-300-attempt-01\\p0003_300dpi"
+    }
+  ],
+  "metrics": {
+    "cer": null,
+    "wer": null,
+    "math_exact_match": null,
+    "answer_cell_exact_match": null,
+    "scored_regions": 0,
+    "regions": [],
+    "normalization": "NFC and CRLF->LF only; WER uses whitespace tokenization",
+    "matching": "OCR region center inside reference bbox; original engine reading order",
+    "scope": "verified annotated regions only; no whole-exam inference",
+    "status": "not_scored",
+    "reason": "no verified ground truth supplied"
+  },
+  "completed_samples": 0,
+  "attempted_samples": 1,
+  "selected_samples": 5,
+  "source_unchanged": true,
+  "confidence_is_not_correctness": true,
+  "answer_key_verified": false
+}

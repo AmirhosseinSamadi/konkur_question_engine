@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "26cd1108-dcc6-4ff0-8cf8-4cec92ee6536",
+  "page_number": 1,
+  "source_document_id": "d802a6b3-d872-41b0-9c93-30713a5c0441",
+  "run_id": "c75be6b9-d3ad-44e7-b676-03b5936c2935",
+  "sha256": "e1ccf6f583bd8a60282f78e4e5d8fa86caeff6bde684d3bf70552db97ba82a93",
+  "raw_text": "",
+  "text_blocks": [],
+  "image_metadata": [],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 0,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      595.0,
+      842.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      595.0,
+      842.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      595.0,
+      842.0
+    ],
+    "rotation_matrix": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview_dpi": 72,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [
+    {
+      "code": "sparse_or_blank_text",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Sparse or absent extractable text; blank/vector-only pages are possible."
+    }
+  ],
+  "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_blank_page_is_review_requ0\\storage\\runs\\c75be6b9-d3ad-44e7-b676-03b5936c2935\\page-0001.png",
+  "status": "review_required",
+  "database_omitted_fields": []
+}

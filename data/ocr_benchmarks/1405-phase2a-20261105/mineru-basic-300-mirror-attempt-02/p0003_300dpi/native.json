@@ -1,0 +1,333 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 893.1599731445312,
+          "height_pt": 1275.8399658203125
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.066,
+            0.183,
+            0.08
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.474,
+            0.065,
+            0.523,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "135A"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.702,
+            0.066,
+            0.908,
+            0.083
+          ],
+          "content": []
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.1,
+            0.495,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PART C: Reading Comprehension"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.155,
+            0.138,
+            0.891,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Directions: Read the following three passages and answer the questions by choosing the best choice (1), (2), (3), or (4). Then mark the correct choice on your answer sheet."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.139,
+            0.197,
+            0.259,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PASSAGE 1:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.231,
+            0.91,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Based on exponentially increasing computing power and big data availability, artificial intelligence (AI) has gained substantial traction in recent years. In 2016, AlphaGo, a deep reinforcement learning algorithm developed by Google, was able to beat Lee Sedol, arguably one of the most renowned players of the board game “Go\", which is considered to be multiple times more complex than chess. With the introduction of ChatGPT, AI has made its way to a broad common perception, raising promising expectations about impactful AI use cases in business research and practice."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.356,
+            0.91,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Although AI-related literature is rich, we currently lack a comprehensive understanding of the use of AI algorithms. The absence of a concise AI definition and taxonomy in business results in a dispersed knowledge base, which has two critical implications. First, it currently seems challenging to assess the extent to which management research has exploited the potential of AI algorithms. Second, an overview of current trends as well as future potentials of applied AI remains vague."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.091,
+            0.478,
+            0.892,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11- The underlined word “substantial\" in paragraph 1 is closest in meaning to ....... 1) minimal 2) new 3) original 4) significant"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.092,
+            0.513,
+            0.779,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12- The underlined word “its\" in paragraph 1 refers to ..... 1) AI 2) ChatGPT 3) introduction 4) way"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.091,
+            0.547,
+            0.885,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13- According to paragraph 1, which of the following is true about the game known as “Go\"? 1) It was first created by AlphaGo. 2) It was developed by Google. 3) AI is good at playing it. 4) It is simpler than chess."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.091,
+            0.599,
+            0.863,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14- All of the following words are mentioned in the passage EXCEPT ...... 1) circuit 2) dispersed 3) exponentially 4) reinforcement"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.092,
+            0.633,
+            0.631,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15- According to the passage, which of the following is true?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.125,
+            0.648,
+            0.91,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1) It is difficult now to evaluate how much management research has employed the potentials offered by AI algorithms."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.685,
+            0.908,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2) Our understanding of the use of AI algorithms is currently limited, primarily because of a lack of AI-related literature."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.721,
+            0.909,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3) Current evaluations show that there are no optimistic prospects regarding the application of AI in business research."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.756,
+            0.909,
+            0.792
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4) A comprehensive overview of present trends and future possibilities in applied AI is currently made available."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.138,
+            0.808,
+            0.259,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PASSAGE 2:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.135,
+            0.843,
+            0.911,
+            0.934
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The operating system (OS) operates and controls the various units of a computer, managing how software uses hardware to ensure the computer functions as intended in a systematic, reliable, and efficient manner. The kernel, the controlling part of the OS, remains in the main storage permanently during the computer's operation. Principal functions of an OS include scheduling and loading programs, controlling hardware"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

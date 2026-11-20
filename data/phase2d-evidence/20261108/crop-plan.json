@@ -1,0 +1,342 @@
+[
+  {
+    "number": 43,
+    "field": "text",
+    "source": "source_images/questions/q043.png",
+    "rect": [
+      32,
+      82,
+      462,
+      356
+    ],
+    "source_sha256": "fdf5a2f393fe597b1dbb7576db44de96084148b0ea2fbba4f6a47d486fbce74d",
+    "asset_sha256": "e286cd32ba742391a24fa221bf693aa5b116ae529bad4c2155eb71ec535843fe",
+    "path": "1404/ce-msc-1404-43-e286cd32ba742391a24f.png",
+    "alt": "شکل اصلی سؤال 43",
+    "width": 462,
+    "height": 356
+  },
+  {
+    "number": 51,
+    "field": "text",
+    "source": "source_images/pages/page_12.png",
+    "rect": [
+      167,
+      224,
+      460,
+      225
+    ],
+    "source_sha256": "803d440e95b0c6d5bc92e2f743161d1568adc988620e260af73772f8cac27057",
+    "asset_sha256": "c0936ad8739b0536b1fad09eea799a309246d34f852207992f75ae27ebb02e53",
+    "path": "1404/ce-msc-1404-51-c0936ad8739b0536b1fa.png",
+    "alt": "شکل اصلی سؤال 51",
+    "width": 460,
+    "height": 225
+  },
+  {
+    "number": 51,
+    "field": "options.0",
+    "source": "source_images/questions/q051.png",
+    "rect": [
+      850,
+      240,
+      375,
+      215
+    ],
+    "source_sha256": "d7979df08d273a1f9d873f762e413b2093d564c170601b856fe4df384e717837",
+    "asset_sha256": "790899f4d975e3468a065f346822d5ffa7efd77864634d4275c1c8dc30069c69",
+    "path": "1404/ce-msc-1404-51-790899f4d975e3468a06.png",
+    "alt": "شکل اصلی سؤال 51، گزینه 1",
+    "width": 375,
+    "height": 215
+  },
+  {
+    "number": 51,
+    "field": "options.1",
+    "source": "source_images/questions/q051.png",
+    "rect": [
+      240,
+      240,
+      375,
+      215
+    ],
+    "source_sha256": "d7979df08d273a1f9d873f762e413b2093d564c170601b856fe4df384e717837",
+    "asset_sha256": "e71c5ffbc638ad2929ec6479aa71dcfa54f10d6984078ebb85262c6ca58d82cf",
+    "path": "1404/ce-msc-1404-51-e71c5ffbc638ad2929ec.png",
+    "alt": "شکل اصلی سؤال 51، گزینه 2",
+    "width": 375,
+    "height": 215
+  },
+  {
+    "number": 51,
+    "field": "options.2",
+    "source": "source_images/questions/q051.png",
+    "rect": [
+      850,
+      480,
+      375,
+      215
+    ],
+    "source_sha256": "d7979df08d273a1f9d873f762e413b2093d564c170601b856fe4df384e717837",
+    "asset_sha256": "e03a266ca5150d0ae954fcf7b0b3e24b9579306e595a36fae533402caea40e08",
+    "path": "1404/ce-msc-1404-51-e03a266ca5150d0ae954.png",
+    "alt": "شکل اصلی سؤال 51، گزینه 3",
+    "width": 375,
+    "height": 215
+  },
+  {
+    "number": 51,
+    "field": "options.3",
+    "source": "source_images/questions/q051.png",
+    "rect": [
+      240,
+      480,
+      375,
+      215
+    ],
+    "source_sha256": "d7979df08d273a1f9d873f762e413b2093d564c170601b856fe4df384e717837",
+    "asset_sha256": "e77b6c159015eedb5117ffa28654cb08578aefaf4b08f09e9950bc04c26bdbb5",
+    "path": "1404/ce-msc-1404-51-e77b6c159015eedb5117.png",
+    "alt": "شکل اصلی سؤال 51، گزینه 4",
+    "width": 375,
+    "height": 215
+  },
+  {
+    "number": 73,
+    "field": "text",
+    "source": "source_images/questions/q073.png",
+    "rect": [
+      22,
+      85,
+      270,
+      270
+    ],
+    "source_sha256": "93c6b2e10b7accb989cad65ab1749d32492a60a0e7b9f79af2005db6d8682f14",
+    "asset_sha256": "ea6aaff96ae39ac509783408145badfe1b2b179966715ac171c136f87cd61eee",
+    "path": "1404/ce-msc-1404-73-ea6aaff96ae39ac50978.png",
+    "alt": "شکل اصلی سؤال 73",
+    "width": 270,
+    "height": 270
+  },
+  {
+    "number": 74,
+    "field": "text",
+    "source": "source_images/questions/q074.png",
+    "rect": [
+      32,
+      125,
+      475,
+      318
+    ],
+    "source_sha256": "6d847d934c5ce015dd126abe52b4efb0414501f326140131e3ae8e74b7a79462",
+    "asset_sha256": "4be9f6cc381bcfd69e5afa4af5bbcff990e3febc0ec0b4bca388f886b3b312c3",
+    "path": "1404/ce-msc-1404-74-4be9f6cc381bcfd69e5a.png",
+    "alt": "شکل اصلی سؤال 74",
+    "width": 475,
+    "height": 318
+  },
+  {
+    "number": 77,
+    "field": "text",
+    "source": "source_images/questions/q077.png",
+    "rect": [
+      35,
+      140,
+      850,
+      355
+    ],
+    "source_sha256": "7defaad3bb26d2a51a14d1b3d072515af5200ee8c96bcf37a2d7eae92aa18295",
+    "asset_sha256": "80518a51c8bcb8a85b8bd17e5842fe56309c1c582788d682dbd886d990343258",
+    "path": "1404/ce-msc-1404-77-80518a51c8bcb8a85b8b.png",
+    "alt": "شکل اصلی سؤال 77",
+    "width": 850,
+    "height": 355
+  },
+  {
+    "number": 80,
+    "field": "text",
+    "source": "source_images/questions/q080.png",
+    "rect": [
+      48,
+      55,
+      580,
+      355
+    ],
+    "source_sha256": "594a6cdc3b6989dd841cae6dd859373b08dc0b963eb97a410420f07becf9dc61",
+    "asset_sha256": "62aee89d8998d3a2f4ce11e6749eda858d5c01e7b5de0c00460bb56fbefba588",
+    "path": "1404/ce-msc-1404-80-62aee89d8998d3a2f4ce.png",
+    "alt": "شکل اصلی سؤال 80",
+    "width": 580,
+    "height": 355
+  },
+  {
+    "number": 81,
+    "field": "text",
+    "source": "source_images/questions/q081.png",
+    "rect": [
+      32,
+      125,
+      690,
+      182
+    ],
+    "source_sha256": "6ff3e19bf5de66c8567306363c99d4705f7109d438414f527bb772e047cd6af9",
+    "asset_sha256": "930b18c16aae4644600cd5c976cd94c6e071a0253097651b2f020ad43fd66be1",
+    "path": "1404/ce-msc-1404-81-930b18c16aae4644600c.png",
+    "alt": "شکل اصلی سؤال 81",
+    "width": 690,
+    "height": 182
+  },
+  {
+    "number": 82,
+    "field": "text",
+    "source": "source_images/questions/q082.png",
+    "rect": [
+      40,
+      78,
+      950,
+      330
+    ],
+    "source_sha256": "f8b65163e174be874fe9a58ce72239a18eab80204c8a55ad5cdf6c3ec74864dc",
+    "asset_sha256": "28f08f1d56f184b5770c9079ce3153c1e6495484d0cdbc8678135dfa38e235ed",
+    "path": "1404/ce-msc-1404-82-28f08f1d56f184b5770c.png",
+    "alt": "شکل اصلی سؤال 82",
+    "width": 950,
+    "height": 330
+  },
+  {
+    "number": 85,
+    "field": "text",
+    "source": "source_images/questions/q085.png",
+    "rect": [
+      70,
+      145,
+      625,
+      325
+    ],
+    "source_sha256": "b79d19e85a439008ac18916527d638d35a8f2c38888cb17ea922874b4b74fb97",
+    "asset_sha256": "97a026bfc9260abe1d2f56a783f1e45358ae4a9cf86bdaca178d4e59b3a496e2",
+    "path": "1404/ce-msc-1404-85-97a026bfc9260abe1d2f.png",
+    "alt": "شکل اصلی سؤال 85",
+    "width": 625,
+    "height": 325
+  },
+  {
+    "number": 87,
+    "field": "text",
+    "source": "source_images/questions/q087.png",
+    "rect": [
+      45,
+      48,
+      620,
+      310
+    ],
+    "source_sha256": "8e6f3cd40e357c43e5a735c9f4bbffa4d0c2c0ce125c4a90aa78f55fc64d5946",
+    "asset_sha256": "15dcb35aec4879fdf1d9285adc860981e1093c5bb7d336618ee109b3b0b77312",
+    "path": "1404/ce-msc-1404-87-15dcb35aec4879fdf1d9.png",
+    "alt": "شکل اصلی سؤال 87",
+    "width": 620,
+    "height": 310
+  },
+  {
+    "number": 91,
+    "field": "text",
+    "source": "source_images/questions/q091.png",
+    "rect": [
+      45,
+      150,
+      410,
+      240
+    ],
+    "source_sha256": "b9f3756d5a30f33c28298f93467c29dea7f7407f3501207053d620e6b0b8e7b6",
+    "asset_sha256": "cbf07d7676f9f579b63a11c815393e4598c3f9f1df9b2c8b1e98aacd17e4aa9c",
+    "path": "1404/ce-msc-1404-91-cbf07d7676f9f579b63a.png",
+    "alt": "شکل اصلی سؤال 91",
+    "width": 410,
+    "height": 240
+  },
+  {
+    "number": 92,
+    "field": "text",
+    "source": "source_images/questions/q092.png",
+    "rect": [
+      35,
+      22,
+      475,
+      415
+    ],
+    "source_sha256": "a274191d61706acee282a8ed2e7cc57b48f5c226b7a9aa475d11c256e3ffb31e",
+    "asset_sha256": "bbacb7f407e761878acf45120dcfba1edda5fb226676f5ea573a6478ee47b3e2",
+    "path": "1404/ce-msc-1404-92-bbacb7f407e761878acf.png",
+    "alt": "شکل اصلی سؤال 92",
+    "width": 475,
+    "height": 415
+  },
+  {
+    "number": 93,
+    "field": "text",
+    "source": "source_images/pages/page_22.png",
+    "rect": [
+      172,
+      1500,
+      490,
+      530
+    ],
+    "source_sha256": "af5b7ab74087b6fe13c847a50adeb5b4953cf333049c203ebfb8823feacdbeed",
+    "asset_sha256": "af9f755302b7d83095bcd3984555cba9eb41add274c462a7dc892a095d178d85",
+    "path": "1404/ce-msc-1404-93-af9f755302b7d83095bc.png",
+    "alt": "شکل اصلی سؤال 93",
+    "width": 490,
+    "height": 530
+  },
+  {
+    "number": 93,
+    "field": "text",
+    "source": "source_images/questions/q093.png",
+    "rect": [
+      540,
+      150,
+      620,
+      340
+    ],
+    "source_sha256": "2edd26ef103b6338b2623018e8a7c1674826b04af66f61c44e095131a0a373f2",
+    "asset_sha256": "618a35022260c09a6b105052526a8e98ef682a80dd8c26b228d94941e6e74747",
+    "path": "1404/ce-msc-1404-93-618a35022260c09a6b10.png",
+    "alt": "شکل اصلی سؤال 93",
+    "width": 620,
+    "height": 340
+  },
+  {
+    "number": 94,
+    "field": "text",
+    "source": "source_images/questions/q094.png",
+    "rect": [
+      40,
+      175,
+      625,
+      365
+    ],
+    "source_sha256": "6ca818aee7c1615e8da80f6eb5b995bceae2208efb4d013a6fe3bdc3cbdc1eaa",
+    "asset_sha256": "3f0b352eaaceb87af96a4be5d76a0f592a9a1a1814cd6085d73898a1e2a7ae90",
+    "path": "1404/ce-msc-1404-94-3f0b352eaaceb87af96a.png",
+    "alt": "شکل اصلی سؤال 94",
+    "width": 625,
+    "height": 365
+  },
+  {
+    "number": 95,
+    "field": "text",
+    "source": "source_images/questions/q095.png",
+    "rect": [
+      35,
+      145,
+      485,
+      535
+    ],
+    "source_sha256": "63751a2fe302fbf289ebeb35b563b7876437b9e896c6194443f0a5fa2a69ab30",
+    "asset_sha256": "912be2b4fe3dbfb9235243d3d02d8af60d2d977bdff7a09b2a6530b450a57907",
+    "path": "1404/ce-msc-1404-95-912be2b4fe3dbfb92352.png",
+    "alt": "شکل اصلی سؤال 95",
+    "width": 485,
+    "height": 535
+  }
+]

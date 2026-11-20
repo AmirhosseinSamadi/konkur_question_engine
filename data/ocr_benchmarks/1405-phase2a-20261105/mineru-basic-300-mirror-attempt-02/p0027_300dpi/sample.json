@@ -1,0 +1,41 @@
+{
+  "id": "p0027_300dpi",
+  "page_number": 27,
+  "dpi": 300,
+  "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0027-300dpi.png",
+  "image_sha256": "1538f9e1a48766c571f337c6dcc323e1b22c4f97e8e71fea3b61627041803b54",
+  "width_pixels": 2408,
+  "height_pixels": 2471,
+  "page_rect_points": [
+    0.0,
+    0.0,
+    577.9199829101562,
+    593.0399780273438
+  ],
+  "rotation": 0,
+  "pixel_to_unrotated_points": [
+    0.23999999463558197,
+    0.0,
+    0.0,
+    0.23999999463558197,
+    0.0,
+    0.0
+  ],
+  "embedded_images": [
+    {
+      "xref": 1017,
+      "width_pixels": 2408,
+      "height_pixels": 2471,
+      "bbox_points": [
+        0.0,
+        0.0,
+        577.9199829101562,
+        593.0399780273438
+      ],
+      "effective_dpi_x": 300.00000887138924,
+      "effective_dpi_y": 300.00001111526564,
+      "declared_xres": 96,
+      "declared_yres": 96
+    }
+  ]
+}

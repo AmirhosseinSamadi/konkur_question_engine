@@ -1,0 +1,19 @@
+{
+  "seconds": 42.75227690000065,
+  "torch": "2.9.1+cu126",
+  "transformers": "5.23.0",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "cuda_runtime": "12.6",
+  "model_class": "PaddleOCRVLForConditionalGeneration",
+  "parameters": 905601648,
+  "generation_settings": {
+    "do_sample": false,
+    "use_cache": true,
+    "max_new_tokens": 512
+  },
+  "processor": "PaddleOCRVLProcessor",
+  "image_processor": "PaddleOCRVLImageProcessor",
+  "attention": "sdpa",
+  "cuda_peak_allocated": 1822234624
+}

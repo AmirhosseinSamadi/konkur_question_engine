@@ -1,0 +1,81 @@
+{
+  "database_matches_last_ingestion_snapshot": true,
+  "production_ocr_packages": {
+    "paddleocr": null,
+    "paddlepaddle": null,
+    "mineru": null
+  },
+  "production_versions": {
+    "fastapi": "0.121.0",
+    "pydantic": "2.12.3",
+    "sqlalchemy": "2.0.44",
+    "pymupdf": "1.26.6"
+  },
+  "database_snapshot": {
+    "identity": {
+      "database": "konkur",
+      "username": "konkur",
+      "server_version": "17.6 (Debian 17.6-2.pgdg12+1)",
+      "encoding": "UTF8"
+    },
+    "tables": {
+      "public.alembic_version": {
+        "row_count": 1,
+        "sha256": "3a85c6b7d0140ad3296e9e0c7a2388ec9d737c264155d453491fbe08f5b94041"
+      },
+      "public.exams": {
+        "row_count": 1,
+        "sha256": "1d99e49454502497ae4e6c52f04bb1a4b4328fd72d6b3f5fddba3b13e5f420ec"
+      },
+      "public.exam_booklets": {
+        "row_count": 1,
+        "sha256": "492a27505fce35d0824a433d9bae97c645a2638419a162a27cbd17f602ba0aaa"
+      },
+      "public.subjects": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.topics": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.source_documents": {
+        "row_count": 1,
+        "sha256": "96079c93dba2554c7d98fc7f694b4e2c967d90a13030c8eeb90f569623ce6817"
+      },
+      "public.extraction_runs": {
+        "row_count": 1,
+        "sha256": "0f0fbca86094ab88d6400d8ab8ee5821391bb11266494878567c6022bc5d76a2"
+      },
+      "public.extraction_pages": {
+        "row_count": 27,
+        "sha256": "43c663cb02af18d2e5f0a765a3985bbbc53a1dbba025f2d8af3c4fc9f42a68c3"
+      },
+      "public.questions": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.answer_keys": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_assets": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_options": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.question_topics": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "public.review_records": {
+        "row_count": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "benchmark_database_connections": "none; this verification alone reads PostgreSQL"
+}

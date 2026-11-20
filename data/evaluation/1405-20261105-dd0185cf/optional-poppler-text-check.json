@@ -1,0 +1,5 @@
+{
+  "status": "not_executed",
+  "reason": "pdftotext executable is not installed; only pdfinfo/pdftoppm are bundled.",
+  "successful_independent_text_comparison": false
+}

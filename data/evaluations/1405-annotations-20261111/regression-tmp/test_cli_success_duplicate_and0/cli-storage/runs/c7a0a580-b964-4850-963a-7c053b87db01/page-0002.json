@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "529b9789-6b15-4c1c-b1c8-bb93862045ea",
+  "page_number": 2,
+  "source_document_id": "abf5dc09-269d-4792-997e-de13b5119bef",
+  "run_id": "c7a0a580-b964-4850-963a-7c053b87db01",
+  "sha256": "6627722adc9d2fc0648e4b24e6e01c91e52071affd6905e0d519dc15d5938820",
+  "raw_text": "Page two: independent text and original document orde",
+  "text_blocks": [
+    {
+      "block_number": 0,
+      "bbox": [
+        30.0,
+        48.17499923706055,
+        299.6539611816406,
+        63.28900146484375
+      ],
+      "text": "Page two: independent text and original document orde",
+      "lines": [
+        {
+          "bbox": [
+            30.0,
+            48.17499923706055,
+            299.6539611816406,
+            63.28900146484375
+          ],
+          "direction": [
+            1.0,
+            0.0
+          ],
+          "writing_mode": 0,
+          "spans": [
+            {
+              "text": "Page two: independent text and original document orde",
+              "bbox": [
+                30.0,
+                48.17499923706055,
+                299.6539611816406,
+                63.28900146484375
+              ],
+              "font": "Helvetica",
+              "size": 11.0,
+              "flags": 0,
+              "origin": [
+                30.0,
+                60.0
+              ]
+            }
+          ],
+          "text": "Page two: independent text and original document orde"
+        }
+      ]
+    }
+  ],
+  "image_metadata": [],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 90,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "rotation_matrix": [
+      0.0,
+      1.0,
+      -1.0,
+      0.0,
+      400.0,
+      0.0
+    ],
+    "preview_dpi": 100,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [],
+  "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\cli-storage\\runs\\c7a0a580-b964-4850-963a-7c053b87db01\\page-0002.png",
+  "status": "successful",
+  "database_omitted_fields": []
+}

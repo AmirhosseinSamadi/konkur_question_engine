@@ -1,0 +1,38 @@
+<!doctype html><html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>بازبینی علمی · نسخهٔ خوانا</title><link rel="stylesheet" href="review.css">
+<script id="dataset" type="application/json">__DATASET_JSON__</script>
+<script src="labels.js" defer></script><script src="math-config.js" defer></script>
+<script src="vendor/tex-svg.js" defer></script><script src="preview.js" defer></script><script src="review.js" defer></script>
+</head><body>
+<header class="topbar"><div><p class="eyebrow">SCIENTIFIC REVIEW · OFFLINE</p><h1>بازبینی استخراج علمی</h1></div>
+<div class="header-actions"><label>بازبین <input id="reviewer" autocomplete="name" placeholder="نام شما"></label>
+<button id="export" class="primary">دریافت فایل برچسب‌ها <kbd>Ctrl S</kbd></button>
+<label class="import-button">ادامه از فایل قبلی<input id="import" type="file" accept=".json,application/json"></label>
+<a href="REVIEW_GUIDE.md" target="_blank" rel="noopener">راهنما</a></div></header>
+<div class="savebar"><span id="save-status" role="status"></span><span id="storage"></span><button id="recover" hidden>دریافت نسخهٔ محلی قبلی</button></div>
+<p id="message" role="status" aria-live="polite"></p>
+<main><aside class="queue"><div class="queue-heading"><h2>فهرست بازبینی</h2><span id="progress"></span></div>
+<progress id="completion" max="28" value="0"></progress><p id="completion-state"></p>
+<label class="filter-label">نمایش <select id="filter"><option value="all">همهٔ نمونه‌ها</option><option value="pending">تأییدنشده</option><option value="warning">هشدارها</option><option value="unflagged_field">بدون هشدار در فیلد هدف</option></select></label>
+<nav id="case-list" aria-label="فهرست نمونه‌ها"></nav></aside>
+<article><div class="case-heading"><div><h2 id="case-title"></h2><p id="scope"></p></div>
+<div class="navigation"><button id="previous">قبلی</button><button id="next">بعدی</button><span id="position"></span></div></div>
+<section id="warning-card" aria-label="راهنمای بررسی"><strong id="warning-title"></strong><p id="warning-description"></p><p class="hint">از تصویر منبع قضاوت کنید؛ هشدار یا توافق مدل‌ها، مرجع صحت نیست.</p></section>
+<div class="comparison"><section class="source-panel"><div class="panel-heading"><h3>تصویر اصلی</h3><a id="original-link" target="_blank" rel="noopener">باز کردن اندازهٔ اصلی ↗</a></div>
+<label class="source-select">نمای منبع<select id="source-choice"></select></label>
+<div class="zoom-controls"><button id="zoom-out" aria-label="کوچک‌نمایی">−</button><input id="zoom" type="range" min="50" max="300" step="10" value="100" aria-label="بزرگ‌نمایی تصویر"><output id="zoom-value">۱۰۰٪</output><button id="zoom-in" aria-label="بزرگ‌نمایی">+</button><button id="zoom-reset">اندازهٔ مناسب</button></div>
+<div class="image-viewport" id="image-viewport" tabindex="0" aria-label="تصویر منبع؛ در بزرگ‌نمایی برای جابه‌جایی بکشید"><img id="source-image" alt="تصویر اصلی سؤال" draggable="false"></div><p class="hint" id="image-caption"></p></section>
+<section class="output-panel"><div class="panel-heading"><h3>متن و گزینه‌ها</h3><span class="readonly">فقط نمایش · بدون اصلاح</span></div><p class="hint preview-hint">نمایش‌های عیناً تکراری یک بار نشان داده می‌شوند؛ همهٔ فیلدها در جزئیات فنی محفوظ‌اند.</p><div id="question-preview"></div></section></div>
+<section class="decision-panel"><div class="panel-heading"><h3>نتیجهٔ بازبینی</h3><span id="review-state"></span></div>
+<form id="review-form"><fieldset class="verdict-field"><legend>این مورد را چگونه ارزیابی می‌کنید؟</legend><div id="decision-buttons"></div><select id="verdict" hidden aria-label="نتیجهٔ انتخاب‌شده"></select></fieldset>
+<div class="error-controls"><label>اثر خطا<select id="impact"><option value="unassessed">ارزیابی نشده</option><option value="critical">بحرانی: تغییر معنا یا پاسخ‌پذیری</option><option value="major">مهم: محتوای ناقص یا نادرست</option><option value="minor_format">جزئی / فقط قالب‌بندی</option><option value="none">بدون خطای تأییدشده</option></select></label><label>شناسهٔ خطا برای جلوگیری از شمارش تکراری<input id="error-id" dir="ltr" placeholder="مثلاً issue-01"></label></div>
+<label>شاهد و یادداشت<textarea id="notes" rows="3" placeholder="چه چیزی را در تصویر بررسی کردید؟ نماد، گزینه یا سلول مربوط را توضیح دهید."></textarea></label>
+<div class="attestations"><label><input id="source-checked" type="checkbox"> تصویر اصلی و محدودهٔ مربوط را بررسی کردم.</label><label><input id="independent" type="checkbox"> قضاوت را از منبع انجام دادم، نه بر پایهٔ پیشنهاد ابزار.</label><label id="catalog-check-label"><input id="catalog-checked" type="checkbox"> برای خطای جاافتاده، همهٔ هشدارها را بررسی کردم؛ همین خطا پوشش داده نشده است.</label><label class="verify-label"><input id="verified" type="checkbox"> این برچسب را پس از بازبینی تأیید می‌کنم.</label></div>
+<div class="save-actions"><button type="submit" class="primary">ثبت بازبینی <kbd>Ctrl Enter</kbd></button><button type="submit" id="save-next">ثبت و مورد بعدی</button><span class="hint">انتخاب نتیجه به‌تنهایی تأیید نیست.</span></div></form></section>
+<details id="technical"><summary>جزئیات فنی: متن خام، LaTeX، مسیر فیلدها و مختصات منبع</summary><p class="hint">این بخش عین دادهٔ اصلی است؛ نمایش خوانا چیزی به آن اضافه نمی‌کند.</p><pre id="raw-details" dir="ltr"></pre></details>
+<details id="catalog-details"><summary>فهرست کامل هشدارها برای بررسی خطای جاافتاده</summary><pre id="catalog" dir="ltr"></pre></details>
+<p class="keyboard-help">میان‌برها: <kbd>Alt ←</kbd> بعدی، <kbd>Alt →</kbd> قبلی، <kbd>1 / 2 / 3</kbd> انتخاب نتیجه، <kbd>Ctrl Enter</kbd> ثبت، <kbd>Ctrl S</kbd> دریافت فایل. هنگام تایپ، اعداد میان‌بر نیستند.</p>
+</article></main><footer>۲۸ نمونهٔ هدفمند؛ برچسب‌های انسانی مبنای ارزیابی بعدی‌اند. عبور از ابزار، صحت علمی را اثبات نمی‌کند. بدون درخواست API.</footer>
+</body></html>

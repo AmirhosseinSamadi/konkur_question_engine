@@ -1,0 +1,40 @@
+{
+  "decision": "PASS: local Review Studio software acceptance",
+  "verified_at": "2026-11-07T19:27:45.411086+00:00",
+  "live_url": "http://127.0.0.1:8765",
+  "pytest": {
+    "tests": 60,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "passed": 57
+  },
+  "handoff_unittest_passed": 11,
+  "browser_checks_passed": 13,
+  "loading_shortcut_regression": "PASS",
+  "all_115_source_images_browser_decoded": true,
+  "reviewed_test_package_validator": {
+    "count": 1,
+    "errors": [],
+    "warnings": [],
+    "valid": true
+  },
+  "downloaded_test_package_sha256": "2f45c6c0c9fd5ab9c9494a364e2b5919d5f01734316c8b3c804d2064866de8ae",
+  "original_handoff_manifest_files_unchanged": 184,
+  "protected_production_files_unchanged": 23,
+  "documentation_local_links_checked": 13,
+  "default_user_workspace_counts": {
+    "unreviewed": 115,
+    "draft": 0,
+    "needs_review": 0,
+    "verified": 0
+  },
+  "ruff_and_format": "PASS (52 Python files)",
+  "javascript_syntax": "PASS",
+  "existing_contracts": "current",
+  "root_lock_consistency": "PASS",
+  "postgresql_integration": "NOT RERUN: 3 PostgreSQL-only tests explicitly skipped",
+  "content_accuracy": "NOT VERIFIED: all user questions remain unreviewed",
+  "external_importer": "NOT TESTED: receiving platform unavailable",
+  "known_environment_limit": "Installed Chrome IDM integration may intercept ZIP; local path displayed; isolated Chromium downloaded complete matching ZIP"
+}

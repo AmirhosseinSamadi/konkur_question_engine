@@ -1,0 +1,11 @@
+{
+  "candidates.json": "ab38e3abf6972b2a358f598b99c92163bea15572f013f69193dfaffb891e80ad",
+  "diagnostics.json": "e8abd7db8354b344e107a855fcd020396466483b7ea84194255f007d893cbe5d",
+  "evaluation.json": "e5ec2e0c18f573afe849d070e8487fa53954593e09d12ab30fb29e9813ba10de",
+  "reference.template.json": "0ac8a1cd7f4747aa1058b1c6644b431f44798b307a11f259ecab3f9c783e7b4e",
+  "regions.json": "1d237ace9678faab44617be91b668b970ab93a1b9c36ae4ba920f9127aa407b2",
+  "report.md": "5b2b18c7151e72bb76b13c2f042515a7f9c31a9e8639542a6cc76c3fff671c02",
+  "review-queue.json": "fab3aa9329c4ad4af19337ea4f6adfdc8db9774b3e8d64567ca5ba143d9a121a",
+  "run.json": "2b6f571a0a7afcfa59f438dcdb290e38a0bf7786e38e7c3dc686d0fd2e403ff5",
+  "source-crops/candidate-p0001-p0001-r0000-p0001-lane0.png": "c0fa5a5671bb0160539abdbcfc47ff01af376c39387a6d5468beec4a56d5a1ca"
+}

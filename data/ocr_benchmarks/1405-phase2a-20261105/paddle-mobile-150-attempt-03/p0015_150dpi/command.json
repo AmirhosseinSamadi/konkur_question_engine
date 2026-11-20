@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "D:\\Test Engine\\benchmarks\\ocr_eval\\environments\\paddle\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ocr_eval.worker",
+    "--engine",
+    "paddle",
+    "--sample",
+    "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\paddle-mobile-150-attempt-03\\p0015_150dpi\\sample.json",
+    "--output",
+    "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\paddle-mobile-150-attempt-03\\p0015_150dpi",
+    "--threads",
+    "1"
+  ],
+  "cache_root": "D:\\Test Engine\\benchmarks\\ocr_eval\\.models"
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "q028-option1",
+    "task": "formula",
+    "source": "q028-option1.png",
+    "sha256": "293a65234106757e4cd3cc9a3f01b64c5b7422d3512416a9ae8737afc0252964",
+    "parent": "q028.png",
+    "bbox_parent_pixels": [
+      1264,
+      126,
+      1699,
+      260
+    ],
+    "source_bbox_points": [
+      412.79998779296875,
+      344.6399841308594,
+      517.199951171875,
+      376.79998779296875
+    ],
+    "page": 6
+  },
+  {
+    "id": "q028",
+    "source": "q028.png",
+    "task": "ocr",
+    "sha256": "c27d59b49bbd3f68ac38e91f400d0d52ccba1ca12b580404ba7ae8b95363690f"
+  },
+  {
+    "id": "q037-only",
+    "task": "ocr",
+    "source": "q037-only.png",
+    "sha256": "bd0003f75b3b86a9d62ccefaa3ad0bf7826c1aea78ea1ea7cbb930e3c641b83c",
+    "parent": "q037.png",
+    "bbox_parent_pixels": [
+      0,
+      0,
+      2095,
+      640
+    ],
+    "source_bbox_points": [
+      52.31999969482422,
+      386.8800048828125,
+      555.1199951171875,
+      540.47998046875
+    ],
+    "page": 8
+  },
+  {
+    "id": "q055",
+    "source": "q055.png",
+    "task": "ocr",
+    "sha256": "ff9540d1c25d472dd5d76608780c6aae04e2c64db1828545e8f2e56f827ffc3e"
+  },
+  {
+    "id": "q076",
+    "source": "q076.png",
+    "task": "ocr",
+    "sha256": "dc2fe2147d40dc5409a80566a3235f84a7a16366316a0612ffebe630eb57d1cc"
+  },
+  {
+    "id": "q037-piecewise",
+    "task": "formula",
+    "source": "q037-piecewise.png",
+    "sha256": "a2a2204510801585f2c7d44c28ffc47328759c0f793e41849379d3428a1c0446",
+    "parent": "q037.png",
+    "bbox_parent_pixels": [
+      0,
+      89,
+      901,
+      289
+    ],
+    "source_bbox_points": [
+      52.31999969482422,
+      408.239990234375,
+      268.55999755859375,
+      456.239990234375
+    ],
+    "page": 8
+  },
+  {
+    "id": "q055-integral",
+    "task": "formula",
+    "source": "q055-integral.png",
+    "sha256": "324bcf375be6232d0e093b4a0cfb8298b5a4fbdf678b487ca58b921a3070c036",
+    "parent": "q055.png",
+    "bbox_parent_pixels": [
+      305,
+      0,
+      787,
+      122
+    ],
+    "source_bbox_points": [
+      134.16000366210938,
+      400.79998779296875,
+      249.83999633789062,
+      430.0799865722656
+    ],
+    "page": 12
+  },
+  {
+    "id": "q076-table",
+    "task": "table",
+    "source": "q076-table.png",
+    "sha256": "223ada473bf170653e309fd7a29152adfdf6cc1b95d73838fc2f04fa951251cf",
+    "parent": "q076.png",
+    "bbox_parent_pixels": [
+      0,
+      54,
+      604,
+      686
+    ],
+    "source_bbox_points": [
+      72.0,
+      130.32000732421875,
+      216.95999145507812,
+      282.0
+    ],
+    "page": 16
+  }
+]

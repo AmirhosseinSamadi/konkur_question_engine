@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "instructions": "Transcribe independently from source imagery. Never copy an engine output as verified truth. Preserve Persian characters, ZWNJ, digits, all printed choices/deletions/ambiguous cells. Do not infer answers.",
+  "pages": [
+    {
+      "page_number": 3,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p0003-reference-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 6,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p0006-reference-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 15,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p0015-reference-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 20,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p0020-reference-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "page_number": 27,
+      "reference_scope": "selected_regions",
+      "regions": [
+        {
+          "id": "p0027-reference-001",
+          "kind": "text",
+          "bbox_points": null,
+          "reference_text": null,
+          "accepted_alternatives": [],
+          "verified": false,
+          "reviewer": null,
+          "verified_at": null,
+          "hypothesis_joiner": "\n",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "region_kinds": [
+    "text",
+    "math",
+    "answer_cell"
+  ]
+}

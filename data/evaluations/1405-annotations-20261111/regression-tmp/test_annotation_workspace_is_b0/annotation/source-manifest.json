@@ -1,0 +1,25 @@
+{
+  "source": {
+    "pdf": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_annotation_workspace_is_b0\\source.pdf",
+    "sha256": "8c66486698d94bff28ed7039985cb1da2c489825855758ba3e2c127a8218a0bd"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "image": "pages/p0001.png",
+      "image_sha256": "9612b21728745893814f18fbf5a5a2ddcc1947b6262c88c2d5cd5828f89337e6",
+      "width": 600,
+      "height": 800,
+      "pixel_to_points": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": 0
+    }
+  ],
+  "predictions_included": false
+}

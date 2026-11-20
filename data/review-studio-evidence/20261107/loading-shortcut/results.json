@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "scenario": "Ctrl+S during delayed navigation cannot save/demote prior question or cross question identity",
+  "test_workspace_only": true
+}

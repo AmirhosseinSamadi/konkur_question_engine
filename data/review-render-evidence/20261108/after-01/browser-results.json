@@ -1,0 +1,11 @@
+{
+  "status": "FAIL",
+  "checks_passed": 1,
+  "checks": [
+    "Q112 at 1600px: source retained, direction/math/images and no page overflow"
+  ],
+  "page_errors": [],
+  "mutation_requests": [],
+  "external_requests": [],
+  "code_fixture_is_synthetic": true
+}

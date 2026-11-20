@@ -1,0 +1,59 @@
+[
+  {
+    "command": [
+      ".venv/Scripts/ruff.exe",
+      "check",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      ".venv/Scripts/ruff.exe",
+      "format",
+      "--check",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout": "65 files already formatted\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "src/konkur/review/static/preview.js"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "node",
+      "--check",
+      "src/konkur/review/static/studio.js"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "konkur.review.content_cli",
+      "validate",
+      "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T163120Z-da95a32ef2e1\\questions.json",
+      "--images",
+      "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T163120Z-da95a32ef2e1\\images",
+      "--expected",
+      "115"
+    ],
+    "exit_code": 0,
+    "stdout": "Full validator output: cli-validation.json",
+    "stderr": ""
+  }
+]

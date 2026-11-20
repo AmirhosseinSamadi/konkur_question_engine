@@ -1,0 +1,15 @@
+[
+  {
+    "candidate_id": "candidate-p0001-p0001-r0000",
+    "number": 17,
+    "status": "human-review-required",
+    "warnings": [
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      1
+    ],
+    "approved": false
+  }
+]

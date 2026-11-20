@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "run_id": "bdb6a01a-945d-4331-baa0-0a0ed7c6b78c",
+  "source_document_id": "abf5dc09-269d-4792-997e-de13b5119bef",
+  "sha256": "6627722adc9d2fc0648e4b24e6e01c91e52071affd6905e0d519dc15d5938820",
+  "status": "skipped",
+  "duplicate": true,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\synthetic.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 100,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:06.774348+00:00",
+  "finished_at": "2026-11-11T07:08:06.799591+00:00",
+  "expected_page_count": null,
+  "pages": [],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [
+    {
+      "code": "duplicate_source",
+      "stage": "registration",
+      "severity": "info",
+      "message": "Already registered; no new pages extracted. Use --retry for a new run."
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\cli-storage\\runs\\bdb6a01a-945d-4331-baa0-0a0ed7c6b78c\\report.json",
+  "publication_status": "unreviewed",
+  "previous_extraction": {
+    "run_id": "c7a0a580-b964-4850-963a-7c053b87db01",
+    "status": "completed",
+    "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\cli-storage\\runs\\c7a0a580-b964-4850-963a-7c053b87db01\\report.json"
+  }
+}

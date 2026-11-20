@@ -1,0 +1,1438 @@
+[
+  {
+    "candidate_id": "candidate-p0002-r0014",
+    "number": 1,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0021",
+    "number": 2,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0027",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0035",
+    "number": 4,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0043",
+    "number": 5,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0051",
+    "number": 6,
+    "status": "human-review-required",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0059",
+    "number": 7,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0076",
+    "number": 8,
+    "status": "content-incomplete",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "missing_options",
+      "statement_missing_or_shared_context_required",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0081",
+    "number": 9,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "statement_missing_or_shared_context_required",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0002-r0086",
+    "number": 10,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "statement_missing_or_shared_context_required",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      2
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0003-r0020",
+    "number": 11,
+    "status": "human-review-required",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      3
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0003-r0026",
+    "number": 12,
+    "status": "content-incomplete",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      3
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0003-r0032",
+    "number": 13,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      3
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0003-r0038",
+    "number": 14,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      3
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0003-r0044",
+    "number": 15,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      3
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0004-r0015",
+    "number": 16,
+    "status": "human-review-required",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      4
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0004-r0021",
+    "number": 17,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      4
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0004-r0029",
+    "number": 18,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      4
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0004-r0035",
+    "number": 19,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      4
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0004-r0044",
+    "number": 20,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      4
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0005-r0015",
+    "number": 21,
+    "status": "content-incomplete",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      5
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0005-r0022",
+    "number": 22,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      5
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0005-r0030",
+    "number": 23,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      5
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0005-r0036",
+    "number": 24,
+    "status": "content-incomplete",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "missing_options",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      5
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0005-r0048",
+    "number": 25,
+    "status": "human-review-required",
+    "warnings": [
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      5
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0006-r0003",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      6
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0006-r0004",
+    "number": 6,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      6
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0006-r0016",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "duplicate_option_labels_possible_merged_questions",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      6
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0007-r0002",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      7
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0007-r0026",
+    "number": 33,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      7
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0007-r0031",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      7
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0008-r0003",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      8
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0008-r0016",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      8
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0008-r0023",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      8
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0009-r0003",
+    "number": 9,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      9
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0009-r0022",
+    "number": 2,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      9
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0009-r0059",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      9,
+      10
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0010-r0009",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      10
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0010-r0031",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      10,
+      11
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0011-r0003",
+    "number": 8,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      11
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0011-r0014",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "option_label_missing_punctuation",
+      "option_label_missing_punctuation",
+      "missing_options",
+      "duplicate_option_labels_possible_merged_questions",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      11
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0011-r0037",
+    "number": 2,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      11
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0012-r0003",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "duplicate_option_labels_possible_merged_questions",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      12
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0012-r0026",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      12
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0012-r0038",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "duplicate_option_labels_possible_merged_questions",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      12
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0013-r0002",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      13
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0013-r0008",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      13
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0013-r0016",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      13
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0013-r0022",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      13
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0013-r0038",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      13,
+      14
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0014-r0022",
+    "number": 6,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      14
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0014-r0030",
+    "number": 67,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      14,
+      15
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0015-r0003",
+    "number": 9,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      15
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0015-r0019",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      15
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0015-r0025",
+    "number": 3,
+    "status": "human-review-required",
+    "warnings": [
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      15
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0015-r0039",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      15
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0016-r0004",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      16
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0016-r0095",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "duplicate_option_labels_possible_merged_questions",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      16,
+      17,
+      18
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0018-r0003",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      18
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0018-r0028",
+    "number": 8,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      18
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0018-r0043",
+    "number": 83,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      18
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0018-r0069",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      18
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0019-r0002",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      19
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0019-r0003",
+    "number": 8,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      19
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0019-r0023",
+    "number": 8,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      19
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0020-r0003",
+    "number": 89,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      20
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0020-r0042",
+    "number": 90,
+    "status": "content-incomplete",
+    "warnings": [
+      "option_label_missing_punctuation",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      20
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0020-r0063",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "option_label_missing_punctuation",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      20,
+      21
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0021-r0021",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      21
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0021-r0036",
+    "number": 94,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      21,
+      22
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0022-r0036",
+    "number": 9,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      22
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0022-r0041",
+    "number": 9,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      22
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0022-r0046",
+    "number": 98,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      22
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0022-r0051",
+    "number": 99,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      22,
+      23
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0023-r0017",
+    "number": 1,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      23
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0023-r0026",
+    "number": 2,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number"
+    ],
+    "source_pages": [
+      23
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0023-r0033",
+    "number": 103,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "cross_page_continuation_or_missing_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      23,
+      24,
+      25
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0025-r0018",
+    "number": 108,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      25
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0025-r0025",
+    "number": 19,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      25
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0026-r0003",
+    "number": 1,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      26
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0026-r0012",
+    "number": 3,
+    "status": "content-incomplete",
+    "warnings": [
+      "missing_options",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed",
+      "duplicate_observed_number",
+      "number_sequence_discontinuity"
+    ],
+    "source_pages": [
+      26
+    ],
+    "approved": false
+  },
+  {
+    "candidate_id": "candidate-p0026-r0024",
+    "number": null,
+    "status": "content-incomplete",
+    "warnings": [
+      "question_number_unreadable",
+      "heuristic_boundary_requires_review",
+      "missing_options",
+      "unassigned_text_or_visual_labels",
+      "weak_question_boundary",
+      "uncertain_ocr_or_possible_math_visual_content",
+      "source_visuals_and_reading_order_require_review",
+      "answer_key_not_processed"
+    ],
+    "source_pages": [
+      26
+    ],
+    "approved": false
+  }
+]

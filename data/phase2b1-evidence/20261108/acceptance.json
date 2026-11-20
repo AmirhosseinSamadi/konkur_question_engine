@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "pytest": {
+    "passed": 93,
+    "skipped": 3,
+    "failures": 0,
+    "errors": 0
+  },
+  "browser_passed": 38,
+  "legacy_tests_passed": 11,
+  "source_hashes_checked": 187,
+  "independent_review": "PENDING; actual passages remain drafts",
+  "checks": [
+    {
+      "command": [
+        ".venv/Scripts/ruff.exe",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/ruff.exe",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "61 files already formatted\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "src/konkur/review/static/preview.js"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "src/konkur/review/static/studio.js"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

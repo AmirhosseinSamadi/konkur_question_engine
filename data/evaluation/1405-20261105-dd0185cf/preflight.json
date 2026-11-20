@@ -1,0 +1,267 @@
+{
+  "source_sha256": "1c3ef609bcf5c6c7b2a4339f78c6f3af9676ab6c8d01f97b649c8941b8511e6c",
+  "byte_size": 27543523,
+  "source_mtime_ns": 1793818750339663100,
+  "is_pdf": true,
+  "needs_pass": false,
+  "is_repaired": false,
+  "page_count": 27,
+  "metadata": {
+    "format": "PDF 1.6",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "Adobe Acrobat 11.0",
+    "producer": "PDF Annotator 10.0.0.1011 [A-PDF Watermark 4.7.6 ]",
+    "creationDate": "D:20260608095330+04'30'",
+    "modDate": "D:20261029122249+03'30'",
+    "trapped": "",
+    "encryption": null
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939208984375,
+      "rotation": 0
+    },
+    {
+      "page_number": 2,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 3,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 4,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 5,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 6,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 7,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 8,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 9,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 10,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 11,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 12,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 13,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 14,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 15,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 16,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 17,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 18,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 19,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 20,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 21,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 22,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 23,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 24,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 25,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 595.0,
+      "height_points": 850.0,
+      "rotation": 0
+    },
+    {
+      "page_number": 26,
+      "text_characters": 71,
+      "fonts": 7,
+      "image_occurrences": 2,
+      "width_points": 595.2760009765625,
+      "height_points": 850.3939819335938,
+      "rotation": 0
+    },
+    {
+      "page_number": 27,
+      "text_characters": 0,
+      "fonts": 0,
+      "image_occurrences": 1,
+      "width_points": 577.9199829101562,
+      "height_points": 593.0399780273438,
+      "rotation": 0
+    }
+  ]
+}

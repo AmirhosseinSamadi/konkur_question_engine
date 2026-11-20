@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "count": 1,
+  "errors": [],
+  "warnings": [],
+  "d12_requires_draft": [
+    "ce-msc-1404-2"
+  ],
+  "publication_status": "draft",
+  "content_accuracy_verified": false
+}

@@ -1,0 +1,1142 @@
+{
+  "schema_version": "1.0",
+  "sample": {
+    "id": "p0020_300dpi",
+    "page_number": 20,
+    "dpi": 300,
+    "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0020-300dpi.png",
+    "image_sha256": "97bbed41f7ca09e497cd4bdaf03affb6cf5ad1d7bc1033972bf5eaf4c4db1c11",
+    "width_pixels": 2481,
+    "height_pixels": 3544,
+    "page_rect_points": [
+      0.0,
+      0.0,
+      595.2760009765625,
+      850.3939819335938
+    ],
+    "rotation": 0,
+    "pixel_to_unrotated_points": [
+      0.23999999463558197,
+      0.0,
+      0.0,
+      0.23999999463558197,
+      0.0,
+      0.0
+    ],
+    "embedded_images": [
+      {
+        "xref": 76,
+        "width_pixels": 4961,
+        "height_pixels": 7017,
+        "bbox_points": [
+          0.0,
+          0.0009765625,
+          595.2783203125,
+          850.3939819335938
+        ],
+        "effective_dpi_x": 600.0420102860237,
+        "effective_dpi_y": 594.1064858353707,
+        "declared_xres": 96,
+        "declared_yres": 96
+      },
+      {
+        "xref": 766,
+        "width_pixels": 266,
+        "height_pixels": 70,
+        "bbox_points": [
+          474.7030334472656,
+          824.6773681640625,
+          561.92578125,
+          847.6657104492188
+        ],
+        "effective_dpi_x": 219.57582377749802,
+        "effective_dpi_y": 219.2415953191493,
+        "declared_xres": 96,
+        "declared_yres": 96
+      }
+    ]
+  },
+  "engine": "mineru",
+  "started_at": "2026-11-05T06:22:18.346043+00:00",
+  "status": "completed",
+  "regions": [
+    {
+      "id": "r0000",
+      "reading_order": 0,
+      "text": "135A",
+      "confidence": null,
+      "kind": "header",
+      "polygon_pixels": [
+        [
+          1175.994,
+          230.36
+        ],
+        [
+          1297.563,
+          230.36
+        ],
+        [
+          1297.563,
+          283.52
+        ],
+        [
+          1175.994,
+          283.52
+        ]
+      ],
+      "polygon_points": [
+        [
+          282.2385559082031,
+          55.286399841308594
+        ],
+        [
+          311.41510009765625,
+          55.286399841308594
+        ],
+        [
+          311.41510009765625,
+          68.04479217529297
+        ],
+        [
+          282.2385559082031,
+          68.04479217529297
+        ]
+      ],
+      "bbox_points": [
+        282.2385559082031,
+        55.286399841308594,
+        311.41510009765625,
+        68.04479217529297
+      ]
+    },
+    {
+      "id": "r0001",
+      "reading_order": 1,
+      "text": "P, G GeneratorC-Generator",
+      "confidence": null,
+      "kind": "image",
+      "polygon_pixels": [
+        [
+          320.04900000000004,
+          786.768
+        ],
+        [
+          1233.057,
+          786.768
+        ],
+        [
+          1233.057,
+          1187.24
+        ],
+        [
+          320.04900000000004,
+          1187.24
+        ]
+      ],
+      "polygon_points": [
+        [
+          76.81175994873047,
+          188.82431030273438
+        ],
+        [
+          295.9336853027344,
+          188.82431030273438
+        ],
+        [
+          295.9336853027344,
+          284.9375915527344
+        ],
+        [
+          76.81175994873047,
+          284.9375915527344
+        ]
+      ],
+      "bbox_points": [
+        76.81175994873047,
+        188.82431030273438,
+        295.9336853027344,
+        284.9375915527344
+      ]
+    },
+    {
+      "id": "r0002",
+      "reading_order": 2,
+      "text": "\\mathbf { P _ { i } } = \\mathbf { A _ { i } ^ { \\prime } } + \\mathbf { B _ { i } } . \\mathbf { A _ { i } }",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          287.796,
+          1329.0
+        ],
+        [
+          622.731,
+          1329.0
+        ],
+        [
+          622.731,
+          1406.968
+        ],
+        [
+          287.796,
+          1406.968
+        ]
+      ],
+      "polygon_points": [
+        [
+          69.07103729248047,
+          318.9599914550781
+        ],
+        [
+          149.4554443359375,
+          318.9599914550781
+        ],
+        [
+          149.4554443359375,
+          337.67230224609375
+        ],
+        [
+          69.07103729248047,
+          337.67230224609375
+        ]
+      ],
+      "bbox_points": [
+        69.07103729248047,
+        318.9599914550781,
+        149.4554443359375,
+        337.67230224609375
+      ]
+    },
+    {
+      "id": "r0003",
+      "reading_order": 3,
+      "text": "\\mathbf { G _ { i } } = \\mathbf { A _ { i } ^ { \\prime } }   \\mathbf { B _ { i } }",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          287.796,
+          1410.5120000000002
+        ],
+        [
+          533.415,
+          1410.5120000000002
+        ],
+        [
+          533.415,
+          1484.936
+        ],
+        [
+          287.796,
+          1484.936
+        ]
+      ],
+      "polygon_points": [
+        [
+          69.07103729248047,
+          338.5228576660156
+        ],
+        [
+          128.01959228515625,
+          338.5228576660156
+        ],
+        [
+          128.01959228515625,
+          356.3846435546875
+        ],
+        [
+          69.07103729248047,
+          356.3846435546875
+        ]
+      ],
+      "bbox_points": [
+        69.07103729248047,
+        338.5228576660156,
+        128.01959228515625,
+        356.3846435546875
+      ]
+    },
+    {
+      "id": "r0004",
+      "reading_order": 4,
+      "text": "\\mathbf{C}_{\\mathrm{o}}=\\mathbf{G}_{\\mathrm{o}}+\\mathbf{P}_{\\mathrm{o}} \\mathbf{C}_{\\mathrm{in}}",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1032.096,
+          1350.2640000000001
+        ],
+        [
+          1386.8790000000001,
+          1350.2640000000001
+        ],
+        [
+          1386.8790000000001,
+          1424.688
+        ],
+        [
+          1032.096,
+          1424.688
+        ]
+      ],
+      "polygon_points": [
+        [
+          247.70301818847656,
+          324.0633544921875
+        ],
+        [
+          332.8509521484375,
+          324.0633544921875
+        ],
+        [
+          332.8509521484375,
+          341.92510986328125
+        ],
+        [
+          247.70301818847656,
+          341.92510986328125
+        ]
+      ],
+      "bbox_points": [
+        247.70301818847656,
+        324.0633544921875,
+        332.8509521484375,
+        341.92510986328125
+      ]
+    },
+    {
+      "id": "r0005",
+      "reading_order": 5,
+      "text": "\\begin{array} { r } { \\mathbf { C } _ { 1 } = \\mathbf { G } _ { 1 } + \\mathbf { P } _ { 1 } \\mathbf { G } _ { \\mathrm { o } } + \\mathbf { P } _ { 1 } \\mathbf { P } _ { \\mathrm { Y } } \\mathbf { C } _ { \\mathrm { i m } } } \\\\ { \\vdots } \\end{array}",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1032.096,
+          1428.2320000000002
+        ],
+        [
+          1577.916,
+          1428.2320000000002
+        ],
+        [
+          1577.916,
+          1573.536
+        ],
+        [
+          1032.096,
+          1573.536
+        ]
+      ],
+      "polygon_points": [
+        [
+          247.70301818847656,
+          342.77569580078125
+        ],
+        [
+          378.6998291015625,
+          342.77569580078125
+        ],
+        [
+          378.6998291015625,
+          377.64862060546875
+        ],
+        [
+          247.70301818847656,
+          377.64862060546875
+        ]
+      ],
+      "bbox_points": [
+        247.70301818847656,
+        342.77569580078125,
+        378.6998291015625,
+        377.64862060546875
+      ]
+    },
+    {
+      "id": "r0006",
+      "reading_order": 6,
+      "text": "XOR Generator",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          292.758,
+          1598.344
+        ],
+        [
+          652.503,
+          1598.344
+        ],
+        [
+          652.503,
+          1662.136
+        ],
+        [
+          292.758,
+          1662.136
+        ]
+      ],
+      "polygon_points": [
+        [
+          70.26191711425781,
+          383.6025390625
+        ],
+        [
+          156.6007080078125,
+          383.6025390625
+        ],
+        [
+          156.6007080078125,
+          398.9126281738281
+        ],
+        [
+          70.26191711425781,
+          398.9126281738281
+        ]
+      ],
+      "bbox_points": [
+        70.26191711425781,
+        383.6025390625,
+        156.6007080078125,
+        398.9126281738281
+      ]
+    },
+    {
+      "id": "r0007",
+      "reading_order": 7,
+      "text": "\\mathbf { S _ { i } } = \\mathbf { A _ { i } } \\oplus \\mathbf { B _ { i } } \\oplus \\mathbf { C _ { i - i } }",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          285.315,
+          1708.2079999999999
+        ],
+        [
+          719.4899999999999,
+          1708.2079999999999
+        ],
+        [
+          719.4899999999999,
+          1789.72
+        ],
+        [
+          285.315,
+          1789.72
+        ]
+      ],
+      "polygon_points": [
+        [
+          68.47560119628906,
+          409.96990966796875
+        ],
+        [
+          172.67759704589844,
+          409.96990966796875
+        ],
+        [
+          172.67759704589844,
+          429.53277587890625
+        ],
+        [
+          68.47560119628906,
+          429.53277587890625
+        ]
+      ],
+      "bbox_points": [
+        68.47560119628906,
+        409.96990966796875,
+        172.67759704589844,
+        429.53277587890625
+      ]
+    },
+    {
+      "id": "r0008",
+      "reading_order": 8,
+      "text": "\\mathbf { C _ { i } } = \\mathbf { G _ { i } } + \\mathbf { P _ { i } } \\mathbf { G _ { i - 1 } } + \\mathbf { P _ { i } } \\mathbf { P _ { i - 1 } } \\mathbf { G _ { i - 1 } } + \\ldots + \\prod _ { \\mathbf { i } = 1 } ^ { \\mathbf { n } } \\mathbf { P _ { i } } \\mathbf { C _ { i n } }",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1027.134,
+          1598.344
+        ],
+        [
+          1969.914,
+          1598.344
+        ],
+        [
+          1969.914,
+          1733.016
+        ],
+        [
+          1027.134,
+          1733.016
+        ]
+      ],
+      "polygon_points": [
+        [
+          246.5121612548828,
+          383.6025390625
+        ],
+        [
+          472.7793273925781,
+          383.6025390625
+        ],
+        [
+          472.7793273925781,
+          415.923828125
+        ],
+        [
+          246.5121612548828,
+          415.923828125
+        ]
+      ],
+      "bbox_points": [
+        246.5121612548828,
+        383.6025390625,
+        472.7793273925781,
+        415.923828125
+      ]
+    },
+    {
+      "id": "r0009",
+      "reading_order": 9,
+      "text": "0 9 0 0 0 0 1 9 0 0 1 0 0 1 0 0 1 9 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 1 0 0 1 0 1 0 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 1 0 1 0 1 1 0 1 0 1 1 0 1 0 1 1 0 1 1 0 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 1 0 1 1 0 1 1 1 0 1 1 1 0 1 1 1 0 1 1 1 0 1 1 1 1 0 1 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1051.944,
+          1995.2719999999997
+        ],
+        [
+          2133.66,
+          1995.2719999999997
+        ],
+        [
+          2133.66,
+          2066.152
+        ],
+        [
+          1051.944,
+          2066.152
+        ]
+      ],
+      "polygon_points": [
+        [
+          252.466552734375,
+          478.8652648925781
+        ],
+        [
+          512.078369140625,
+          478.8652648925781
+        ],
+        [
+          512.078369140625,
+          495.8764953613281
+        ],
+        [
+          252.466552734375,
+          495.8764953613281
+        ]
+      ],
+      "bbox_points": [
+        252.466552734375,
+        478.8652648925781,
+        512.078369140625,
+        495.8764953613281
+      ]
+    },
+    {
+      "id": "r0010",
+      "reading_order": 10,
+      "text": "\\cos 1 \\alpha + \\cos 1 \\alpha + \\sin \\alpha \\sin 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 \\cos 1 1 \\cos 1 1 \\cos 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 1 1 \\cos 1 1 1 1 1 \\cos 1 1 1 1 \\cos 1 1 1 1 \\cos 1 1 1 1 1 1 1 \\cos 1 1 1 1 1 \\cos 1 1 1 1 1 1 1 1 \\cos 1 1",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          719.4899999999999,
+          2076.7839999999997
+        ],
+        [
+          2136.141,
+          2076.7839999999997
+        ],
+        [
+          2136.141,
+          2151.208
+        ],
+        [
+          719.4899999999999,
+          2151.208
+        ]
+      ],
+      "polygon_points": [
+        [
+          172.67759704589844,
+          498.4281311035156
+        ],
+        [
+          512.673828125,
+          498.4281311035156
+        ],
+        [
+          512.673828125,
+          516.2899169921875
+        ],
+        [
+          172.67759704589844,
+          516.2899169921875
+        ]
+      ],
+      "bbox_points": [
+        172.67759704589844,
+        498.4281311035156,
+        512.673828125,
+        516.2899169921875
+      ]
+    },
+    {
+      "id": "r0011",
+      "reading_order": 11,
+      "text": "3 9 ^ { 2 } \\times 3 9 ^ { 3 } \\times 3 7 ^ { 2 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 3 } \\times 3 9 ^ { 3 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 2 } \\times 3 7 ^ { 2 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 3 } \\times 2 4 9 ^ { 2 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 2 } \\times 3 9 \\times 3 7 \\times 3 9 \\times 3 2 \\times 4 7 ^ { 4 }",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          315.087,
+          2243.352
+        ],
+        [
+          2136.141,
+          2243.352
+        ],
+        [
+          2136.141,
+          2310.688
+        ],
+        [
+          315.087,
+          2310.688
+        ]
+      ],
+      "polygon_points": [
+        [
+          75.62088012695312,
+          538.4044799804688
+        ],
+        [
+          512.673828125,
+          538.4044799804688
+        ],
+        [
+          512.673828125,
+          554.5651245117188
+        ],
+        [
+          75.62088012695312,
+          554.5651245117188
+        ]
+      ],
+      "bbox_points": [
+        75.62088012695312,
+        538.4044799804688,
+        512.673828125,
+        554.5651245117188
+      ]
+    },
+    {
+      "id": "r0012",
+      "reading_order": 12,
+      "text": "\\max(VDD - V_{\\mathrm{tn}},VDD - \\left|V_{\\mathrm{tp}}\\right|)",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1404.2459999999999,
+          2509.152
+        ],
+        [
+          2133.66,
+          2509.152
+        ],
+        [
+          2133.66,
+          2604.84
+        ],
+        [
+          1404.2459999999999,
+          2604.84
+        ]
+      ],
+      "polygon_points": [
+        [
+          337.0190124511719,
+          602.1964721679688
+        ],
+        [
+          512.078369140625,
+          602.1964721679688
+        ],
+        [
+          512.078369140625,
+          625.16162109375
+        ],
+        [
+          337.0190124511719,
+          625.16162109375
+        ]
+      ],
+      "bbox_points": [
+        337.0190124511719,
+        602.1964721679688,
+        512.078369140625,
+        625.16162109375
+      ]
+    },
+    {
+      "id": "r0013",
+      "reading_order": 13,
+      "text": "\\min(VDD - V_{\\mathrm{tn}},VDD - \\left|V_{\\mathrm{tp}}\\right|)",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1411.6889999999999,
+          2615.4719999999998
+        ],
+        [
+          2138.622,
+          2615.4719999999998
+        ],
+        [
+          2138.622,
+          2711.16
+        ],
+        [
+          1411.6889999999999,
+          2711.16
+        ]
+      ],
+      "polygon_points": [
+        [
+          338.80535888671875,
+          627.7132568359375
+        ],
+        [
+          513.269287109375,
+          627.7132568359375
+        ],
+        [
+          513.269287109375,
+          650.6783447265625
+        ],
+        [
+          338.80535888671875,
+          650.6783447265625
+        ]
+      ],
+      "bbox_points": [
+        338.80535888671875,
+        627.7132568359375,
+        513.269287109375,
+        650.6783447265625
+      ]
+    },
+    {
+      "id": "r0014",
+      "reading_order": 14,
+      "text": "\\mathrm{VDD-rV_{in}}",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1793.763,
+          2718.248
+        ],
+        [
+          2136.141,
+          2718.248
+        ],
+        [
+          2136.141,
+          2789.128
+        ],
+        [
+          1793.763,
+          2789.128
+        ]
+      ],
+      "polygon_points": [
+        [
+          430.5030822753906,
+          652.3795166015625
+        ],
+        [
+          512.673828125,
+          652.3795166015625
+        ],
+        [
+          512.673828125,
+          669.3906860351562
+        ],
+        [
+          430.5030822753906,
+          669.3906860351562
+        ]
+      ],
+      "bbox_points": [
+        430.5030822753906,
+        652.3795166015625,
+        512.673828125,
+        669.3906860351562
+      ]
+    },
+    {
+      "id": "r0015",
+      "reading_order": 15,
+      "text": "VDD (f",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          1945.104,
+          2799.76
+        ],
+        [
+          2136.141,
+          2799.76
+        ],
+        [
+          2136.141,
+          2863.552
+        ],
+        [
+          1945.104,
+          2863.552
+        ]
+      ],
+      "polygon_points": [
+        [
+          466.824951171875,
+          671.9423828125
+        ],
+        [
+          512.673828125,
+          671.9423828125
+        ],
+        [
+          512.673828125,
+          687.25244140625
+        ],
+        [
+          466.824951171875,
+          687.25244140625
+        ]
+      ],
+      "bbox_points": [
+        466.824951171875,
+        671.9423828125,
+        512.673828125,
+        687.25244140625
+      ]
+    },
+    {
+      "id": "r0016",
+      "reading_order": 16,
+      "text": "Telegram Channel: @konkurcomputer",
+      "confidence": null,
+      "kind": "footer",
+      "polygon_pixels": [
+        [
+          171.18900000000002,
+          3455.4
+        ],
+        [
+          1089.159,
+          3455.4
+        ],
+        [
+          1089.159,
+          3515.648
+        ],
+        [
+          171.18900000000002,
+          3515.648
+        ]
+      ],
+      "polygon_points": [
+        [
+          41.085357666015625,
+          829.2959594726562
+        ],
+        [
+          261.3981628417969,
+          829.2959594726562
+        ],
+        [
+          261.3981628417969,
+          843.7554931640625
+        ],
+        [
+          41.085357666015625,
+          843.7554931640625
+        ]
+      ],
+      "bbox_points": [
+        41.085357666015625,
+        829.2959594726562,
+        261.3981628417969,
+        843.7554931640625
+      ]
+    },
+    {
+      "id": "r0017",
+      "reading_order": 17,
+      "text": "[www.konkurcomputer.ir]",
+      "confidence": null,
+      "kind": "footer",
+      "polygon_pixels": [
+        [
+          1252.905,
+          3455.4
+        ],
+        [
+          1793.763,
+          3455.4
+        ],
+        [
+          1793.763,
+          3519.192
+        ],
+        [
+          1252.905,
+          3519.192
+        ]
+      ],
+      "polygon_points": [
+        [
+          300.69720458984375,
+          829.2959594726562
+        ],
+        [
+          430.5030822753906,
+          829.2959594726562
+        ],
+        [
+          430.5030822753906,
+          844.6060180664062
+        ],
+        [
+          300.69720458984375,
+          844.6060180664062
+        ]
+      ],
+      "bbox_points": [
+        300.69720458984375,
+        829.2959594726562,
+        430.5030822753906,
+        844.6060180664062
+      ]
+    },
+    {
+      "id": "r0018",
+      "reading_order": 18,
+      "text": "pqols 1qsis konkurcomputer.ir",
+      "confidence": null,
+      "kind": "footer",
+      "polygon_pixels": [
+        [
+          1969.914,
+          3430.592
+        ],
+        [
+          2339.583,
+          3430.592
+        ],
+        [
+          2339.583,
+          3533.368
+        ],
+        [
+          1969.914,
+          3533.368
+        ]
+      ],
+      "polygon_points": [
+        [
+          472.7793273925781,
+          823.342041015625
+        ],
+        [
+          561.4999389648438,
+          823.342041015625
+        ],
+        [
+          561.4999389648438,
+          848.00830078125
+        ],
+        [
+          472.7793273925781,
+          848.00830078125
+        ]
+      ],
+      "bbox_points": [
+        472.7793273925781,
+        823.342041015625,
+        561.4999389648438,
+        848.00830078125
+      ]
+    }
+  ],
+  "accuracy_verified": false,
+  "answer_key_verified": false,
+  "configuration": {
+    "initialization_seconds": null,
+    "inference_including_initialization_seconds": 77.4494969000807,
+    "language": "engine_default",
+    "compatibility": {
+      "requested_language": "fa",
+      "explicit_language_parameter": false,
+      "basic_recognizer_arabic_script_characters": 0,
+      "note": "Default Basic pipeline diagnostic; not a configured Persian recognizer when explicit language selection is unavailable."
+    },
+    "tier": "basic",
+    "device": "cpu",
+    "model_source": "modelscope",
+    "cpu_threads_requested": 4,
+    "reading_order": "native MinerU block sequence, unverified"
+  },
+  "text": "135A\nP, G GeneratorC-Generator\n\\mathbf { P _ { i } } = \\mathbf { A _ { i } ^ { \\prime } } + \\mathbf { B _ { i } } . \\mathbf { A _ { i } }\n\\mathbf { G _ { i } } = \\mathbf { A _ { i } ^ { \\prime } }   \\mathbf { B _ { i } }\n\\mathbf{C}_{\\mathrm{o}}=\\mathbf{G}_{\\mathrm{o}}+\\mathbf{P}_{\\mathrm{o}} \\mathbf{C}_{\\mathrm{in}}\n\\begin{array} { r } { \\mathbf { C } _ { 1 } = \\mathbf { G } _ { 1 } + \\mathbf { P } _ { 1 } \\mathbf { G } _ { \\mathrm { o } } + \\mathbf { P } _ { 1 } \\mathbf { P } _ { \\mathrm { Y } } \\mathbf { C } _ { \\mathrm { i m } } } \\\\ { \\vdots } \\end{array}\nXOR Generator\n\\mathbf { S _ { i } } = \\mathbf { A _ { i } } \\oplus \\mathbf { B _ { i } } \\oplus \\mathbf { C _ { i - i } }\n\\mathbf { C _ { i } } = \\mathbf { G _ { i } } + \\mathbf { P _ { i } } \\mathbf { G _ { i - 1 } } + \\mathbf { P _ { i } } \\mathbf { P _ { i - 1 } } \\mathbf { G _ { i - 1 } } + \\ldots + \\prod _ { \\mathbf { i } = 1 } ^ { \\mathbf { n } } \\mathbf { P _ { i } } \\mathbf { C _ { i n } }\n0 9 0 0 0 0 1 9 0 0 1 0 0 1 0 0 1 9 0 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 1 0 0 1 0 1 0 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 1 0 1 0 1 1 0 1 0 1 1 0 1 0 1 1 0 1 1 0 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 0 1 1 1 0 1 1 0 1 1 1 0 1 1 1 0 1 1 1 0 1 1 1 0 1 1 1 1 0 1 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1\n\\cos 1 \\alpha + \\cos 1 \\alpha + \\sin \\alpha \\sin 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\alpha \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 1 \\cos 1 \\cos 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 \\cos 1 1 \\cos 1 1 \\cos 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 1 1 \\cos 1 1 \\cos 1 1 1 \\cos 1 1 1 1 \\cos 1 1 1 1 1 \\cos 1 1 1 1 \\cos 1 1 1 1 \\cos 1 1 1 1 1 1 1 \\cos 1 1 1 1 1 \\cos 1 1 1 1 1 1 1 1 \\cos 1 1\n3 9 ^ { 2 } \\times 3 9 ^ { 3 } \\times 3 7 ^ { 2 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 3 } \\times 3 9 ^ { 3 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 2 } \\times 3 7 ^ { 2 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 3 } \\times 2 4 9 ^ { 2 } \\times 3 7 ^ { 3 } \\times 3 9 ^ { 2 } \\times 3 9 \\times 3 7 \\times 3 9 \\times 3 2 \\times 4 7 ^ { 4 }\n\\max(VDD - V_{\\mathrm{tn}},VDD - \\left|V_{\\mathrm{tp}}\\right|)\n\\min(VDD - V_{\\mathrm{tn}},VDD - \\left|V_{\\mathrm{tp}}\\right|)\n\\mathrm{VDD-rV_{in}}\nVDD (f\nTelegram Channel: @konkurcomputer\n[www.konkurcomputer.ir]\npqols 1qsis konkurcomputer.ir",
+  "finished_at": "2026-11-05T06:23:36.390731+00:00",
+  "worker_wall_seconds": 77.93986229994334,
+  "worker_cpu_seconds": 267.796875,
+  "versions": {
+    "aiofiles": "25.1.0",
+    "aiosqlite": "0.22.1",
+    "annotated-doc": "0.0.5",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "beautifulsoup4": "4.15.0",
+    "brotli": "1.2.1",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "click": "8.5.0",
+    "cobble": "0.1.4",
+    "colorama": "0.4.6",
+    "cryptography": "50.0.2",
+    "distro": "1.9.0",
+    "docvortex": "0.6.13",
+    "et_xmlfile": "2.0.0",
+    "fastapi": "0.162.0",
+    "fastapi_offline": "1.7.7",
+    "filelock": "4.2.9",
+    "flatbuffers": "25.12.19",
+    "fonttools": "4.68.0",
+    "fsspec": "2026.9.0",
+    "ftfy": "6.3.1",
+    "gradio": "6.31.0",
+    "gradio_client": "2.7.2",
+    "groovy": "0.1.2",
+    "h11": "0.16.0",
+    "hf-gradio": "0.4.1",
+    "hf-xet": "1.8.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "httpx-retries": "0.6.0",
+    "huggingface_hub": "2.4.0",
+    "idna": "3.20",
+    "jieba": "0.42.1",
+    "Jinja2": "3.1.6",
+    "jiter": "0.18.0",
+    "json_repair": "0.64.5",
+    "konkur-ocr-eval": "0.1.0",
+    "latex2mathml": "3.81.1",
+    "loguru": "0.7.3",
+    "lxml": "6.1.3",
+    "mammoth": "1.13.0",
+    "markdown-it-py": "4.2.0",
+    "MarkupSafe": "3.0.4",
+    "mathml2omml": "0.0.2",
+    "mdurl": "0.1.2",
+    "metafile-render": "0.4.2",
+    "mineru": "4.1.7",
+    "mineru-llama-cpp": "0.2.0",
+    "mineru-magika": "1.0.3",
+    "mineru_vl_utils": "2.0.8",
+    "ml_dtypes": "0.6.0",
+    "modelscope": "1.40.2",
+    "modelscope-hub": "0.6.1",
+    "mpmath": "1.3.0",
+    "nh3": "0.3.7",
+    "numpy": "2.5.4",
+    "olefile": "0.47",
+    "onnx": "1.23.2",
+    "onnxruntime-directml": "1.24.4",
+    "openai": "2.54.0",
+    "openpyxl": "3.1.5",
+    "opentelemetry-api": "1.45.2",
+    "orjson": "3.13.0",
+    "packaging": "26.3",
+    "pandas": "3.1.1",
+    "pillow": "12.0.0",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pyclipper": "1.4.0",
+    "pycparser": "3.12",
+    "pydantic": "2.14.2",
+    "pydantic_core": "2.50.2",
+    "pydub": "0.25.1",
+    "Pygments": "2.21.0",
+    "pylatexenc": "2.11",
+    "PyMuPDF": "1.26.6",
+    "pypdf": "6.21.4",
+    "pypdfium2": "5.14.0",
+    "pypptx-with-oxml": "1.0.3",
+    "python-dateutil": "4.0.0",
+    "python-docx": "1.2.0",
+    "python-multipart": "0.0.33",
+    "pytz": "2026.6",
+    "PyYAML": "6.0.3",
+    "RapidFuzz": "3.14.6",
+    "reportlab": "5.1.0",
+    "requests": "2.34.2",
+    "resvg_py": "0.5.0",
+    "rich": "15.0.0",
+    "rl_accel": "0.9.1",
+    "safehttpx": "0.1.7",
+    "semantic-version": "2.10.0",
+    "setuptools": "84.2.1",
+    "shapely": "2.2.0",
+    "shellingham": "1.5.4",
+    "sniffio": "1.3.1",
+    "soupsieve": "4.0.1",
+    "starlette": "1.10.0",
+    "sympy": "1.14.0",
+    "tinycss2": "1.5.1",
+    "tokenizers": "0.23.3",
+    "tomlkit": "0.14.0",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typer": "0.27.3",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uvicorn": "0.54.0",
+    "watchfiles": "1.3.0",
+    "wcwidth": "0.9.4",
+    "webencodings": "0.6.1",
+    "win32_setctime": "1.2.1",
+    "xlsxwriter": "3.3.1",
+    "ziafont": "0.11",
+    "ziamath": "0.13"
+  },
+  "python_executable": "D:\\Test Engine\\benchmarks\\ocr_eval\\environments\\mineru\\.venv\\Scripts\\python.exe"
+}

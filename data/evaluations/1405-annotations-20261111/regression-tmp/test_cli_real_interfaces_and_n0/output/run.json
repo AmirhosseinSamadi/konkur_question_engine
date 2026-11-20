@@ -1,0 +1,52 @@
+{
+  "argv": [
+    "D:\\Test Engine\\.venv\\Scripts\\python.exe",
+    "-m",
+    "konkur.segmentation",
+    "--summary",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\summary.json",
+    "--pdf",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\source.pdf",
+    "--output",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\output"
+  ],
+  "cwd": "D:\\Test Engine",
+  "created_at": "2026-11-11T07:09:16.947353+00:00",
+  "python": "3.12.12 (main, Oct 28 2025, 14:15:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "stages": [
+    {
+      "stage": "normalize_and_verify_sources",
+      "wall_seconds": 0.0021756000351160765
+    },
+    {
+      "stage": "segment",
+      "wall_seconds": 0.0008046999573707581
+    },
+    {
+      "stage": "retain_source_evidence",
+      "wall_seconds": 0.03381019993685186
+    },
+    {
+      "stage": "evaluate",
+      "wall_seconds": 3.400025889277458e-06
+    }
+  ],
+  "wall_seconds": 0.07088160002604127,
+  "segmentation_inputs": [
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\summary.json",
+    "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_real_interfaces_and_n0\\source.pdf"
+  ],
+  "reference_used_only_after_segmentation": true,
+  "evaluation_reference": null,
+  "input_hashes_unchanged": true,
+  "review_status": "unreviewed",
+  "configuration": {
+    "algorithm": "geometry-label-abstention/v2",
+    "selected_pages": [
+      1
+    ],
+    "expected_numbers_used_only_for_diagnostics": null,
+    "region_text_ocr_model_unchanged": true
+  }
+}

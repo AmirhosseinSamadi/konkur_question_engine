@@ -1,0 +1,19 @@
+Title:           
+Creator:         Adobe Acrobat 11.0
+Producer:        PDF Annotator 10.0.0.1011 [A-PDF Watermark 4.7.6 ]
+CreationDate:    Mon Jun  8 08:53:30 2026 Iran Standard Time
+ModDate:         Thu Oct 29 12:22:49 2026 Iran Standard Time
+Custom Metadata: yes
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            AcroForm
+JavaScript:      no
+Pages:           27
+Encrypted:       no
+Page size:       595.276 x 850.394 pts
+Page rot:        0
+File size:       27543523 bytes
+Optimized:       no
+PDF version:     1.6

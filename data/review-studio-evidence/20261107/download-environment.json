@@ -1,0 +1,26 @@
+{
+  "observation_date": "2026-11-07",
+  "installed_chrome_version": "156.0.8078.80",
+  "observation_method": "Playwright CDP Network.responseReceived in the isolated installed-Chrome test; direct Python urllib comparison",
+  "observed_browser_response": {
+    "url": "http://127.0.0.1:18768/api/studio/exports/20261107T191153Z-35879ef218cb.zip",
+    "status": 204,
+    "statusText": "Intercepted by the IDM Advanced Integration",
+    "protocol": "http/1.0",
+    "headers": {
+      "Pragma": "no-cache",
+      "Cache-Control": "no-cache",
+      "Connection": "close"
+    }
+  },
+  "direct_local_http_response": {
+    "status": 200,
+    "bytes": 32742291,
+    "sha256": "0642b7d8d6bc2780b9b8d9522a21cfb9b2d6eb46eec6fa5e28c79691095564e1",
+    "matched_generated_zip": true
+  },
+  "browser_manager_settings_changed": false,
+  "range_advertisement_experiment": "did not fix interception; reverted",
+  "empty_blob_download_is_not_success": true,
+  "isolated_chromium_final_result": "Complete nonempty ZIP downloaded and matched to generated package; see browser-release/browser-results.json"
+}

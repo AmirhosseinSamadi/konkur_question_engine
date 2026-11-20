@@ -1,0 +1,9 @@
+{
+  "selection": "archive",
+  "field_mapping": "exam_code 1277, explicit computer engineering title -> ce; کارشناسی ارشد -> msc",
+  "inputs": {
+    "questions_1404.json": "b9f2fdccedb5a3a6ca9c127114f0553753252496303e8fbae4303b1de761ec3c",
+    "konkur1404_COMPLETE.zip": "0dde44554935e280972949653c46c33459acb570a0e3eae4ac1f9a603958607b"
+  },
+  "archive_member": "konkur_1404/questions_1404.json"
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "c36be13d-21f1-40ee-98dc-55f088da6978",
+  "page_number": 3,
+  "source_document_id": "b0aa8e90-4214-4d24-aece-f740fa2195ed",
+  "run_id": "c7310dcc-2eb9-483c-bfdd-b360741ca572",
+  "sha256": "c69d5772236a8c68ad011679c0256caf3d35572e21104310d45151cacc567094",
+  "raw_text": "",
+  "text_blocks": [],
+  "image_metadata": [
+    {
+      "number": 0,
+      "bbox": [
+        20.0,
+        20.0,
+        280.0,
+        380.0
+      ],
+      "transform": [
+        260.0,
+        0.0,
+        -0.0,
+        360.0,
+        20.0,
+        20.0
+      ],
+      "width": 16,
+      "height": 16,
+      "colorspace": 3,
+      "cs-name": "ICCBased(RGB,Artifex Software sRGB ICC Profile)",
+      "xres": 96,
+      "yres": 96,
+      "bpc": 8,
+      "size": 1081,
+      "has-mask": false,
+      "xref": 13,
+      "digest_md5": "431df6e02170b6aaa6f0d6097e6b5ac4"
+    }
+  ],
+  "geometry": {
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "unit": "point",
+    "points_per_inch": 72,
+    "rotation_degrees": 0,
+    "unrotated_bounds": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "crop_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "media_box": [
+      0.0,
+      0.0,
+      300.0,
+      400.0
+    ],
+    "rotation_matrix": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview_dpi": 72,
+    "vector_drawing_count": 0
+  },
+  "diagnostics": [
+    {
+      "code": "embedded_images",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Image content requires visual review."
+    },
+    {
+      "code": "ocr_candidate",
+      "stage": "inspection",
+      "severity": "review",
+      "message": "Sparse or absent text with images: candidate for future OCR/vision."
+    }
+  ],
+  "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_health_metadata_and_opena0\\storage\\runs\\c7310dcc-2eb9-483c-bfdd-b360741ca572\\page-0003.png",
+  "status": "review_required",
+  "database_omitted_fields": []
+}

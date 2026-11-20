@@ -1,0 +1,50 @@
+{
+  "software_and_draft_checks": "PASS",
+  "complete_reviewed_release": "BLOCKED",
+  "blocker": "Approved Q28 exponent differs from source PDF page 7; preserved for explicit reviewer correction",
+  "pytest": {
+    "passed": 105,
+    "skipped": 3,
+    "failures": 0,
+    "errors": 0
+  },
+  "browser_checks": {
+    "browser-acceptance": 132,
+    "content-regression": 11,
+    "render-regression": 27,
+    "studio-regression": 13
+  },
+  "browser_checks_total": 183,
+  "legacy_tests_passed": 11,
+  "preservation": {
+    "status": "PASS",
+    "immutable_file_hashes_checked": 188,
+    "prior_approved_records_preserved": 6,
+    "prior_review_events_preserved": 11,
+    "prior_content_states_preserved": 10,
+    "prior_content_events_preserved": 11,
+    "new_draft_reviews": 25,
+    "new_asset_events": 20,
+    "new_assets": 20,
+    "all_package_images": 21,
+    "all115_official_answers_preserved": true,
+    "prior_passages_and_q69_unchanged": true,
+    "idempotent_repeat_has_no_new_drafts": true,
+    "quality_summary": {
+      "content-complete": 69,
+      "human-review-required": 45,
+      "content-incomplete": 1
+    },
+    "reviewed_export_blocked": "Reviewed export requires complete source content",
+    "package_path": "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T163120Z-da95a32ef2e1.zip",
+    "package_sha256": "f6fa41f7d471bcc64efbfeccd491d0822e3f83b173614cdc5bf9574814e06fe7",
+    "human_review_tasks": 46
+  },
+  "package": {
+    "release_id": "content-20261108T163120Z-da95a32ef2e1",
+    "count": 115,
+    "package_path": "D:\\Test Engine\\data\\review-studio\\1404\\packages\\content-20261108T163120Z-da95a32ef2e1.zip",
+    "sha256": "f6fa41f7d471bcc64efbfeccd491d0822e3f83b173614cdc5bf9574814e06fe7"
+  },
+  "new_content_independently_approved": false
+}

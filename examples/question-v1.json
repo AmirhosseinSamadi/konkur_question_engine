@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "00000000-0000-4000-8000-000000000001",
+  "exam": {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "year": 1403,
+    "calendar": "solar_hijri",
+    "field": "computer_engineering",
+    "level": "msc",
+    "organizer": "synthetic_fixture",
+    "title": "مثال مصنوعی؛ آزمون رسمی نیست"
+  },
+  "booklet": {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "code": "synthetic-a",
+    "title": "دفترچه آزمایشی"
+  },
+  "question_number": 1,
+  "original_number": "۱",
+  "subject": {
+    "id": "00000000-0000-4000-8000-000000000004",
+    "code": "algorithms",
+    "name_fa": "طراحی الگوریتم",
+    "name_en": "Algorithms"
+  },
+  "topics": [],
+  "content_markdown": "مثال قراردادی مصنوعی: مقدار $\\sum_{i=1}^{2} i$ کدام است؟",
+  "options": [
+    {"position": 1, "original_label": "۱", "content_markdown": "$1$"},
+    {"position": 2, "original_label": "۲", "content_markdown": "$2$"},
+    {"position": 3, "original_label": "۳", "content_markdown": "$3$"},
+    {"position": 4, "original_label": "۴", "content_markdown": "$4$"}
+  ],
+  "media_assets": [],
+  "official_answer": {"status": "unmatched", "option_position": null},
+  "source_reference": {
+    "source_document_id": "00000000-0000-4000-8000-000000000005",
+    "extraction_run_id": "00000000-0000-4000-8000-000000000006",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "coordinate_system": "pymupdf_unrotated_points_top_left",
+    "pages": [{
+      "extraction_page_id": "00000000-0000-4000-8000-000000000007",
+      "page_number": 1,
+      "bbox": {"x0": 30, "y0": 40, "x1": 270, "y1": 180}
+    }]
+  },
+  "review": {"status": "pending", "reviewer": null, "reviewed_at": null},
+  "created_at": "2026-11-04T00:00:00Z"
+}

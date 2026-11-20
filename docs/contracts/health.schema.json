@@ -1,0 +1,33 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "unavailable"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "database": {
+      "enum": [
+        "ok",
+        "unavailable"
+      ],
+      "title": "Database",
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "database"
+  ],
+  "title": "HealthResponse",
+  "type": "object"
+}

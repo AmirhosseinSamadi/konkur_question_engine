@@ -1,0 +1,27 @@
+{
+  "validated_at": "2026-11-05T06:34:41.284999+00:00",
+  "source_sha256_and_mtime_unchanged": true,
+  "rendered_sample_hashes_unchanged": 10,
+  "production_files_unchanged": 23,
+  "successful_comparison_jobs": 15,
+  "validated_region_geometries": 988,
+  "validated_overlay_images": 15,
+  "local_report_links_checked": 48,
+  "accuracy_metrics": "not_scored: no independently verified references",
+  "test_counts": {
+    "benchmark-tests-final.xml": {
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "production-regression-tests.xml": {
+      "tests": 40,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3
+    }
+  },
+  "postgresql_preservation": "existing read-only comparison matches baseline",
+  "ruff": "check passed; benchmark format check passed (11 files)"
+}

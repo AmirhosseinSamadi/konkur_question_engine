@@ -1,0 +1,29 @@
+[
+  {
+    "field": "ce",
+    "level": "msc",
+    "year": 1404,
+    "booklet_type": "C",
+    "number": 2,
+    "course": null,
+    "chapter": null,
+    "text": "Is it true that the greenhouse ..............., the feared heating of the earth's atmosphere by burning coal and oil, is just another false alarm?\nBrowser acceptance draft\nLocal recovery check\nStale tab content retained",
+    "code": null,
+    "options": [
+      "effect",
+      "energy",
+      "force",
+      "warmth"
+    ],
+    "answer": [
+      1
+    ],
+    "key_status": "official",
+    "explanation": null,
+    "note": "Corrected against original scan; cloze/reading questions require their associated passage.",
+    "passage": null,
+    "lang": "english",
+    "images": [],
+    "authored": false
+  }
+]

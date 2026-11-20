@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "stored_review_records_and_history_unchanged": true,
+  "q112_text_options_official_answer_status_revision_unchanged": true,
+  "handoff_files_unchanged": 184,
+  "exchange_schema_and_production_api_unchanged": true,
+  "pytest": {
+    "tests": 66,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 3,
+    "passed": 63
+  },
+  "browser_checks_passed": 25,
+  "browser_widths": [
+    1600,
+    390
+  ],
+  "representative_questions": [
+    112,
+    31,
+    79,
+    43,
+    11,
+    2
+  ],
+  "code_fixture_is_synthetic": true,
+  "live_presentation_metadata_updated": true,
+  "live_url": "http://127.0.0.1:8765",
+  "record_changes_or_auto_verification": false
+}

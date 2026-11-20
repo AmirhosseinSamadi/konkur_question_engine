@@ -1,0 +1,153 @@
+{
+  "$defs": {
+    "BookletInput": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "maxLength": 80,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Code",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 300,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "title"
+      ],
+      "title": "BookletInput",
+      "type": "object"
+    },
+    "ExamInput": {
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "exclusiveMinimum": 0,
+          "title": "Year",
+          "type": "integer"
+        },
+        "calendar": {
+          "enum": [
+            "solar_hijri",
+            "gregorian"
+          ],
+          "title": "Calendar",
+          "type": "string"
+        },
+        "field": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Field",
+          "type": "string"
+        },
+        "level": {
+          "maxLength": 80,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Level",
+          "type": "string"
+        },
+        "organizer": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Organizer",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 300,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "year",
+        "calendar",
+        "field",
+        "level",
+        "organizer",
+        "title"
+      ],
+      "title": "ExamInput",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "exam": {
+      "$ref": "#/$defs/ExamInput"
+    },
+    "booklet": {
+      "$ref": "#/$defs/BookletInput"
+    },
+    "document_type": {
+      "enum": [
+        "question_booklet",
+        "answer_key",
+        "other"
+      ],
+      "title": "Document Type",
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 300,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Title",
+      "type": "string"
+    },
+    "publisher": {
+      "maxLength": 300,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Publisher",
+      "type": "string"
+    },
+    "source_url": {
+      "anyOf": [
+        {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Url"
+    },
+    "acquired_at": {
+      "format": "date-time",
+      "title": "Acquired At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "exam",
+    "booklet",
+    "document_type",
+    "title",
+    "publisher",
+    "acquired_at"
+  ],
+  "title": "SourceMetadata",
+  "type": "object"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "exam": {
+    "year": 1405,
+    "calendar": "solar_hijri",
+    "field": "computer_engineering",
+    "level": "msc",
+    "organizer": "sanjesh",
+    "title": "آزمون ورودی کارشناسی ارشد ناپیوسته ۱۴۰۵ — مهندسی کامپیوتر (۱۲۷۷)"
+  },
+  "booklet": {
+    "code": "135A",
+    "title": "دفترچه مهندسی کامپیوتر، کد کنترل 135A"
+  },
+  "document_type": "question_booklet",
+  "title": "Computer Engineering MSc 1405, 135A; bundled unverified answer-key page",
+  "publisher": "User-supplied copy; cover credits سازمان سنجش آموزش کشور; distribution unverified",
+  "source_url": null,
+  "acquired_at": "2026-11-05T05:39:35.109594Z"
+}

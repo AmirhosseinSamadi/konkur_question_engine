@@ -1,0 +1,191 @@
+[
+  {
+    "page_number": 1,
+    "review_basis": "full_preview",
+    "notes": "Cover: 1405, Computer Engineering 1277, control 135A; subject/range table and instructions visible; no native text.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 2,
+    "review_basis": "contact_sheet_screening",
+    "notes": "English vocabulary and cloze test plus Persian instructions; only distributor footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 3,
+    "review_basis": "contact_sheet_screening",
+    "notes": "English reading-comprehension passages and questions; passage continuation crosses page boundary; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 4,
+    "review_basis": "contact_sheet_screening",
+    "notes": "English passage continuation, questions, next passage; only footer extracted, not English exam prose.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 5,
+    "review_basis": "contact_sheet_screening",
+    "notes": "English passage continuation and questions; all passage/question/option text is raster-only in extraction.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 6,
+    "review_basis": "full_preview",
+    "notes": "Persian mathematics: complex notation, radicals, fractions, integrals and superscripts; none extracted; detailed preview inspected.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 7,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Multivariable/integral expressions and combinatorics; fractions and limits need spatial math recognition.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 8,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Probability/statistics: piecewise density and statistical expressions; mixed RTL/LTR structure; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 9,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Statistics, matrix notation, generating functions and logic; summation/parenthesis structure is image content.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 10,
+    "review_basis": "full_preview",
+    "notes": "Logic/counting and PDA state-transition diagram with labels; language superscripts; only footer extracted; detailed preview inspected.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 11,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Automata/decidability and signal/sequence formulas; bold Latin abbreviations inside Persian prose; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 12,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Signals, transfer-function/fraction expressions, plotted waveform, then algorithms; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 13,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Algorithms: recurrence relations, asymptotic notation, AVL/graph discussion; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 14,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Algorithms/probability expressions and SVM item; binomial/superscript layout; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 15,
+    "review_basis": "contact_sheet_screening",
+    "notes": "AI/search/learning material with Latin terms and complexity notation; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 16,
+    "review_basis": "contact_sheet_screening",
+    "notes": "State table and four state-diagram options, Boolean/NOR expressions; diagram labels remain in raster; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 17,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Carry-lookahead logic circuit and reset/state diagram; arrows, gate shapes and subscripts; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 18,
+    "review_basis": "contact_sheet_screening",
+    "notes": "LUT wiring, Mealy state diagram, layered architecture options; table/diagram relationships absent from extracted text.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 19,
+    "review_basis": "contact_sheet_screening",
+    "notes": "I/O, pipeline hazards, assembly-style instruction box, memory/cache expressions; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 20,
+    "review_basis": "full_preview",
+    "notes": "Large adder/block diagram, Boolean equations, CMOS transistor/capacitor figure; only footer extracted; detailed preview inspected.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 21,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Several transistor/logic schematics with labels and Boolean options; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 22,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Latch/transistor schematic followed by operating-system questions; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 23,
+    "review_basis": "full_preview",
+    "notes": "Code block, scheduling/queue diagram, memory and TCP question; neither code nor Persian text extracted; detailed preview inspected.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 24,
+    "review_basis": "contact_sheet_screening",
+    "notes": "DNS records, routing/prefix table and IP-address options; spatial table reading needed; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 25,
+    "review_basis": "contact_sheet_screening",
+    "notes": "TCP sequence information, ER/SQL/relational-algebra content; page dimensions differ slightly; native text empty.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 26,
+    "review_basis": "contact_sheet_screening",
+    "notes": "Database dependencies, keys/indexes and small relation tables; final question numbered 115 visible; only footer extracted.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  },
+  {
+    "page_number": 27,
+    "review_basis": "full_preview",
+    "notes": "Strong answer-key candidate: four numbered key-table groups covering 1-115; deletion/multi-option/special remarks; large watermark; no native text. Unverified.",
+    "human_verified_transcription": false,
+    "official_answer_verified": false
+  }
+]

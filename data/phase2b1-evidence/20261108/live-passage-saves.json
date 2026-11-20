@@ -1,0 +1,94 @@
+[
+  {
+    "before": {
+      "revision": 0,
+      "text": null,
+      "status": "draft",
+      "reviewer": "source artifact (not independently verified)",
+      "notes": "",
+      "updated_at": null,
+      "id": "1404-reading-passage-2",
+      "members": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "lang": "english",
+      "source_images": [
+        "source_images/pages/page_04.png",
+        "source_images/pages/page_05.png"
+      ]
+    },
+    "after": {
+      "notes": "Complete assistant draft visually compared to Q335C.pdf printed/PDF page 4 and immutable page_04.png. Underlined required retained. Curly double quotes around computers and Difference Engine retained. Printed grammar and historical claims retained, including path to the planet Mars. No adjacent Q13–20 text included. No unreadable words identified. Independent reviewer approval pending; do not treat as verified. See examples/review/1404-reading-2.provenance.json.",
+      "reviewer": "Phase 2B.1 assistant transcription (NOT independent approval)",
+      "revision": 1,
+      "status": "draft",
+      "text": "<b><i><u>PASSAGE 2:</u></i></b><br><br>\nThe first “computers” were ancient tools that were used to do addition, subtraction, multiplication, and division. Some early examples of this would be the ancient Chinese invention known as the abacus. These older tools were in a sense computers because they did what modern computers do: take information and turn it into logical operations. Logical operations are instructions that someone gives a computer and tells it what to do. Older tools still <u>required</u> humans to do things to make them work. But modern computers use power and can be programmed to do things automatically.<br><br>\nThe first computer, as we would think of one today, was created in 1823 by a man named Charles Babbage in England. Charles Babbage invented all the parts that are now used for a modern computer. He called the machine he was working on the “Difference Engine” but unfortunately he never finished it. Ten years later, another man named George Scheutz read about the “Difference Engine” and was excited about what Babbage had been working on. Together with his son Edward, Scheutz began to work on a smaller version. Twenty years later, by 1853, the father and son had constructed a machine that could process 15-digit numbers and calculate fourth-order differences. This was very advanced programming for a machine at that time. Their machine won a gold medal at the Exhibition of Paris in 1855, and later they sold it to the Dudley Observatory in Albany, New York. The Dudley Observatory later used it to calculate the path to the planet Mars.\n",
+      "updated_at": "2026-11-08T14:07:52.774889+00:00",
+      "id": "1404-reading-passage-2",
+      "members": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "lang": "english",
+      "source_images": [
+        "source_images/pages/page_04.png",
+        "source_images/pages/page_05.png"
+      ]
+    },
+    "utf8_sha256": "c7e4f5b71e9bf8632a0fd25440d1644009e931d19887ef97e9aa0477c63b12be",
+    "all_five_members_byte_identical": true
+  },
+  {
+    "before": {
+      "revision": 0,
+      "text": null,
+      "status": "draft",
+      "reviewer": "source artifact (not independently verified)",
+      "notes": "",
+      "updated_at": null,
+      "id": "1404-reading-passage-3",
+      "members": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "lang": "english",
+      "source_images": [
+        "source_images/pages/page_05.png",
+        "source_images/pages/page_06.png"
+      ]
+    },
+    "after": {
+      "notes": "Complete assistant draft visually compared to Q335C.pdf printed/PDF page 5 and immutable page_05.png. Insertion markers [1]–[4], Shor’s apostrophe, single quotes around deterministically disordered, and periods inside coherence time./fidelity. quotation marks retained. Printed error- at line end + correction joined as error-correction, preserving the hyphen. No adjacent Q18–25 text included. No unreadable words identified. Independent reviewer approval pending; do not treat as verified. See examples/review/1404-reading-3.provenance.json.",
+      "reviewer": "Phase 2B.1 assistant transcription (NOT independent approval)",
+      "revision": 1,
+      "status": "draft",
+      "text": "<b><i><u>PASSAGE 3:</u></i></b><br><br>\nQuantum computation is a field of much interest and activity. Much of the interest was stimulated by Shor’s discovery that there is a quantum computation algorithm for the integer factoring problem that is more efficient than any known classical algorithm. [1] This result has stimulated much work that represents steps in the long-term goal of physical construction of quantum computers. This includes work on quantum error-correction codes and physical models of quantum gates, quantum Hall systems, and nuclear magnetic resonance to carry out parallel quantum computation.<br><br>\nThe optimism about reaching the long-term goal that is implicit in this work is tempered by the work of Landauer. [2] As a critic, Landauer correctly points out the enormous obstacles in the path of construction of efficient quantum computers. These include effects of environmental noise with respect to which quantum computers are exquisitely sensitive, errors in constructing the Hamiltonian, and errors in constructing the initial state. As Landauer notes, these errors can cause unwanted reflections of the computational process that reduce the amplitude of the transmitted component that represents the completed computation. Work in which potential barriers causing reflection are introduced intentionally where the potential distribution is ‘deterministically disordered’, suggests that in some cases, these problems may be less severe than otherwise thought.<br><br>\nBuilding quantum computers is incredibly difficult. Many candidate qubit systems exist on the scale of single atoms, and the physicists, engineers, and materials scientists who are trying to execute quantum operations on these systems constantly deal with two competing requirements. [3] First, qubits need to be protected from the environment because it can destroy the delicate quantum states needed for computation. The longer a qubit survives in its desired state the longer its “coherence time.” From this perspective, isolation is prized. Second, however, for algorithm execution qubits need to be entangled, shuffled around physical architectures, and controllable on demand. The better these operations can be carried out the higher their “fidelity.” [4]\n",
+      "updated_at": "2026-11-08T14:07:53.183389+00:00",
+      "id": "1404-reading-passage-3",
+      "members": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "lang": "english",
+      "source_images": [
+        "source_images/pages/page_05.png",
+        "source_images/pages/page_06.png"
+      ]
+    },
+    "utf8_sha256": "29fc67ab2c6536397a22206abfd261c0e995df4be180fd13af99ac247785ef76",
+    "all_five_members_byte_identical": true
+  }
+]

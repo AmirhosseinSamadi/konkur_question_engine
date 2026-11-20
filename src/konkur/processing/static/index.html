@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>کنکور | دفترچه‌ها</title>
+  <link rel="stylesheet" href="/static/studio.css">
+  <link rel="stylesheet" href="/dashboard/dashboard.css">
+  <script defer src="/dashboard/dashboard.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/"><span class="brand-icon">ک</span><span>کنکور<small dir="ltr">QUESTION ENGINE</small></span></a>
+    <a class="button primary dashboard-link" href="#register">دفترچهٔ جدید</a>
+  </header>
+  <main class="dashboard">
+    <section class="overview">
+      <div><h1>دفترچه‌های آزمون</h1><p>پردازش PDF، بازبینی سؤال‌ها و دریافت بستهٔ پیش‌نویس</p></div>
+      <div id="stats" class="metrics" aria-label="خلاصه دفترچه‌ها"></div>
+    </section>
+    <div class="dashboard-grid">
+      <section class="exam-list" aria-labelledby="jobs-title">
+        <div class="section-heading"><h2 id="jobs-title">پردازش و بازبینی</h2><span id="connection" role="status">در حال اتصال</span></div>
+        <div id="jobs" class="job-list" aria-live="polite"></div>
+        <section id="legacy-panel" class="legacy" hidden><h2>کارگاه‌های قبلی</h2><p>نسخهٔ مرور سوابق</p><div id="legacy"></div></section>
+      </section>
+      <section id="register" class="dashboard-card" aria-labelledby="register-title">
+        <h2 id="register-title">افزودن دفترچه</h2>
+        <form id="exam-form">
+          <label class="drop" id="drop" for="pdf"><strong>PDF دفترچه را بکشید یا انتخاب کنید</strong><span id="filename">فقط PDF</span><input id="pdf" type="file" accept=".pdf,application/pdf"></label>
+          <div class="form-grid">
+            <label>رشته<select id="field"><option value="ce">مهندسی کامپیوتر</option><option value="cs">علوم کامپیوتر</option><option value="it">فناوری اطلاعات</option></select></label>
+            <label>مقطع<select id="level"><option value="msc">کارشناسی ارشد</option><option value="phd">دکتری</option></select></label>
+            <label>سال شمسی<input id="year" type="number" min="1000" max="9999" required placeholder="۱۴۰۵"></label>
+            <label>نوع دفترچه<input id="booklet" type="text" required maxlength="1" pattern="[A-Za-z]" dir="ltr" placeholder="A"></label>
+          </div>
+          <label>صفحات سؤال‌ها <input id="pages" dir="ltr" placeholder="2-26"><span class="hint">در حالت خالی، همهٔ صفحات به‌جز صفحات کلید پردازش می‌شوند.</span></label>
+          <details><summary>پاسخنامهٔ رسمی، اختیاری</summary>
+            <label>PDF جداگانه<input id="key" type="file" accept=".pdf,application/pdf"></label>
+            <label>صفحات کلید<input id="key-pages" dir="ltr" placeholder="27"><span class="hint">برای کلید داخل دفترچه، فقط شمارهٔ صفحات را وارد کنید. برای PDF جدا، حالت خالی یعنی همهٔ صفحات فایل کلید.</span></label>
+          </details>
+          <label class="check"><input id="vision" type="checkbox" disabled> رونویسی علمی با سرویس تصویری پیکربندی‌شده</label>
+          <p class="hint" id="vision-info"></p>
+          <button id="submit-exam" class="button primary" type="submit">بارگذاری و شروع پردازش</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

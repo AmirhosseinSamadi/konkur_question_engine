@@ -1,0 +1,42 @@
+{
+  "host": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_cpu": 8,
+  "physical_cpu": 4,
+  "ram_total_bytes": 16952647680,
+  "ram_available_at_first_inspection_bytes": 2931511296,
+  "ram_available_now_bytes": 2620485632,
+  "d_free_before_install_bytes": 291110895616,
+  "c_free_before_install_bytes": 80453582848,
+  "gpu": "name, compute_cap, driver_version, memory.total [MiB], memory.free [MiB]\nNVIDIA GeForce RTX 3050 Laptop GPU, 8.6, 566.26, 4096 MiB, 3965 MiB",
+  "driver_reported_max_cuda": "12.7",
+  "first_gpu_free_MiB": 3965,
+  "inspect_time": 1795162473.959713,
+  "environments": {
+    ".venv/Scripts/python.exe": [
+      "3.12.12",
+      {}
+    ],
+    "benchmarks/ocr_eval/environments/paddle/.venv/Scripts/python.exe": [
+      "3.12.12",
+      {
+        "paddleocr": "3.7.0",
+        "paddlepaddle": "3.3.1",
+        "paddlex": "3.7.2"
+      }
+    ],
+    "benchmarks/ocr_eval/environments/mineru/.venv/Scripts/python.exe": [
+      "3.12.12",
+      {}
+    ],
+    "D:/PersianASR/.venv312/Scripts/python.exe": [
+      "3.12.14",
+      {
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.6"
+      }
+    ]
+  },
+  "native_inference_engine": "PaddleOCR-VL model card: Transformers element recognition on official PyTorch Windows cu126 build",
+  "model_cache_search": "Project benchmarks, uv caches, user HF/Paddle/modelscope caches and PersianASR: found PP-OCRv5 and MinerU weights and VL templates, no cached VL-1.6 weights."
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>کارگاه بازبینی | Konkur</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/studio.css">
+  <script defer src="/static/math-config.js"></script>
+  <script defer src="/static/vendor/tex-svg.js"></script>
+  <script defer src="/static/preview.js"></script>
+  <script defer src="/static/content-studio.js"></script>
+  <script defer src="/static/studio.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="کارگاه بازبینی کنکور"><span class="brand-icon">ک</span><span>کارگاه بازبینی<small dir="ltr">KONKUR · REVIEW STUDIO</small></span></a>
+    <div class="top-meta" id="workspace-meta">فضای محلی</div>
+    <button id="export-open" class="button outline">خروجی بستهٔ بازبینی‌شده ↗</button>
+  </header>
+  <div class="shell">
+    <main id="main" dir="rtl">
+      <div class="workspace-title"><div><span class="eyebrow">بازبینی از روی سند اصلی</span><h1 id="question-title">در حال بارگذاری…</h1><p id="question-meta"></p></div>
+        <div class="navigation"><button id="previous" class="icon-button" title="سؤال قبلی" aria-label="سؤال قبلی">→</button><button id="next" class="icon-button" title="سؤال بعدی" aria-label="سؤال بعدی">←</button><button id="next-unreviewed" class="button outline">بعدیِ بازبینی‌نشده</button></div>
+      </div>
+      <div id="fatal" class="notice error" hidden></div>
+      <div id="recovery" class="notice recovery" hidden><strong>نسخهٔ محلی ذخیره‌نشده پیدا شد.</strong><p id="recovery-message"></p><button id="restore" class="button">بازیابی تغییرات</button> <button id="discard" class="button outline">حذف نسخهٔ محلی و بارگیری سرور</button></div>
+      <div id="conflict-panel" class="notice recovery" hidden><strong>تعارض نسخه؛ هیچ تغییری دور ریخته نشده است.</strong><p>نسخهٔ تازهٔ سرور را با ویرایش‌های سمت راست مقایسه کنید. اعمال نسخهٔ محلی یک پیش‌نویس جدید می‌سازد.</p><button id="compare-server" class="button outline">نمایش نسخهٔ تازهٔ سرور</button><details id="conflict-details" hidden><summary>رکورد سرور برای مقایسه</summary><pre id="conflict-server" dir="ltr"></pre></details><button id="rebase-local" class="button" hidden>مقایسه کردم؛ تغییرات محلی را به‌عنوان پیش‌نویس اعمال کن</button></div>
+      <div id="flags" class="notice warning" hidden></div>
+      <div id="content-completeness" class="notice" role="status"></div>
+      <div class="review-grid">
+        <section class="panel source-panel" dir="rtl" aria-label="تصویر اصلی سؤال">
+          <div class="panel-heading"><h2>تصویر اصلی</h2><button id="crop-open" class="button outline">برش شکل ✂</button><a id="image-open" target="_blank" rel="noopener" class="subtle-link">باز کردن ↗</a></div>
+          <div class="image-tools"><span id="source-page"></span><label>بزرگ‌نمایی <input id="zoom" type="range" min="100" max="250" value="100" step="25"><output id="zoom-value">۱۰۰٪</output></label></div>
+          <div class="image-viewport" dir="ltr"><img id="source-image" alt="تصویر اصلی سؤال از اسکن دفترچه"></div>
+          <div id="contexts" class="contexts"></div>
+          <p class="source-caption">اصل تصویر و رکورد استخراج‌شده دست‌نخورده می‌مانند.</p>
+        </section>
+        <section class="panel editor-panel" dir="rtl" aria-label="ویرایش داده‌های سؤال">
+          <div class="panel-heading"><div class="tabs" role="tablist" aria-label="نمای سؤال"><button role="tab" aria-selected="true" data-tab="edit">ویرایش</button><button role="tab" aria-selected="false" data-tab="preview">پیش‌نمایش</button><button role="tab" aria-selected="false" data-tab="original">اصل رکورد</button><button role="tab" aria-selected="false" data-tab="history">تاریخچه</button></div><span id="review-status" class="badge"></span></div>
+          <div class="reviewer-row"><label for="reviewer">نام بازبین</label><input id="reviewer" autocomplete="name" placeholder="نام شما برای ثبت تاریخچه"><span id="save-status" role="status" aria-live="polite">آماده</span></div>
+          <div id="validation" class="notice error" hidden></div>
+          <div id="tab-edit" class="tab-content">
+            <label id="candidate-number-row" class="field" hidden>شمارهٔ چاپ‌شدهٔ سؤال (نامشخص = خالی)<input id="candidate-number" type="number" step="1" dir="ltr"><span class="field-hint">شناسهٔ کاندید مستقل است؛ شماره را فقط با مشاهدهٔ منبع اصلاح کنید.</span></label>
+            <label class="field">صورت سؤال<textarea id="text" rows="6" dir="auto" spellcheck="false"></textarea></label>
+            <p class="field-hint" dir="rtl">ریاضی: <bdi dir="ltr">\(x^2\)</bdi> یا <bdi dir="ltr">\[...\]</bdi> · متن اصلی با چهار گزینه مقایسه شود.</p>
+            <fieldset class="options" id="legacy-options"><legend>گزینه‌ها <span>دقیقاً چهار گزینه</span></legend><label><span>۱</span><textarea id="option-1" rows="2" dir="auto" aria-label="گزینه ۱"></textarea></label><label><span>۲</span><textarea id="option-2" rows="2" dir="auto" aria-label="گزینه ۲"></textarea></label><label><span>۳</span><textarea id="option-3" rows="2" dir="auto" aria-label="گزینه ۳"></textarea></label><label><span>۴</span><textarea id="option-4" rows="2" dir="auto" aria-label="گزینه ۴"></textarea></label></fieldset>
+            <fieldset id="candidate-options" class="options" hidden><legend>گزینه‌های مشاهده‌شده</legend><p class="field-hint">گزینهٔ مفقود ساخته نمی‌شود. جایگاه هر گزینه را با منبع مقایسه کنید.</p><div id="candidate-option-rows"></div><button id="candidate-option-add" class="button outline">افزودن گزینه با بازبینی منبع</button></fieldset>
+            <div class="two-fields"><label class="field">پاسخ کلیدِ تحویلی<input id="answer" readonly aria-describedby="key-help"></label><label class="field">وضعیت کلید<select id="key_status"><option value="official">رسمیِ تحویلی</option><option value="conflict">تعارض با کلید</option></select></label></div>
+            <p id="key-help" class="field-hint">کلید تحویلی حفظ می‌شود. اختلاف محاسبه را در یادداشت ثبت کنید؛ تأیید بازبینی، احراز اصالت کلید نیست.</p>
+            <details id="managed-key" hidden>
+              <summary>تطبیق پاسخنامه با شمارهٔ چاپی</summary>
+              <a id="key-source-link" target="_blank" rel="noopener">دریافت PDF پاسخنامه</a>
+              <label class="field">صفحهٔ کلید<select id="key-page"></select></label>
+              <a id="key-page-link" target="_blank" rel="noopener">مشاهدهٔ تصویر صفحه با بزرگ‌نمایی</a>
+              <p id="key-observations" class="field-hint"></p>
+              <label class="field">عبارت دقیق خانهٔ کلید<input id="key-literal" maxlength="500" dir="auto"></label>
+              <button id="key-observe" class="button outline">ذخیرهٔ خوانش تأییدنشده</button>
+              <label class="field">گزینه‌های چاپ‌شده<input id="key-choice" placeholder="1, 3" dir="ltr"></label>
+              <label class="field">شاهد و یادداشت تطبیق<textarea id="key-notes" rows="2"></textarea></label>
+              <label class="checkbox-row"><input type="checkbox" id="key-confirmed">شماره، نوع دفترچه و پاسخ چاپ‌شده را از PDF بررسی کردم.</label>
+              <label class="checkbox-row"><input type="checkbox" id="key-official">اصالت منبع رسمی را بررسی کردم.</label>
+              <label class="checkbox-row"><input type="checkbox" id="key-withdrawn">حذف سؤال صریحاً در منبع ثبت شده است.</label>
+              <p class="field-hint">برای خانهٔ ناخوانا، مشروط یا دارای تأثیر مثبت، فقط خوانش تأییدنشده ذخیره کنید.</p>
+              <button id="key-save" class="button outline">ثبت تطبیق کلید</button>
+              <div id="key-state" role="status"></div>
+            </details>
+            <details id="scientific-reading" hidden>
+              <summary>رونویسی تصویری برای مقایسه</summary>
+              <p class="field-hint">متن فعلی و خوانش تصویری را با منبع بسنجید. انتقال هر فیلد، یک ویرایش پیش‌نویس است.</p>
+              <div id="scientific-fields" class="rendered"></div>
+            </details>
+            <details id="content-tools"><summary>تصاویر محتوا و متن مشترک · قرارداد جدید</summary>
+              <div id="content-status" class="field-hint" role="status"></div>
+              <div class="two-fields"><label class="field">درس (slug، در صورت مشخص بودن)<input id="content-course" dir="ltr" placeholder="نامشخص = خالی"></label><label class="field">زبان<select id="content-lang"><option value="">فارسی / مشخص نشده</option><option value="english">English</option></select></label></div>
+              <p id="content-identity" class="field-hint"></p><button id="content-meta-save" class="button outline">ذخیره اطلاعات قرارداد</button>
+              <div id="content-recovery" class="notice recovery" hidden><p>نسخهٔ محلی اطلاعات قرارداد موجود است. اطلاعات سرور را مقایسه کنید و سپس بازیابی یا حذف کنید.</p><button id="content-restore" class="button outline">بازیابی محلی به‌عنوان پیش‌نویس</button><button id="content-discard" class="button outline">حذف نسخه محلی</button></div>
+              <h3 class="content-heading">شکل‌های محتوایی</h3><p class="field-hint">برش فقط برای شکل واقعی است؛ فرمول را با MathJax و جدول را با HTML ثبت کنید. درج در محل مکان‌نما در صورت سؤال.</p><div id="content-assets"></div><button id="crop-open-editor" class="button outline">انتخاب و برش شکل از منبع</button>
+              <section id="passage-editor" hidden><h3 id="passage-heading" class="content-heading"></h3><div id="passage-sources"></div>
+                <p class="field-hint">یک متن مرجع برای همهٔ اعضای این گروه. ذخیرهٔ پیش‌نویس به معنای تأیید رونویسی نیست.</p>
+                <div class="format-tools"><button data-passage-tag="b">Bold</button><button data-passage-tag="i">Italic</button><button data-passage-tag="u">Underline</button><button id="passage-paragraph">Paragraph ↵</button></div>
+                <textarea id="passage-text" dir="ltr" rows="12" aria-label="متن مشترک گروه" spellcheck="false"></textarea>
+                <label class="field">یادداشت منشأ / بازبین<textarea id="passage-notes" rows="2" dir="auto"></textarea></label>
+                <div id="passage-status" role="status" class="field-hint"></div>
+                <div id="passage-recovery" class="notice recovery" hidden><p>نسخهٔ محلی متن مشترک موجود است. با نسخهٔ سرور مقایسه کنید؛ بازیابی آن یک پیش‌نویس است.</p><pre id="passage-server" dir="ltr"></pre><button id="passage-restore" class="button outline">بازیابی متن محلی روی نسخهٔ سرور</button><button id="passage-discard" class="button outline">حذف نسخه محلی</button></div>
+                <div class="content-actions"><button id="passage-save" class="button outline">ذخیره پیش‌نویس مشترک</button><button id="passage-preview" class="button outline">پیش‌نمایش متن</button><button id="passage-verify" class="button quiet">تأیید صریح رونویسی</button></div>
+                <div id="passage-local-preview" class="rendered" hidden></div>
+              </section>
+            </details>
+            <details id="additional"><summary>کد، توضیح، فصل و متن مشترک</summary>
+              <label class="field">کد (در صورت وجود)<textarea id="code" rows="4" dir="ltr" spellcheck="false"></textarea></label>
+              <label class="field">توضیح پاسخ<textarea id="explanation" rows="3" dir="auto"></textarea></label>
+              <label class="field">فصل (اختیاری)<input id="chapter" dir="ltr" placeholder="course/c1"></label>
+              <label class="field">ارجاع قدیمی متن/تصویر مشترک (متن گروه در ویرایشگر مشترک ثبت می‌شود)<textarea id="ctx" rows="3" dir="auto"></textarea></label>
+            </details>
+            <label class="field">یادداشت همراه خروجی<textarea id="note" rows="3" dir="auto"></textarea></label>
+            <label class="field">یادداشت بازبین <span class="field-hint">فقط در سوابق بازبینی</span><textarea id="reviewer_notes" rows="3" dir="auto" placeholder="موارد بررسی‌شده و دلیل تصمیم"></textarea></label>
+            <label id="ack-row" class="checkbox-row" hidden><input type="checkbox" id="acknowledged_flags">موارد علامت‌دار و تصاویر وابسته را بررسی کرده‌ام؛ هشدارها در سابقه باقی می‌مانند.</label>
+          </div>
+          <div id="tab-preview" class="tab-content rendered" hidden></div>
+          <div id="tab-original" class="tab-content" hidden><p class="field-hint">رکورد استخراج‌شده، فقط‌خواندنی</p><pre id="original-record" dir="ltr"></pre></div>
+          <div id="tab-history" class="tab-content" hidden></div>
+          <footer class="editor-footer"><button id="save-draft" class="button outline">ذخیرهٔ پیش‌نویس</button><button id="needs-review" class="button quiet">نیازمند بازبینی</button><button id="verify" class="button primary">تأیید بازبینی ✓</button></footer>
+        </section>
+      </div>
+      <p class="keyboard-hint">میان‌برها: <bdi>Ctrl + S</bdi> ذخیره · <bdi>Alt + ← / →</bdi> جابه‌جایی · <bdi>Alt + N</bdi> بعدیِ بازبینی‌نشده · ذخیرهٔ خودکار با نام بازبین</p>
+    </main>
+    <aside class="sidebar" dir="rtl" aria-label="فهرست سؤال‌ها">
+      <div class="sidebar-top"><div class="sidebar-title"><h2>سؤال‌های دفترچه</h2><span id="total-count" class="count">…</span></div><div class="progress-label"><span>پیشرفت بازبینی</span><strong id="progress-label">…</strong></div><progress id="progress" value="0" max="1"></progress>
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="جست‌وجوی متن یا شماره" aria-label="جست‌وجوی متن یا شماره"></label>
+      <div class="filter-row"><select id="status-filter" aria-label="فیلتر وضعیت"><option value="all">همهٔ وضعیت‌ها</option><option value="unreviewed">بازبینی‌نشده</option><option value="draft">پیش‌نویس</option><option value="needs_review">نیازمند بازبینی</option><option value="verified">تأییدشده</option></select><select id="year-filter" aria-label="سال"><option value="1404">۱۴۰۴</option></select></div>
+      <select id="subject-filter" aria-label="درس"><option value="">همهٔ درس‌ها</option></select>
+      <select id="completeness-filter" aria-label="کامل بودن محتوا"><option value="all">همهٔ وضعیت‌های محتوا</option><option value="content-complete">اجزای محتوا موجود</option><option value="content-incomplete">محتوای ناقص</option><option value="human-review-required">نیازمند بازبینی انسانی</option></select>
+      <select id="visual-filter" aria-label="نوع بازبینی محتوا"><option value="">همهٔ انواع بازبینی</option><option value="visual">بررسی شکل و مدار</option><option value="table">بررسی جدول</option><option value="formula">بررسی فرمول</option><option value="structured">بررسی کد و دنباله</option></select>
+      <label class="checkbox-row flag-filter"><input id="flag-filter" type="checkbox">فقط سؤال‌های علامت‌دار</label><label id="risk-row" class="checkbox-row flag-filter" hidden><input type="checkbox" id="risk-filter">فقط هشدارهای پرخطر</label><div id="list-count" class="field-hint"></div></div>
+      <nav id="question-list" aria-label="انتخاب سؤال"></nav>
+      <div class="sidebar-bottom"><span class="local-dot"></span> دادهٔ اصلی محفوظ است <small>بازبینی محتوا با اعتبارسنجی ساختاری متفاوت است.</small></div>
+    </aside>
+  </div>
+  <dialog id="crop-dialog" dir="rtl"><form method="dialog"><button class="dialog-close icon-button" aria-label="بستن برش">×</button></form><h2>برش شکل از تصویر اصلی</h2><p class="field-hint">منبع تغییر نمی‌کند. برای انتخاب بکشید؛ گوشه‌ها را جابه‌جا کنید یا مختصات را تنظیم کنید. خروجی PNG با عرض حداکثر ۱۲۰۰ پیکسل.</p><select id="crop-source" aria-label="منبع برش"></select><div class="crop-grid"><div class="crop-canvas-wrap" dir="ltr"><canvas id="crop-canvas" aria-label="انتخاب ناحیه برش"></canvas></div><div><div class="crop-coordinates" dir="ltr"><label>X<input id="crop-x" type="number" min="0" value="0"></label><label>Y<input id="crop-y" type="number" min="0" value="0"></label><label>Width<input id="crop-width" type="number" min="1" value="1"></label><label>Height<input id="crop-height" type="number" min="1" value="1"></label></div><canvas id="crop-preview" aria-label="پیش‌نمایش برش"></canvas><label class="field">متن جایگزین فارسی (در سوابق محتوا)<input id="crop-alt" placeholder="توصیف شکل بدون تفسیر پاسخ"></label><label class="checkbox-row"><input id="crop-figure-confirm" type="checkbox">ناحیه انتخاب‌شده یک شکل است؛ نه فرمول یا جدول.</label><button id="crop-save" class="button primary">ذخیره شکل و درج در صورت سؤال</button><div id="crop-status" class="field-hint" role="status"></div></div></div></dialog>
+  <dialog id="export-dialog" dir="rtl"><form method="dialog"><button class="dialog-close icon-button" aria-label="بستن">×</button></form><span class="eyebrow">تحویل نسخه‌دار · CONTENT_STANDARD</span><h2>ساخت بستهٔ خروجی</h2><p>خروجی مطابق قرارداد جدید است. اعتبارسنجی ساختاری با تأیید محتوا و انتشار متفاوت است.</p><label class="field">دامنهٔ خروجی<select id="export-mode"><option value="reviewed">فقط سؤال‌های تأییدشدهٔ فعلی</option><option value="draft">پیش‌نویس همهٔ ۱۱۵ سؤال (بدون تأیید خودکار)</option><option value="complete">کل ۱۱۵ سؤال با تأیید محتوای فعلی</option></select></label><p class="field-hint">طبق D-12، سؤال با explanation: null برای ورود به‌صورت draft معتبر است و منتشر نمی‌شود. بسته شامل منشأ، تصاویر و گزارش اعتبارسنجی است.</p><button id="export-run" class="button primary">ساخت و اعتبارسنجی بسته</button><div id="export-result" role="status"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "schema_version": "segmentation-reference/1",
+  "source_sha256": "260fc3ab5cec047c3d98828c0613f37177360e95437f03a05142cfe3697b5922",
+  "verified": false,
+  "independent_of_ocr": false,
+  "reviewer": null,
+  "verified_at": null,
+  "scope": "complete_selected_pages",
+  "pages": [
+    1
+  ],
+  "questions": [],
+  "instructions": "Annotate original source independently. Each question: number, spans[{page,bbox_points}], options[{position,spans}], optional reading_order_region_ids. Include every question on selected pages. Never copy predictions as truth."
+}

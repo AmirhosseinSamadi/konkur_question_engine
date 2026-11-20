@@ -1,0 +1,431 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.1.7"
+    },
+    "document": {}
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "ocr"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 893.1599731445312,
+          "height_pt": 1275.8399658203125
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.119,
+            0.066,
+            0.183,
+            0.08
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.474,
+            0.065,
+            0.523,
+            0.08
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "135A"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.702,
+            0.066,
+            0.909,
+            0.083
+          ],
+          "content": []
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.383,
+            0.099,
+            0.91,
+            0.117
+          ],
+          "content": "\\because ( \\sin \\omega t \\cos ^ { \\alpha } \\omega t \\cos \\omega t ) \\rightarrow \\cos \\omega t \\sin ^ { \\alpha } \\omega \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega \\omega t \\cos \\omega t \\cos \\omega \\omega t \\cos \\omega \\omega t \\cos \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.397,
+            0.137,
+            0.909,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "max{|z−w|:z = ) ,wf = −, z,w ∈ C}  −9 "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt { Y }"
+            },
+            {
+              "type": "text",
+              "content": " () "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt { Y }"
+            },
+            {
+              "type": "text",
+              "content": " (r "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{\\Delta}"
+            },
+            {
+              "type": "text",
+              "content": " ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\sqrt{9}"
+            },
+            {
+              "type": "text",
+              "content": " (f"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.303,
+            0.262,
+            0.909,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\alpha \\cos \\cos \\cos \\alpha \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos"
+            },
+            {
+              "type": "text",
+              "content": " -rV ∅(1 "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb { Z }"
+            },
+            {
+              "type": "text",
+              "content": " ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{R} - \\mathbb{Q}"
+            },
+            {
+              "type": "text",
+              "content": " ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{R} - \\mathbb{Z}"
+            },
+            {
+              "type": "text",
+              "content": " (f"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.37,
+            0.909,
+            0.407
+          ],
+          "content": "\\max \\{ \\rho \\log x, \\left[ -\\tau \\sqrt{\\tau}, \\tau \\sqrt{\\tau} \\right] \\rho \\} \\log y = \\frac{A}{x^{\\tau}+\\tau}, x^{\\tau} = \\tau y \\log \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.698,
+            0.409,
+            0.86,
+            0.444
+          ],
+          "content": "\\frac { \\frac { r } { r } \\pi } { r } + r ( \\sqrt { r } + \\frac { r } { r } ) ( 1"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.698,
+            0.446,
+            0.86,
+            0.482
+          ],
+          "content": "\\frac { r \\pi } { r } + r ( \\sqrt { r } - \\frac { r } { r } ) ( r"
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.722,
+            0.484,
+            0.86,
+            0.52
+          ],
+          "content": "\\frac { \\Delta \\pi } { \\rho } + \\sqrt { r } + \\frac { r } { r } \\sigma"
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.722,
+            0.522,
+            0.86,
+            0.557
+          ],
+          "content": "\\frac { \\Delta \\pi } { \\rho } + \\sqrt { r } - \\frac { r } { r } ( r )"
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.441,
+            0.559,
+            0.909,
+            0.595
+          ],
+          "content": "\\int_{0}^{x} F(x)   dx \\int_{0}^{x} \\left[ \\int_{0}^{x} f(t)   dt \\right]_{x}^{x} f(t)   dt = \\int_{0}^{x} e^{t^{2}}   dt \\int_{0}^{x} f(t)   dt"
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.787,
+            0.597,
+            0.86,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{j} - \\mathbf{e}^{\\mathbf{j}^*}"
+            },
+            {
+              "type": "text",
+              "content": " (1"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.79,
+            0.622,
+            0.86,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\frac{1 - \\mathrm{e}}{Y}"
+            },
+            {
+              "type": "text",
+              "content": " (r"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.789,
+            0.66,
+            0.86,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\frac{e - \\gamma}{\\gamma}"
+            },
+            {
+              "type": "text",
+              "content": " (r"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.784,
+            0.697,
+            0.861,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{e}^{\\nmid} - 1"
+            },
+            {
+              "type": "text",
+              "content": " (f"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.093,
+            0.723,
+            0.909,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{x}+\\mathrm{y}+\\mathrm{z}=1,\\mathrm{~y}^{\\mathrm{T}}+\\mathrm{y}^{\\mathrm{T}}+\\mathrm{z}^{\\mathrm{T}}=1,\\mathrm{~y}^{\\mathrm{i}}\\mathrm{a}\\mathrm{a}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{a}\\mathrm{z}\\mathrm{a}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{z}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{x}{z}\\mathrm{x}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{x}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}{x}{x}\\mathrm{y}{\\mathrm{z}{z}}\\mathrm{\\mathrm{z}{y}}\\mathrm{\\mathrm{z}"
+            },
+            {
+              "type": "text",
+              "content": " - "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\rho \\cos 1 \\rho \\cos"
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\dot { 2 } 0"
+            },
+            {
+              "type": "text",
+              "content": " C "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma - \\frac { 1 } { \\sqrt { \\gamma } }"
+            },
+            {
+              "type": "text",
+              "content": " ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "Y - \\frac { Y } { \\sqrt { Y } }"
+            },
+            {
+              "type": "text",
+              "content": " ("
+            },
+            {
+              "type": "equation_inline",
+              "content": "r - \\frac { r } { \\sqrt { r } }"
+            },
+            {
+              "type": "text",
+              "content": " (r"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 17,
+          "bbox": [
+            0.069,
+            0.975,
+            0.439,
+            0.992
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Telegram Channel: @konkurcomputer"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 18,
+          "bbox": [
+            0.505,
+            0.976,
+            0.724,
+            0.993
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[www.konkurcomputer.ir]"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.794,
+            0.968,
+            0.944,
+            0.997
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "pqols1qsis konkurcomputer.ir"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

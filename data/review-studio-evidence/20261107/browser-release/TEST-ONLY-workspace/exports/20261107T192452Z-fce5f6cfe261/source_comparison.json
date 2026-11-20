@@ -1,0 +1,1215 @@
+{
+  "selection": "archive",
+  "policy": "Explicit whole-document selection; originals preserved; no merging.",
+  "record_differences": [
+    {
+      "number": 26,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 27,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 28,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 29,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 30,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 31,
+      "changed_fields": [
+        "confidence_label",
+        "content_flags",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 32,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 33,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "table",
+        "text_status"
+      ]
+    },
+    {
+      "number": 34,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "table",
+        "text_status"
+      ]
+    },
+    {
+      "number": 35,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 36,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 37,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 38,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 39,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 40,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 41,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 42,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 43,
+      "changed_fields": [
+        "confidence_label",
+        "figure",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 44,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 45,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status"
+      ]
+    },
+    {
+      "number": 46,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 47,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 48,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 49,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 50,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 51,
+      "changed_fields": [
+        "confidence_label",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 52,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 53,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 54,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 55,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 56,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 57,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 58,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 59,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 60,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 61,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 62,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 63,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 64,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 65,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 66,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 67,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 68,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 69,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 70,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 71,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 72,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 73,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 74,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 75,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 76,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 77,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 78,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 79,
+      "changed_fields": [
+        "confidence_label",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 80,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 81,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 82,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 83,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 84,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 85,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 86,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 87,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 88,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 89,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 90,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 91,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 92,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 93,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 94,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 95,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 96,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 97,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 98,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 99,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 100,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 101,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 102,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 103,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 104,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 105,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 106,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 107,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 108,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 109,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 110,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 111,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 112,
+      "changed_fields": [
+        "confidence_label",
+        "content_validation_status",
+        "figure_data",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 113,
+      "changed_fields": [
+        "confidence_label",
+        "figure_data",
+        "figure_required",
+        "needs_visual_review",
+        "notes",
+        "option_type",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 114,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    },
+    {
+      "number": 115,
+      "changed_fields": [
+        "confidence_label",
+        "needs_visual_review",
+        "notes",
+        "options",
+        "question_text",
+        "source_review",
+        "text_status",
+        "topics"
+      ]
+    }
+  ],
+  "metadata_different": true
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "run_id": "1a38708f-0dab-4d8b-b376-a03e83166165",
+  "source_document_id": null,
+  "sha256": null,
+  "status": "failed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\missing.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 100,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:06.811740+00:00",
+  "finished_at": "2026-11-11T07:08:06.823091+00:00",
+  "expected_page_count": null,
+  "pages": [],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [
+    {
+      "code": "ingestion_failed",
+      "stage": "ingestion",
+      "severity": "error",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Test Engine\\\\data\\\\evaluations\\\\1405-annotations-20261111\\\\regression-tmp\\\\test_cli_success_duplicate_and0\\\\missing.pdf'"
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_cli_success_duplicate_and0\\cli-storage\\runs\\1a38708f-0dab-4d8b-b376-a03e83166165\\report.json",
+  "publication_status": "unreviewed"
+}

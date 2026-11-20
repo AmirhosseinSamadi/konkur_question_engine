@@ -1,0 +1,8 @@
+[project]
+name = "konkur-paddle-eval-runtime"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["konkur-ocr-eval", "paddleocr==3.7.0", "paddlepaddle==3.3.1"]
+
+[tool.uv.sources]
+konkur-ocr-eval = { path = "../..", editable = true }

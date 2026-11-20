@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>بازبینی کیفیت استخراج علمی — Phase 3D.2G</title>
+<link rel="stylesheet" href="review.css">
+<script id="dataset" type="application/json">__DATASET_JSON__</script>
+<script src="review.js" defer></script>
+</head>
+<body>
+<header>
+ <p class="eyebrow">PHASE 3D.2G · OFFLINE REVIEW</p>
+ <h1>بازبینی کیفیت استخراج علمی</h1>
+ <p>ابتدا تصویر اصلی را بخوانید، سپس خروجی را مقایسه کنید. هیچ خوانش یا اصلاحی مرجعِ پیشنهادی نیست.</p>
+ <p>این نمونه هدفمند است؛ نتیجهٔ آن دقتِ کل مجموعه یا صحت ریاضی را اثبات نمی‌کند.</p>
+ <div class="toolbar">
+  <label>نام بازبین <input id="reviewer" autocomplete="name"></label>
+  <button type="button" id="export">ذخیرهٔ فایل برچسب‌ها</button>
+  <label class="file-button">ادامه از فایل قبلی <input type="file" id="import" accept=".json,application/json"></label>
+  <a href="REVIEW_INSTRUCTIONS.md" target="_blank" rel="noopener">راهنما</a>
+ </div>
+ <p id="storage" role="status"></p>
+ <p id="message" role="status" aria-live="polite"></p>
+</header>
+<main>
+ <aside>
+  <label>نوع نمونه <select id="filter"><option value="all">همه</option><option value="unflagged_field">ناحیه‌های بدون هشدار</option><option value="warning">هشدارها</option><option value="pending">تأییدنشده</option></select></label>
+  <p id="progress"></p>
+  <nav id="case-list" aria-label="نمونه‌های بازبینی"></nav>
+ </aside>
+ <article id="case">
+  <h2 id="case-title"></h2>
+  <p id="scope"></p>
+  <p id="rule" dir="ltr"></p>
+  <div class="comparison">
+   <section class="source-panel"><h3>تصویر منبع</h3><p>کادرها ممکن است مدل‌ساخته یا کلی باشند؛ خود تصویر را مرجع قرار دهید.</p><div id="images"></div></section>
+   <section class="output-panel"><h3>خروجی استخراج‌شده</h3><p>متن عیناً حفظ شده است. نمایش JSON، کاراکترهای کنترلی را آشکار می‌کند. هیچ HTML یا فرمولی اجرا نمی‌شود.</p><div id="fields"></div></section>
+  </div>
+  <details><summary>جزئیات هشدار و ردیابی منبع</summary><pre id="provenance" dir="ltr"></pre></details>
+  <details><summary>فهرست هر ۷۳ هشدار؛ برای بررسی خطای جاافتاده</summary><pre id="catalog" dir="ltr"></pre></details>
+  <form id="review-form">
+   <h3>قضاوت انسانی</h3>
+   <label>نتیجه <select id="verdict" required></select></label>
+   <label>اثر خطا <select id="impact"><option value="unassessed">ارزیابی نشده</option><option value="critical">بحرانی: تغییر معنا / پاسخ‌پذیری</option><option value="major">مهم: محتوای ناقص یا نادرست</option><option value="minor_format">جزئی / فقط قالب‌بندی</option><option value="none">بدون خطای تأییدشده</option></select></label>
+   <label>شناسهٔ خطای واقعی <input id="error-id" dir="ltr" placeholder="مثلاً issue-01"></label>
+   <p class="hint">برای خطای یکسان در چند هشدار، همان شناسه را تکرار کنید؛ برای خطاهای مستقل شناسهٔ جدا بدهید. این شناسه شمارهٔ چاپی سؤال نیست.</p>
+   <label>شاهد و توضیح <textarea id="notes" rows="4" placeholder="بخش تصویر، نماد/سلول/گزینه و علت قضاوت؛ در صورت نیاز مختصات صفحه را بنویسید."></textarea></label>
+   <label class="check"><input type="checkbox" id="source-checked"> تصویر اصلی و محدودهٔ مربوط را بررسی کردم.</label>
+   <label class="check"><input type="checkbox" id="independent"> قضاوت را از تصویر انجام دادم؛ توافق مدل‌ها یا پیشنهاد هشدار را دلیل صحت نگرفتم.</label>
+   <label class="check"><input type="checkbox" id="catalog-checked"> برای خطای جاافتاده، فهرست کامل هشدارها را بررسی کردم؛ هشدار دیگری همین خطا را پوشش نمی‌دهد.</label>
+   <label class="check"><input type="checkbox" id="verified"> این برچسب را پس از بازبینی تأیید می‌کنم.</label>
+   <button type="submit">ثبت بازبینی این مورد</button>
+   <p id="review-state"></p>
+  </form>
+ </article>
+</main>
+<footer>بدون اتصال به شبکه یا API. هیچ تغییری در سوابق اصلی ذخیره نمی‌شود. برای نگهداری مطمئن، فایل برچسب‌ها را دانلود کنید.</footer>
+</body></html>

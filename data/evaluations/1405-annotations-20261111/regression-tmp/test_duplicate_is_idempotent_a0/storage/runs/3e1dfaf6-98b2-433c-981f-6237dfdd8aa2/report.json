@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "run_id": "3e1dfaf6-98b2-433c-981f-6237dfdd8aa2",
+  "source_document_id": "6d4da278-f6d3-4116-802d-719dbffc05a3",
+  "sha256": "0629421ff41a51d17d8b7fcc25fa884c751801d3b1fb9b4058eae368c6476186",
+  "status": "skipped",
+  "duplicate": true,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_duplicate_is_idempotent_a0\\synthetic.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 72,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:10.944639+00:00",
+  "finished_at": "2026-11-11T07:08:10.966978+00:00",
+  "expected_page_count": null,
+  "pages": [],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [
+    {
+      "code": "duplicate_source",
+      "stage": "registration",
+      "severity": "info",
+      "message": "Already registered; no new pages extracted. Use --retry for a new run."
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_duplicate_is_idempotent_a0\\storage\\runs\\3e1dfaf6-98b2-433c-981f-6237dfdd8aa2\\report.json",
+  "publication_status": "unreviewed",
+  "previous_extraction": {
+    "run_id": "74c8bced-c6c9-4ba6-8447-d9efee47a9c5",
+    "status": "completed",
+    "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_duplicate_is_idempotent_a0\\storage\\runs\\74c8bced-c6c9-4ba6-8447-d9efee47a9c5\\report.json"
+  }
+}

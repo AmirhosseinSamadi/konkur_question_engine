@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "run_id": "aa8e5520-864b-4c7a-abc1-57f1ee418ac2",
+  "source_document_id": "411959c6-71cf-4d51-becd-b0f2c553222d",
+  "sha256": "a1212be0e717614dbb6a811043ceca971f30250bc22aebab1c8435b921ace143",
+  "status": "completed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\second.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "b",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 72,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:09.295319+00:00",
+  "finished_at": "2026-11-11T07:08:09.421655+00:00",
+  "expected_page_count": 3,
+  "pages": [
+    {
+      "extraction_page_id": "23fe3a40-40c5-4bdc-8e4a-89cc49f6deab",
+      "page_number": 1,
+      "source_document_id": "411959c6-71cf-4d51-becd-b0f2c553222d",
+      "run_id": "aa8e5520-864b-4c7a-abc1-57f1ee418ac2",
+      "sha256": "a1212be0e717614dbb6a811043ceca971f30250bc22aebab1c8435b921ace143",
+      "status": "successful",
+      "diagnostics": [],
+      "artifact_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\page-0001.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\page-0001.png",
+      "text_character_count": 54,
+      "text_block_count": 1,
+      "image_count": 0
+    },
+    {
+      "extraction_page_id": "e7fa0cd4-8c45-4f09-99d7-0c921e482efb",
+      "page_number": 2,
+      "source_document_id": "411959c6-71cf-4d51-becd-b0f2c553222d",
+      "run_id": "aa8e5520-864b-4c7a-abc1-57f1ee418ac2",
+      "sha256": "a1212be0e717614dbb6a811043ceca971f30250bc22aebab1c8435b921ace143",
+      "status": "successful",
+      "diagnostics": [],
+      "artifact_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\page-0002.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\page-0002.png",
+      "text_character_count": 53,
+      "text_block_count": 1,
+      "image_count": 0
+    },
+    {
+      "extraction_page_id": "f2419fa2-ed66-405a-a1c0-40e43cbf67fd",
+      "page_number": 3,
+      "source_document_id": "411959c6-71cf-4d51-becd-b0f2c553222d",
+      "run_id": "aa8e5520-864b-4c7a-abc1-57f1ee418ac2",
+      "sha256": "a1212be0e717614dbb6a811043ceca971f30250bc22aebab1c8435b921ace143",
+      "status": "review_required",
+      "diagnostics": [
+        {
+          "code": "embedded_images",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Image content requires visual review."
+        },
+        {
+          "code": "ocr_candidate",
+          "stage": "inspection",
+          "severity": "review",
+          "message": "Sparse or absent text with images: candidate for future OCR/vision."
+        }
+      ],
+      "artifact_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\page-0003.json",
+      "preview_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\page-0003.png",
+      "text_character_count": 0,
+      "text_block_count": 0,
+      "image_count": 1
+    }
+  ],
+  "counts": {
+    "successful": 2,
+    "review_required": 1,
+    "failed": 0,
+    "pending": 0
+  },
+  "diagnostics": [],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_numbering_is_scoped_to_bo0\\storage\\runs\\aa8e5520-864b-4c7a-abc1-57f1ee418ac2\\report.json",
+  "publication_status": "unreviewed",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "Another booklet, different bytes",
+    "author": "Konkur tests",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  }
+}

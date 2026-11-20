@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "run_id": "749b6d49-d184-40a6-a302-c5963df7d2b4",
+  "source_document_id": "bf86d69d-8bea-44f3-9322-9dfabada0729",
+  "sha256": "41b23e66275ca98f2c8922740e5b17baff15ba2bb09e886422473e9b15444616",
+  "status": "failed",
+  "duplicate": false,
+  "input_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_interrupted_run_retains_p0\\synthetic.pdf",
+  "submitted_metadata": {
+    "schema_version": "1.0",
+    "exam": {
+      "year": 1403,
+      "calendar": "solar_hijri",
+      "field": "computer_engineering",
+      "level": "msc",
+      "organizer": "synthetic_fixture",
+      "title": "آزمون مصنوعی برای توسعه؛ سند رسمی نیست"
+    },
+    "booklet": {
+      "code": "synthetic-a",
+      "title": "دفترچه آزمایشی"
+    },
+    "document_type": "question_booklet",
+    "title": "Synthetic development PDF; not an official exam",
+    "publisher": "Konkur development fixtures",
+    "source_url": null,
+    "acquired_at": "2026-11-04T00:00:00Z"
+  },
+  "engine_version": "konkur/0.1.0;pymupdf/1.26.6",
+  "settings": {
+    "preview_dpi": 72,
+    "min_text_characters": 20,
+    "max_pages": 2000
+  },
+  "started_at": "2026-11-11T07:08:15.656166+00:00",
+  "finished_at": "2026-11-11T07:08:15.731166+00:00",
+  "expected_page_count": 3,
+  "pages": [
+    {
+      "extraction_page_id": "a0f8cb6b-1a97-429a-a28c-2783911a4752",
+      "page_number": 1,
+      "source_document_id": "bf86d69d-8bea-44f3-9322-9dfabada0729",
+      "run_id": "749b6d49-d184-40a6-a302-c5963df7d2b4",
+      "sha256": "41b23e66275ca98f2c8922740e5b17baff15ba2bb09e886422473e9b15444616",
+      "status": "pending",
+      "diagnostics": []
+    }
+  ],
+  "counts": {
+    "successful": 0,
+    "review_required": 0,
+    "failed": 0,
+    "pending": 1
+  },
+  "diagnostics": [
+    {
+      "code": "ingestion_failed",
+      "stage": "ingestion",
+      "severity": "error",
+      "message": "KeyboardInterrupt: synthetic interruption"
+    }
+  ],
+  "report_path": "D:\\Test Engine\\data\\evaluations\\1405-annotations-20261111\\regression-tmp\\test_interrupted_run_retains_p0\\storage\\runs\\749b6d49-d184-40a6-a302-c5963df7d2b4\\report.json",
+  "publication_status": "unreviewed",
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "Synthetic fixture",
+    "author": "Konkur tests",
+    "subject": "",
+    "keywords": "",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  }
+}

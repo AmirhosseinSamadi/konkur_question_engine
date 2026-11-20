@@ -1,0 +1,1092 @@
+{
+  "schema_version": "1.0",
+  "sample": {
+    "id": "p0006_300dpi",
+    "page_number": 6,
+    "dpi": 300,
+    "image_path": "D:\\Test Engine\\data\\ocr_benchmarks\\1405-phase2a-20261105\\samples\\page-0006-300dpi.png",
+    "image_sha256": "2eb1918321a46d8631c13365db3b370a0422a0dc6ba3b477a65f976327c27a4e",
+    "width_pixels": 2481,
+    "height_pixels": 3544,
+    "page_rect_points": [
+      0.0,
+      0.0,
+      595.2760009765625,
+      850.3939819335938
+    ],
+    "rotation": 0,
+    "pixel_to_unrotated_points": [
+      0.23999999463558197,
+      0.0,
+      0.0,
+      0.23999999463558197,
+      0.0,
+      0.0
+    ],
+    "embedded_images": [
+      {
+        "xref": 20,
+        "width_pixels": 4961,
+        "height_pixels": 7017,
+        "bbox_points": [
+          0.0,
+          0.0009765625,
+          595.2783203125,
+          850.3939819335938
+        ],
+        "effective_dpi_x": 600.0420102860237,
+        "effective_dpi_y": 594.1064858353707,
+        "declared_xres": 96,
+        "declared_yres": 96
+      },
+      {
+        "xref": 766,
+        "width_pixels": 266,
+        "height_pixels": 70,
+        "bbox_points": [
+          474.7030334472656,
+          824.6773681640625,
+          561.92578125,
+          847.6657104492188
+        ],
+        "effective_dpi_x": 219.57582377749802,
+        "effective_dpi_y": 219.2415953191493,
+        "declared_xres": 96,
+        "declared_yres": 96
+      }
+    ]
+  },
+  "engine": "mineru",
+  "started_at": "2026-11-05T06:20:26.634927+00:00",
+  "status": "completed",
+  "regions": [
+    {
+      "id": "r0000",
+      "reading_order": 0,
+      "text": "135A",
+      "confidence": null,
+      "kind": "header",
+      "polygon_pixels": [
+        [
+          1175.994,
+          230.36
+        ],
+        [
+          1297.563,
+          230.36
+        ],
+        [
+          1297.563,
+          283.52
+        ],
+        [
+          1175.994,
+          283.52
+        ]
+      ],
+      "polygon_points": [
+        [
+          282.2385559082031,
+          55.286399841308594
+        ],
+        [
+          311.41510009765625,
+          55.286399841308594
+        ],
+        [
+          311.41510009765625,
+          68.04479217529297
+        ],
+        [
+          282.2385559082031,
+          68.04479217529297
+        ]
+      ],
+      "bbox_points": [
+        282.2385559082031,
+        55.286399841308594,
+        311.41510009765625,
+        68.04479217529297
+      ]
+    },
+    {
+      "id": "r0001",
+      "reading_order": 1,
+      "text": "\\because ( \\sin \\omega t \\cos ^ { \\alpha } \\omega t \\cos \\omega t ) \\rightarrow \\cos \\omega t \\sin ^ { \\alpha } \\omega \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega \\omega t \\cos \\omega t \\cos \\omega \\omega t \\cos \\omega \\omega t \\cos \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          950.2230000000001,
+          350.856
+        ],
+        [
+          2257.71,
+          350.856
+        ],
+        [
+          2257.71,
+          414.648
+        ],
+        [
+          950.2230000000001,
+          414.648
+        ]
+      ],
+      "polygon_points": [
+        [
+          228.05352783203125,
+          84.20543670654297
+        ],
+        [
+          541.8504028320312,
+          84.20543670654297
+        ],
+        [
+          541.8504028320312,
+          99.51551818847656
+        ],
+        [
+          228.05352783203125,
+          99.51551818847656
+        ]
+      ],
+      "bbox_points": [
+        228.05352783203125,
+        84.20543670654297,
+        541.8504028320312,
+        99.51551818847656
+      ]
+    },
+    {
+      "id": "r0002",
+      "reading_order": 2,
+      "text": "max{|z−w|:z = ) ,wf = −, z,w ∈ C}  −9 \\sqrt { Y } () \\sqrt { Y } (r \\sqrt{\\Delta} (\\sqrt{9} (f",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          984.957,
+          485.528
+        ],
+        [
+          2255.2290000000003,
+          485.528
+        ],
+        [
+          2255.2290000000003,
+          914.352
+        ],
+        [
+          984.957,
+          914.352
+        ]
+      ],
+      "polygon_points": [
+        [
+          236.38966369628906,
+          116.52671813964844
+        ],
+        [
+          541.2549438476562,
+          116.52671813964844
+        ],
+        [
+          541.2549438476562,
+          219.44447326660156
+        ],
+        [
+          236.38966369628906,
+          219.44447326660156
+        ]
+      ],
+      "bbox_points": [
+        236.38966369628906,
+        116.52671813964844,
+        541.2549438476562,
+        219.44447326660156
+      ]
+    },
+    {
+      "id": "r0003",
+      "reading_order": 3,
+      "text": "\\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\alpha \\cos \\cos \\cos \\alpha \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos -rV ∅(1 \\mathbb { Z } (\\mathbb{R} - \\mathbb{Q} (\\mathbb{R} - \\mathbb{Z} (f",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          751.7429999999999,
+          928.528
+        ],
+        [
+          2255.2290000000003,
+          928.528
+        ],
+        [
+          2255.2290000000003,
+          1293.56
+        ],
+        [
+          751.7429999999999,
+          1293.56
+        ]
+      ],
+      "polygon_points": [
+        [
+          180.41830444335938,
+          222.8467254638672
+        ],
+        [
+          541.2549438476562,
+          222.8467254638672
+        ],
+        [
+          541.2549438476562,
+          310.45440673828125
+        ],
+        [
+          180.41830444335938,
+          310.45440673828125
+        ]
+      ],
+      "bbox_points": [
+        180.41830444335938,
+        222.8467254638672,
+        541.2549438476562,
+        310.45440673828125
+      ]
+    },
+    {
+      "id": "r0004",
+      "reading_order": 4,
+      "text": "\\max \\{ \\rho \\log x, \\left[ -\\tau \\sqrt{\\tau}, \\tau \\sqrt{\\tau} \\right] \\rho \\} \\log y = \\frac{A}{x^{\\tau}+\\tau}, x^{\\tau} = \\tau y \\log \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          461.466,
+          1311.28
+        ],
+        [
+          2255.2290000000003,
+          1311.28
+        ],
+        [
+          2255.2290000000003,
+          1442.408
+        ],
+        [
+          461.466,
+          1442.408
+        ]
+      ],
+      "polygon_points": [
+        [
+          110.75183868408203,
+          314.70721435546875
+        ],
+        [
+          541.2549438476562,
+          314.70721435546875
+        ],
+        [
+          541.2549438476562,
+          346.17791748046875
+        ],
+        [
+          110.75183868408203,
+          346.17791748046875
+        ]
+      ],
+      "bbox_points": [
+        110.75183868408203,
+        314.70721435546875,
+        541.2549438476562,
+        346.17791748046875
+      ]
+    },
+    {
+      "id": "r0005",
+      "reading_order": 5,
+      "text": "\\frac { \\frac { r } { r } \\pi } { r } + r ( \\sqrt { r } + \\frac { r } { r } ) ( 1",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1731.7379999999998,
+          1449.4959999999999
+        ],
+        [
+          2133.66,
+          1449.4959999999999
+        ],
+        [
+          2133.66,
+          1573.536
+        ],
+        [
+          1731.7379999999998,
+          1573.536
+        ]
+      ],
+      "polygon_points": [
+        [
+          415.61712646484375,
+          347.8790283203125
+        ],
+        [
+          512.078369140625,
+          347.8790283203125
+        ],
+        [
+          512.078369140625,
+          377.64862060546875
+        ],
+        [
+          415.61712646484375,
+          377.64862060546875
+        ]
+      ],
+      "bbox_points": [
+        415.61712646484375,
+        347.8790283203125,
+        512.078369140625,
+        377.64862060546875
+      ]
+    },
+    {
+      "id": "r0006",
+      "reading_order": 6,
+      "text": "\\frac { r \\pi } { r } + r ( \\sqrt { r } - \\frac { r } { r } ) ( r",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1731.7379999999998,
+          1580.624
+        ],
+        [
+          2133.66,
+          1580.624
+        ],
+        [
+          2133.66,
+          1708.2079999999999
+        ],
+        [
+          1731.7379999999998,
+          1708.2079999999999
+        ]
+      ],
+      "polygon_points": [
+        [
+          415.61712646484375,
+          379.3497619628906
+        ],
+        [
+          512.078369140625,
+          379.3497619628906
+        ],
+        [
+          512.078369140625,
+          409.96990966796875
+        ],
+        [
+          415.61712646484375,
+          409.96990966796875
+        ]
+      ],
+      "bbox_points": [
+        415.61712646484375,
+        379.3497619628906,
+        512.078369140625,
+        409.96990966796875
+      ]
+    },
+    {
+      "id": "r0007",
+      "reading_order": 7,
+      "text": "\\frac { \\Delta \\pi } { \\rho } + \\sqrt { r } + \\frac { r } { r } \\sigma",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1791.282,
+          1715.296
+        ],
+        [
+          2133.66,
+          1715.296
+        ],
+        [
+          2133.66,
+          1842.88
+        ],
+        [
+          1791.282,
+          1842.88
+        ]
+      ],
+      "polygon_points": [
+        [
+          429.90765380859375,
+          411.6710205078125
+        ],
+        [
+          512.078369140625,
+          411.6710205078125
+        ],
+        [
+          512.078369140625,
+          442.29119873046875
+        ],
+        [
+          429.90765380859375,
+          442.29119873046875
+        ]
+      ],
+      "bbox_points": [
+        429.90765380859375,
+        411.6710205078125,
+        512.078369140625,
+        442.29119873046875
+      ]
+    },
+    {
+      "id": "r0008",
+      "reading_order": 8,
+      "text": "\\frac { \\Delta \\pi } { \\rho } + \\sqrt { r } - \\frac { r } { r } ( r )",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1791.282,
+          1849.968
+        ],
+        [
+          2133.66,
+          1849.968
+        ],
+        [
+          2133.66,
+          1974.0080000000003
+        ],
+        [
+          1791.282,
+          1974.0080000000003
+        ]
+      ],
+      "polygon_points": [
+        [
+          429.90765380859375,
+          443.9923095703125
+        ],
+        [
+          512.078369140625,
+          443.9923095703125
+        ],
+        [
+          512.078369140625,
+          473.7619323730469
+        ],
+        [
+          429.90765380859375,
+          473.7619323730469
+        ]
+      ],
+      "bbox_points": [
+        429.90765380859375,
+        443.9923095703125,
+        512.078369140625,
+        473.7619323730469
+      ]
+    },
+    {
+      "id": "r0009",
+      "reading_order": 9,
+      "text": "\\int_{0}^{x} F(x)   dx \\int_{0}^{x} \\left[ \\int_{0}^{x} f(t)   dt \\right]_{x}^{x} f(t)   dt = \\int_{0}^{x} e^{t^{2}}   dt \\int_{0}^{x} f(t)   dt",
+      "confidence": null,
+      "kind": "equation",
+      "polygon_pixels": [
+        [
+          1094.121,
+          1981.0960000000002
+        ],
+        [
+          2255.2290000000003,
+          1981.0960000000002
+        ],
+        [
+          2255.2290000000003,
+          2108.68
+        ],
+        [
+          1094.121,
+          2108.68
+        ]
+      ],
+      "polygon_points": [
+        [
+          262.5890197753906,
+          475.4630126953125
+        ],
+        [
+          541.2549438476562,
+          475.4630126953125
+        ],
+        [
+          541.2549438476562,
+          506.0831604003906
+        ],
+        [
+          262.5890197753906,
+          506.0831604003906
+        ]
+      ],
+      "bbox_points": [
+        262.5890197753906,
+        475.4630126953125,
+        541.2549438476562,
+        506.0831604003906
+      ]
+    },
+    {
+      "id": "r0010",
+      "reading_order": 10,
+      "text": "\\mathbf{j} - \\mathbf{e}^{\\mathbf{j}^*} (1",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          1952.547,
+          2115.768
+        ],
+        [
+          2133.66,
+          2115.768
+        ],
+        [
+          2133.66,
+          2186.648
+        ],
+        [
+          1952.547,
+          2186.648
+        ]
+      ],
+      "polygon_points": [
+        [
+          468.61126708984375,
+          507.7843322753906
+        ],
+        [
+          512.078369140625,
+          507.7843322753906
+        ],
+        [
+          512.078369140625,
+          524.7954711914062
+        ],
+        [
+          468.61126708984375,
+          524.7954711914062
+        ]
+      ],
+      "bbox_points": [
+        468.61126708984375,
+        507.7843322753906,
+        512.078369140625,
+        524.7954711914062
+      ]
+    },
+    {
+      "id": "r0011",
+      "reading_order": 11,
+      "text": "\\frac{1 - \\mathrm{e}}{Y} (r",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          1959.99,
+          2204.368
+        ],
+        [
+          2133.66,
+          2204.368
+        ],
+        [
+          2133.66,
+          2331.952
+        ],
+        [
+          1959.99,
+          2331.952
+        ]
+      ],
+      "polygon_points": [
+        [
+          470.3975830078125,
+          529.0482788085938
+        ],
+        [
+          512.078369140625,
+          529.0482788085938
+        ],
+        [
+          512.078369140625,
+          559.66845703125
+        ],
+        [
+          470.3975830078125,
+          559.66845703125
+        ]
+      ],
+      "bbox_points": [
+        470.3975830078125,
+        529.0482788085938,
+        512.078369140625,
+        559.66845703125
+      ]
+    },
+    {
+      "id": "r0012",
+      "reading_order": 12,
+      "text": "\\frac{e - \\gamma}{\\gamma} (r",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          1957.509,
+          2339.04
+        ],
+        [
+          2133.66,
+          2339.04
+        ],
+        [
+          2133.66,
+          2463.08
+        ],
+        [
+          1957.509,
+          2463.08
+        ]
+      ],
+      "polygon_points": [
+        [
+          469.8021545410156,
+          561.3695678710938
+        ],
+        [
+          512.078369140625,
+          561.3695678710938
+        ],
+        [
+          512.078369140625,
+          591.1392211914062
+        ],
+        [
+          469.8021545410156,
+          591.1392211914062
+        ]
+      ],
+      "bbox_points": [
+        469.8021545410156,
+        561.3695678710938,
+        512.078369140625,
+        591.1392211914062
+      ]
+    },
+    {
+      "id": "r0013",
+      "reading_order": 13,
+      "text": "\\mathbf{e}^{\\nmid} - 1 (f",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          1945.104,
+          2470.1679999999997
+        ],
+        [
+          2136.141,
+          2470.1679999999997
+        ],
+        [
+          2136.141,
+          2537.504
+        ],
+        [
+          1945.104,
+          2537.504
+        ]
+      ],
+      "polygon_points": [
+        [
+          466.824951171875,
+          592.8402709960938
+        ],
+        [
+          512.673828125,
+          592.8402709960938
+        ],
+        [
+          512.673828125,
+          609.0009155273438
+        ],
+        [
+          466.824951171875,
+          609.0009155273438
+        ]
+      ],
+      "bbox_points": [
+        466.824951171875,
+        592.8402709960938,
+        512.673828125,
+        609.0009155273438
+      ]
+    },
+    {
+      "id": "r0014",
+      "reading_order": 14,
+      "text": "\\mathrm{x}+\\mathrm{y}+\\mathrm{z}=1,\\mathrm{~y}^{\\mathrm{T}}+\\mathrm{y}^{\\mathrm{T}}+\\mathrm{z}^{\\mathrm{T}}=1,\\mathrm{~y}^{\\mathrm{i}}\\mathrm{a}\\mathrm{a}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{a}\\mathrm{z}\\mathrm{a}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{z}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{x}{z}\\mathrm{x}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{x}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}{x}{x}\\mathrm{y}{\\mathrm{z}{z}}\\mathrm{\\mathrm{z}{y}}\\mathrm{\\mathrm{z} - \\rho \\cos 1 \\rho \\cos \\dot { 2 } 0 C \\gamma - \\frac { 1 } { \\sqrt { \\gamma } } (Y - \\frac { Y } { \\sqrt { Y } } (r - \\frac { r } { \\sqrt { r } } (r",
+      "confidence": null,
+      "kind": "text",
+      "polygon_pixels": [
+        [
+          230.733,
+          2562.312
+        ],
+        [
+          2255.2290000000003,
+          2562.312
+        ],
+        [
+          2255.2290000000003,
+          3267.568
+        ],
+        [
+          230.733,
+          3267.568
+        ]
+      ],
+      "polygon_points": [
+        [
+          55.375919342041016,
+          614.9548950195312
+        ],
+        [
+          541.2549438476562,
+          614.9548950195312
+        ],
+        [
+          541.2549438476562,
+          784.21630859375
+        ],
+        [
+          55.375919342041016,
+          784.21630859375
+        ]
+      ],
+      "bbox_points": [
+        55.375919342041016,
+        614.9548950195312,
+        541.2549438476562,
+        784.21630859375
+      ]
+    },
+    {
+      "id": "r0015",
+      "reading_order": 15,
+      "text": "Telegram Channel: @konkurcomputer",
+      "confidence": null,
+      "kind": "footer",
+      "polygon_pixels": [
+        [
+          171.18900000000002,
+          3455.4
+        ],
+        [
+          1089.159,
+          3455.4
+        ],
+        [
+          1089.159,
+          3515.648
+        ],
+        [
+          171.18900000000002,
+          3515.648
+        ]
+      ],
+      "polygon_points": [
+        [
+          41.085357666015625,
+          829.2959594726562
+        ],
+        [
+          261.3981628417969,
+          829.2959594726562
+        ],
+        [
+          261.3981628417969,
+          843.7554931640625
+        ],
+        [
+          41.085357666015625,
+          843.7554931640625
+        ]
+      ],
+      "bbox_points": [
+        41.085357666015625,
+        829.2959594726562,
+        261.3981628417969,
+        843.7554931640625
+      ]
+    },
+    {
+      "id": "r0016",
+      "reading_order": 16,
+      "text": "[www.konkurcomputer.ir]",
+      "confidence": null,
+      "kind": "footer",
+      "polygon_pixels": [
+        [
+          1252.905,
+          3458.944
+        ],
+        [
+          1796.244,
+          3458.944
+        ],
+        [
+          1796.244,
+          3519.192
+        ],
+        [
+          1252.905,
+          3519.192
+        ]
+      ],
+      "polygon_points": [
+        [
+          300.69720458984375,
+          830.1465454101562
+        ],
+        [
+          431.0985412597656,
+          830.1465454101562
+        ],
+        [
+          431.0985412597656,
+          844.6060180664062
+        ],
+        [
+          300.69720458984375,
+          844.6060180664062
+        ]
+      ],
+      "bbox_points": [
+        300.69720458984375,
+        830.1465454101562,
+        431.0985412597656,
+        844.6060180664062
+      ]
+    },
+    {
+      "id": "r0017",
+      "reading_order": 17,
+      "text": "pqols1qsis konkurcomputer.ir",
+      "confidence": null,
+      "kind": "footer",
+      "polygon_pixels": [
+        [
+          1969.914,
+          3430.592
+        ],
+        [
+          2342.064,
+          3430.592
+        ],
+        [
+          2342.064,
+          3533.368
+        ],
+        [
+          1969.914,
+          3533.368
+        ]
+      ],
+      "polygon_points": [
+        [
+          472.7793273925781,
+          823.342041015625
+        ],
+        [
+          562.0953369140625,
+          823.342041015625
+        ],
+        [
+          562.0953369140625,
+          848.00830078125
+        ],
+        [
+          472.7793273925781,
+          848.00830078125
+        ]
+      ],
+      "bbox_points": [
+        472.7793273925781,
+        823.342041015625,
+        562.0953369140625,
+        848.00830078125
+      ]
+    }
+  ],
+  "accuracy_verified": false,
+  "answer_key_verified": false,
+  "configuration": {
+    "initialization_seconds": null,
+    "inference_including_initialization_seconds": 66.01816189999226,
+    "language": "engine_default",
+    "compatibility": {
+      "requested_language": "fa",
+      "explicit_language_parameter": false,
+      "basic_recognizer_arabic_script_characters": 0,
+      "note": "Default Basic pipeline diagnostic; not a configured Persian recognizer when explicit language selection is unavailable."
+    },
+    "tier": "basic",
+    "device": "cpu",
+    "cpu_threads_requested": 4,
+    "reading_order": "native MinerU block sequence, unverified"
+  },
+  "text": "135A\n\\because ( \\sin \\omega t \\cos ^ { \\alpha } \\omega t \\cos \\omega t ) \\rightarrow \\cos \\omega t \\sin ^ { \\alpha } \\omega \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega t \\cos \\omega \\omega t \\cos \\omega t \\cos \\omega \\omega t \\cos \\omega \\omega t \\cos \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega \\omega\nmax{|z−w|:z = ) ,wf = −, z,w ∈ C}  −9 \\sqrt { Y } () \\sqrt { Y } (r \\sqrt{\\Delta} (\\sqrt{9} (f\n\\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\alpha \\cos \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\alpha \\cos \\cos \\alpha \\cos \\alpha \\alpha \\alpha \\cos \\cos \\cos \\alpha \\alpha \\alpha \\cos \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\cos \\alpha \\alpha \\cos \\cos -rV ∅(1 \\mathbb { Z } (\\mathbb{R} - \\mathbb{Q} (\\mathbb{R} - \\mathbb{Z} (f\n\\max \\{ \\rho \\log x, \\left[ -\\tau \\sqrt{\\tau}, \\tau \\sqrt{\\tau} \\right] \\rho \\} \\log y = \\frac{A}{x^{\\tau}+\\tau}, x^{\\tau} = \\tau y \\log \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho \\rho\n\\frac { \\frac { r } { r } \\pi } { r } + r ( \\sqrt { r } + \\frac { r } { r } ) ( 1\n\\frac { r \\pi } { r } + r ( \\sqrt { r } - \\frac { r } { r } ) ( r\n\\frac { \\Delta \\pi } { \\rho } + \\sqrt { r } + \\frac { r } { r } \\sigma\n\\frac { \\Delta \\pi } { \\rho } + \\sqrt { r } - \\frac { r } { r } ( r )\n\\int_{0}^{x} F(x)   dx \\int_{0}^{x} \\left[ \\int_{0}^{x} f(t)   dt \\right]_{x}^{x} f(t)   dt = \\int_{0}^{x} e^{t^{2}}   dt \\int_{0}^{x} f(t)   dt\n\\mathbf{j} - \\mathbf{e}^{\\mathbf{j}^*} (1\n\\frac{1 - \\mathrm{e}}{Y} (r\n\\frac{e - \\gamma}{\\gamma} (r\n\\mathbf{e}^{\\nmid} - 1 (f\n\\mathrm{x}+\\mathrm{y}+\\mathrm{z}=1,\\mathrm{~y}^{\\mathrm{T}}+\\mathrm{y}^{\\mathrm{T}}+\\mathrm{z}^{\\mathrm{T}}=1,\\mathrm{~y}^{\\mathrm{i}}\\mathrm{a}\\mathrm{a}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{a}\\mathrm{z}\\mathrm{a}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}\\mathrm{z}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{z}\\mathrm{x}{z}\\mathrm{y}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}\\mathrm{x}{z}\\mathrm{x}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{x}\\mathrm{y}{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{z}\\mathrm{y}{x}{x}\\mathrm{y}{\\mathrm{z}{z}}\\mathrm{\\mathrm{z}{y}}\\mathrm{\\mathrm{z} - \\rho \\cos 1 \\rho \\cos \\dot { 2 } 0 C \\gamma - \\frac { 1 } { \\sqrt { \\gamma } } (Y - \\frac { Y } { \\sqrt { Y } } (r - \\frac { r } { \\sqrt { r } } (r\nTelegram Channel: @konkurcomputer\n[www.konkurcomputer.ir]\npqols1qsis konkurcomputer.ir",
+  "finished_at": "2026-11-05T06:21:33.300714+00:00",
+  "worker_wall_seconds": 66.56406429992057,
+  "worker_cpu_seconds": 226.421875,
+  "versions": {
+    "aiofiles": "25.1.0",
+    "aiosqlite": "0.22.1",
+    "annotated-doc": "0.0.5",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "beautifulsoup4": "4.15.0",
+    "brotli": "1.2.1",
+    "certifi": "2026.10.23",
+    "cffi": "2.1.1",
+    "charset-normalizer": "3.5.2",
+    "click": "8.5.0",
+    "cobble": "0.1.4",
+    "colorama": "0.4.6",
+    "cryptography": "50.0.2",
+    "distro": "1.9.0",
+    "docvortex": "0.6.13",
+    "et_xmlfile": "2.0.0",
+    "fastapi": "0.162.0",
+    "fastapi_offline": "1.7.7",
+    "filelock": "4.2.9",
+    "flatbuffers": "25.12.19",
+    "fonttools": "4.68.0",
+    "fsspec": "2026.9.0",
+    "ftfy": "6.3.1",
+    "gradio": "6.31.0",
+    "gradio_client": "2.7.2",
+    "groovy": "0.1.2",
+    "h11": "0.16.0",
+    "hf-gradio": "0.4.1",
+    "hf-xet": "1.8.0",
+    "httpcore": "1.0.9",
+    "httpcore2": "2.16.0",
+    "httpx": "0.28.1",
+    "httpx2": "2.16.0",
+    "httpx-retries": "0.6.0",
+    "huggingface_hub": "2.4.0",
+    "idna": "3.20",
+    "jieba": "0.42.1",
+    "Jinja2": "3.1.6",
+    "jiter": "0.18.0",
+    "json_repair": "0.64.5",
+    "konkur-ocr-eval": "0.1.0",
+    "latex2mathml": "3.81.1",
+    "loguru": "0.7.3",
+    "lxml": "6.1.3",
+    "mammoth": "1.13.0",
+    "markdown-it-py": "4.2.0",
+    "MarkupSafe": "3.0.4",
+    "mathml2omml": "0.0.2",
+    "mdurl": "0.1.2",
+    "metafile-render": "0.4.2",
+    "mineru": "4.1.7",
+    "mineru-llama-cpp": "0.2.0",
+    "mineru-magika": "1.0.3",
+    "mineru_vl_utils": "2.0.8",
+    "ml_dtypes": "0.6.0",
+    "modelscope": "1.40.2",
+    "modelscope-hub": "0.6.1",
+    "mpmath": "1.3.0",
+    "nh3": "0.3.7",
+    "numpy": "2.5.4",
+    "olefile": "0.47",
+    "onnx": "1.23.2",
+    "onnxruntime-directml": "1.24.4",
+    "openai": "2.54.0",
+    "openpyxl": "3.1.5",
+    "opentelemetry-api": "1.45.2",
+    "orjson": "3.13.0",
+    "packaging": "26.3",
+    "pandas": "3.1.1",
+    "pillow": "12.0.0",
+    "protobuf": "7.36.2",
+    "psutil": "7.2.2",
+    "pyclipper": "1.4.0",
+    "pycparser": "3.12",
+    "pydantic": "2.14.2",
+    "pydantic_core": "2.50.2",
+    "pydub": "0.25.1",
+    "Pygments": "2.21.0",
+    "pylatexenc": "2.11",
+    "PyMuPDF": "1.26.6",
+    "pypdf": "6.21.4",
+    "pypdfium2": "5.14.0",
+    "pypptx-with-oxml": "1.0.3",
+    "python-dateutil": "4.0.0",
+    "python-docx": "1.2.0",
+    "python-multipart": "0.0.33",
+    "pytz": "2026.6",
+    "PyYAML": "6.0.3",
+    "RapidFuzz": "3.14.6",
+    "reportlab": "5.1.0",
+    "requests": "2.34.2",
+    "resvg_py": "0.5.0",
+    "rich": "15.0.0",
+    "rl_accel": "0.9.1",
+    "safehttpx": "0.1.7",
+    "semantic-version": "2.10.0",
+    "setuptools": "84.2.1",
+    "shapely": "2.2.0",
+    "shellingham": "1.5.4",
+    "sniffio": "1.3.1",
+    "soupsieve": "4.0.1",
+    "starlette": "1.10.0",
+    "sympy": "1.14.0",
+    "tinycss2": "1.5.1",
+    "tokenizers": "0.23.3",
+    "tomlkit": "0.14.0",
+    "tqdm": "4.70.1",
+    "truststore": "0.10.5",
+    "typer": "0.27.3",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5",
+    "tzdata": "2026.6",
+    "urllib3": "2.8.0",
+    "uvicorn": "0.54.0",
+    "watchfiles": "1.3.0",
+    "wcwidth": "0.9.4",
+    "webencodings": "0.6.1",
+    "win32_setctime": "1.2.1",
+    "xlsxwriter": "3.3.1",
+    "ziafont": "0.11",
+    "ziamath": "0.13"
+  },
+  "python_executable": "D:\\Test Engine\\benchmarks\\ocr_eval\\environments\\mineru\\.venv\\Scripts\\python.exe"
+}

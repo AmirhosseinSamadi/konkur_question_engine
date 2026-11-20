@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "extraction_page_id": "58dc2a5c-0aa9-436e-b160-a7c44fc53c6c",
+  "page_number": 1,
+  "source_document_id": "390b9d20-9c2f-472e-97d5-1791fc71ee6e",
+  "run_id": "5b8bbf04-62f4-40ba-8662-a6bdb0706e8f",
+  "sha256": "9e406ed0a354bc4dbbb8fc50d75dfc61cbaa40f74e998ec6ff3995bfbc807bbe",
+  "raw_text": null,
+  "text_blocks": [],
+  "image_metadata": [],
+  "geometry": {},
+  "diagnostics": [
+    {
+      "code": "page_inspection_failed",
+      "stage": "page",
+      "severity": "error",
+      "message": "RuntimeError: synthetic page error"
+    }
+  ],
+  "preview_path": null,
+  "status": "failed",
+  "database_omitted_fields": []
+}
